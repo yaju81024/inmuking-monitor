@@ -1,19 +1,28 @@
 {
- "updatedAt": "2026-12-01 06:27 JST",
- "updatedAtMs": 1796074064836,
- "total": 2185,
+ "updatedAt": "2026-12-01 07:39 JST",
+ "updatedAtMs": 1796078392359,
+ "total": 2193,
  "youtube": 1720,
- "niconico": 465,
- "newKeys": [],
+ "niconico": 473,
+ "newKeys": [
+  "niconico:sm47079068",
+  "niconico:sm47084279",
+  "niconico:sm47093854",
+  "niconico:sm47107099",
+  "niconico:sm47107150",
+  "niconico:sm47107166",
+  "niconico:sm47107204",
+  "niconico:sm47107973"
+ ],
  "lastSearchMs": 1796037161539,
  "lastPopularMs": 1796027930047,
  "fetchedAt": {
-  "1vnTy_ll7Aw": 1796073924231,
+  "1vnTy_ll7Aw": 1796078251872,
   "-6wUi9zrTJc": 1796027930047,
   "-U9cGt6OtQc": 1795722554241,
   "-V_2Xw_EEQc": 1796011310725,
   "-YbYt5ONIgg": 1796011310725,
-  "-c394VRIP0U": 1795966753564,
+  "-c394VRIP0U": 1796078251872,
   "-jabukvDHQQ": 1796016386593,
   "-jsHgtmlGt4": 1796016386593,
   "-pfx0_rHC90": 1796016386593,
@@ -81,7 +90,7 @@
   "6co3mS9bnRY": 1796054630385,
   "6pAkkVE22qY": 1796067389602,
   "7-GQhA1Tl8k": 1795997773363,
-  "7Auyb0b-VeE": 1795966753564,
+  "7Auyb0b-VeE": 1796078251872,
   "7Dqn8MfYb2U": 1796027930047,
   "7FnLJGUuDpw": 1795987125104,
   "7UAraRVFbC8": 1796027930047,
@@ -179,9 +188,9 @@
   "KBXVWDfhNqc": 1796032745914,
   "KDWAKc0jmk0": 1796032745914,
   "KJYxoTCQV6k": 1796032745914,
-  "KV7S1QZYZa8": 1795966753564,
+  "KV7S1QZYZa8": 1796078251872,
   "KXQ94CnhlJ4": 1796032745914,
-  "KgrlkkhjmJ8": 1795966753564,
+  "KgrlkkhjmJ8": 1796078251872,
   "Kj5RLqU1wfQ": 1796032745914,
   "Kp4y2CCMkbQ": 1796032745914,
   "KwCynAeVQJ4": 1796063052769,
@@ -313,18 +322,18 @@
   "Xi9KCU6Xnt4": 1795976027743,
   "XsyXPUhSQgw": 1796073924231,
   "Y-yCJxYIOs0": 1796073924231,
-  "Y9JP2mL4p74": 1795966753564,
+  "Y9JP2mL4p74": 1796078251872,
   "YbL2bz9JLGA": 1795976027743,
-  "YdOFLPFN5I8": 1795966753564,
-  "YkyYOiHAfTk": 1795966753564,
-  "Yl1jtxOK_Kw": 1795966753564,
+  "YdOFLPFN5I8": 1796078251872,
+  "YkyYOiHAfTk": 1796078251872,
+  "Yl1jtxOK_Kw": 1796078251872,
   "Yo5a7ZYGb9E": 1795750410393,
   "YwQHF-UaCCU": 1796063052769,
-  "ZBX8qTgCFMA": 1795966753564,
+  "ZBX8qTgCFMA": 1796078251872,
   "ZHYzFU2YAN8": 1796027930047,
-  "ZVO59I2ncDg": 1795966753564,
+  "ZVO59I2ncDg": 1796078251872,
   "ZWTeq4X71gs": 1795976027743,
-  "ZeYn2pSw7kk": 1795966753564,
+  "ZeYn2pSw7kk": 1796078251872,
   "Zf09xxdlFj0": 1795969672997,
   "ZkGlGEl-vRQ": 1795969672997,
   "ZmnBk6pEH9o": 1795969672997,
@@ -510,7 +519,7 @@
   "toiTe89oZXw": 1796046800766,
   "troXJCAh0X4": 1796046800766,
   "tu32BOclDDQ": 1796046800766,
-  "twGmDFBuVNE": 1795966753564,
+  "twGmDFBuVNE": 1796078251872,
   "tyIgcayTwFc": 1796058978813,
   "u8Eh-skgmOI": 1796058978813,
   "u9Y6ul2DsY8": 1796058978813,
@@ -535,14 +544,14 @@
   "xfE56krGCL0": 1796070416589,
   "xwk1vJpyrJo": 1796073924231,
   "y7CnbWrxF3s": 1796073924231,
-  "y9EskJNFzig": 1795963806383,
-  "yEN683uvDXs": 1795966753564,
-  "yHuyv6P0_E8": 1795966753564,
+  "y9EskJNFzig": 1796078251872,
+  "yEN683uvDXs": 1796078251872,
+  "yHuyv6P0_E8": 1796078251872,
   "yLI6ct4IJ7U": 1795969672997,
   "yQTBadhHvLk": 1795969672997,
   "ySCRnPk8ICk": 1795969672997,
   "yV7MNHxViW4": 1796011310725,
-  "yeQtzDWlLR0": 1795963806383,
+  "yeQtzDWlLR0": 1796078251872,
   "ylnczcXbGLc": 1795969672997,
   "z1zNWybHJPM": 1795969672997,
   "z4tOxByRT0Y": 1795584741271,
@@ -555,7 +564,7 @@
   "zzE7XQezkKU": 1794919059595,
   "zrXapBFrVeQ": 1796041434258,
   "41dXIYYjDMw": 1795979779586,
-  "xOav1zGmW3I": 1795966753564,
+  "xOav1zGmW3I": 1796078251872,
   "UCuu51jK9Do": 1796046800766,
   "o72VQOoKJpA": 1796063052769,
   "sImL86u6VcU": 1796073924231,
@@ -584,15 +593,15 @@
   "oka7cC4_tdk": 1796067389602,
   "vrOOUS8KrjI": 1796046800766,
   "OGefMPIVFRI": 1795972908259,
-  "-GzyUSUHzew": 1795966753564,
+  "-GzyUSUHzew": 1796078251872,
   "KOm9MP4p4-E": 1796073924231,
   "ZXJw9ragaOk": 1796046800766,
   "lZzdm_UaMj0": 1796011310725,
-  "xh3ecVgUDUA": 1795966753564,
+  "xh3ecVgUDUA": 1796078251872,
   "LfLwX27xEVY": 1795972908259,
   "lJ3_rZCk37Q": 1796067389602,
   "lI1VWI0Kdag": 1796063052769,
-  "ud5lx3POh8s": 1795966753564,
+  "ud5lx3POh8s": 1796078251872,
   "2tRUA4ivVkA": 1796073924231,
   "99yYcDR1fLI": 1796067389602,
   "AqhFmLtYt5M": 1796011310725,
@@ -605,7 +614,7 @@
   "U3mqL7ppjNY": 1796041434258,
   "wRG6ALzBHqQ": 1796046800766,
   "hTIBNXwjD0o": 1795983582437,
-  "y5p3KjLSJwE": 1795966753564,
+  "y5p3KjLSJwE": 1796078251872,
   "ZcVdqM383Ek": 1796050712365,
   "dBPorIryZfg": 1796050712365,
   "KB-JBXIiuP4": 1796032745914,
@@ -613,14 +622,14 @@
   "cRXN2E4XfkM": 1796046800766,
   "bzeEFFNRwhM": 1795976027743,
   "89e2qpUQrhU": 1796032745914,
-  "tM_Fx_4gNhA": 1795966753564,
+  "tM_Fx_4gNhA": 1796078251872,
   "LgJ-jrXAj5Y": 1796037161539,
   "R5H3fIdef4k": 1796041434258,
   "KOM5BJ59xq8": 1796032745914,
   "G5KQU5HU-vI": 1796021447240,
   "0GatDqSTUyg": 1796054630385,
   "jfoCIJB-xSo": 1796063052769,
-  "ucMRVa5MdfU": 1795966753564,
+  "ucMRVa5MdfU": 1796078251872,
   "tIyqyeaXsxI": 1796073924231,
   "7iCKKQfkWFA": 1796003701739,
   "ncz4KBDANyo": 1796067389602,
@@ -633,7 +642,7 @@
   "TVYXPPrjdpE": 1796063052769,
   "0EKYETZ_Uxg": 1796067389602,
   "7tsyJE2u4dM": 1796003701739,
-  "unvnWMOkSX0": 1795966753564,
+  "unvnWMOkSX0": 1796078251872,
   "7PI2w6i0LhU": 1796003701739,
   "OEjkkxdwwLQ": 1796037161539,
   "mIXmzMpH0Xo": 1796067389602,
@@ -643,17 +652,17 @@
   "k70-3iR5xV8": 1796063052769,
   "gc8-AbXToZ8": 1796041434258,
   "SkwOohWsC7I": 1796041434258,
-  "01-SLaRNti4": 1795966753564,
+  "01-SLaRNti4": 1796078251872,
   "drRVqDgBUfM": 1796050712365,
   "yJDf_3EVbVg": 1795966753564,
   "e_DMWmDhAXE": 1796050712365,
-  "YKZnFUb-Lvc": 1795966753564,
+  "YKZnFUb-Lvc": 1796078251872,
   "KYt8f2Qu7io": 1796032745914,
-  "ZRXjadceAN8": 1795966753564,
+  "ZRXjadceAN8": 1796078251872,
   "PdgWJi3f0Xg": 1796041434258,
   "MBkzzDPHm4E": 1796037161539,
   "Vsr_dRNE6-4": 1796046800766,
-  "uhseiR4ENiU": 1795966753564,
+  "uhseiR4ENiU": 1796078251872,
   "eA2cokxK-L0": 1795979779586,
   "adXM6Tb4DJY": 1796021447240,
   "_Gmx7mMVs4k": 1795969672997,
@@ -661,7 +670,7 @@
   "7_7w-E9nQpQ": 1796003701739,
   "tZxWaxBuDOY": 1796003701739,
   "PSAlPRcQOPg": 1796037161539,
-  "YTZuPvXm2wc": 1795966753564,
+  "YTZuPvXm2wc": 1796078251872,
   "FcrfN3_QSyE": 1796021447240,
   "AjUubjTeo4M": 1794690484173,
   "MXaa-jGvg-M": 1796032745914,
@@ -672,7 +681,7 @@
   "Q0Oi1Gn4Hv0": 1796041434258,
   "iYenObNntpA": 1796058978813,
   "k_6pHxJIoSs": 1796041434258,
-  "2TiFYUVNQfo": 1795966753564,
+  "2TiFYUVNQfo": 1796078251872,
   "FdahzPuoBVg": 1796021447240,
   "ajFEHmcJLtQ": 1795972908259,
   "uYq5uI7EXx0": 1796058978813,
@@ -755,7 +764,7 @@
   "DBGe9LvORoY": 1796007318356,
   "bOijvM4MmAA": 1796046800766,
   "SqTMyz88iGI": 1796011310725,
-  "13DDajyG2v8": 1795966753564,
+  "13DDajyG2v8": 1796078251872,
   "8B_Di82bVNg": 1796003701739,
   "A1I7PIozryw": 1796041434258,
   "XA8S7yfFvmo": 1796016386593,
@@ -832,7 +841,7 @@
   "VfRCwd2tqbM": 1796041434258,
   "D8jBVZvQNJE": 1794746522821,
   "FrKZV65UjEE": 1796032745914,
-  "rZcHbuLUtQo": 1795966753564,
+  "rZcHbuLUtQo": 1796078251872,
   "ScwR-cF2NOQ": 1796058978813,
   "VmVWxqlqtN0": 1796041434258,
   "99ZjCCfDXzs": 1794823304721,
@@ -846,7 +855,7 @@
   "kTlIUh8QC6Q": 1796063052769,
   "UQPcTL0adtk": 1796046800766,
   "EHhbKYdYS8g": 1796021447240,
-  "vQOo-NNoIik": 1795966753564,
+  "vQOo-NNoIik": 1796078251872,
   "6snN9Vh5ExE": 1795997773363,
   "n2JLs9TZAXE": 1796027930047,
   "Ikes6QZEU_c": 1796007318356,
@@ -857,7 +866,7 @@
   "MmYgYDedgOI": 1796037161539,
   "hnBD_bwXfUw": 1796067389602,
   "1gFuSatMLwI": 1796021447240,
-  "s-my9pjIgrU": 1795966753564,
+  "s-my9pjIgrU": 1796078251872,
   "hdQhuaxMhUk": 1795017189810,
   "z0S-s2yNKAw": 1795784616377,
   "IeSHdkKHw6s": 1796037161539,
@@ -919,12 +928,12 @@
   "l24ApbNoS4U": 1795776671884,
   "zENuhmKMweU": 1795983582437,
   "hJa5MHTkF_0": 1794903422411,
-  "rUNhbuib4Cc": 1795966753564,
+  "rUNhbuib4Cc": 1796078251872,
   "8_uD94vVMko": 1796032745914,
   "53zSEU8Q4ZA": 1796027930047,
   "yPIjBsZc_-I": 1795969672997,
   "xndU36fT4hc": 1795759066505,
-  "YsNRgWTLmfM": 1795966753564,
+  "YsNRgWTLmfM": 1796078251872,
   "qnTAfOtSFvE": 1795997773363,
   "6X2AsknNj_M": 1796067389602,
   "btx3ZrVYE78": 1796046800766,
@@ -1005,9 +1014,9 @@
   "LlaAStrWYNo": 1796011310725,
   "3F3Pn7ZjpsI": 1796021447240,
   "WWeWOKc58Yo": 1796073924231,
-  "1q3cj-bZL_E": 1795966753564,
+  "1q3cj-bZL_E": 1796078251872,
   "UDoVKlhtBXU": 1795997773363,
-  "ZS6MHX_fa_o": 1795966753564,
+  "ZS6MHX_fa_o": 1796078251872,
   "8kSlyQlki6Q": 1796021447240,
   "xdrXUjYEkCA": 1795088321140,
   "VFnlN0Odw5k": 1796032745914,
@@ -1055,7 +1064,7 @@
   "wR9aY4WFXQo": 1796037161539,
   "AENKMioJ81k": 1796027930047,
   "BlHUGzv7VgY": 1796027930047,
-  "Ij0LrnyNTcI": 1795966753564,
+  "Ij0LrnyNTcI": 1796078251872,
   "_DAWv_VMAwU": 1795382353487,
   "Xasrh7fv_xk": 1796016386593,
   "yxBUHYnHwHQ": 1795658549253,
@@ -1094,8 +1103,8 @@
   "krz8D08khzc": 1796063052769,
   "kpz2ozgOU1k": 1796063052769,
   "Sz3wfEg3UOQ": 1796041434258,
-  "upCrQPHf0Vs": 1795966753564,
-  "vf3RmGNunJE": 1795966753564,
+  "upCrQPHf0Vs": 1796078251872,
+  "vf3RmGNunJE": 1796078251872,
   "y4pIAovBF3o": 1796073924231,
   "HfXRJ15mFVk": 1796037161539,
   "Q1TFjEcHRSU": 1796041434258,
@@ -1117,7 +1126,7 @@
   "q35HwdUrSvk": 1796067389602,
   "lE9Szu8sL_o": 1795972908259,
   "RmzbVmbpnjQ": 1796063052769,
-  "ZUs33Jc0Cl8": 1795966753564,
+  "ZUs33Jc0Cl8": 1796078251872,
   "qkOjV9BqM78": 1796073924231,
   "JnADwtzojsU": 1796063052769,
   "quDSyON_IbA": 1796073924231,
@@ -1189,7 +1198,7 @@
   "m2dBcIDsmgk": 1795972908259,
   "uUFYxZdVjaQ": 1795337111935,
   "gRH8c7iKU80": 1795990716204,
-  "Hs_YwoNvFaQ": 1795966753564,
+  "Hs_YwoNvFaQ": 1796078251872,
   "yBHx_pFASQU": 1795976027743,
   "unpNazAIqgM": 1796007318356,
   "bJI9pi_G4J0": 1795994109500,
@@ -1253,8 +1262,8 @@
   "_8a03S37v2o": 1795976027743,
   "z31QrK2Wmxk": 1796011310725,
   "1SLyIsZjIHI": 1795987125104,
-  "HgA9lHXaGc4": 1795966753564,
-  "D6fhdBvnejs": 1795966753564,
+  "HgA9lHXaGc4": 1796078251872,
+  "D6fhdBvnejs": 1796078251872,
   "_dbjwqC0ZiU": 1795994109500,
   "wzBRLZD22Yw": 1795994109500,
   "xx9mhas3IPg": 1795349767182,
@@ -1364,7 +1373,7 @@
   "j1wZ8jJFTys": 1795987125104,
   "UyvLzlVgB14": 1795983582437,
   "m4xSnfFt-fE": 1795972908259,
-  "ZDtJ14UTiQI": 1795966753564,
+  "ZDtJ14UTiQI": 1796078251872,
   "ubEOZgOiO1c": 1796003701739,
   "HUJyA9YGl_c": 1795972908259,
   "PqjnTscHkGQ": 1795983582437,
@@ -1382,13 +1391,13 @@
   "PgXkOdLmaBI": 1795983582437,
   "cuCyxjSt1MA": 1796070416589,
   "s6TuZo8OGfY": 1795983582437,
-  "3x_MaLq6U24": 1795966753564,
+  "3x_MaLq6U24": 1796078251872,
   "wYDX98baqIM": 1795780332737,
   "N3YIBQwaLbU": 1795972908259,
   "4TXawnEJnnE": 1796073924231,
   "y55bPqfCXsY": 1795990716204,
   "H5Br1M9yU0w": 1796073924231,
-  "fmKu0A_qma8": 1795966753564,
+  "fmKu0A_qma8": 1796078251872,
   "zUaUs-k8GeI": 1795969672997,
   "VFN1rsoTQ84": 1795776671884,
   "VGiPUZWxL-0": 1795983582437,
@@ -1431,9 +1440,9 @@
   "rElk13eIOQ0": 1796073924231,
   "j06gi_tr8NI": 1796058978813,
   "i5Yu-hA8VGM": 1795972908259,
-  "D6pXtPCDREo": 1795966753564,
+  "D6pXtPCDREo": 1796078251872,
   "CmcjZ7JxpN8": 1795983582437,
-  "P-EI8_7lQTM": 1795966753564,
+  "P-EI8_7lQTM": 1796078251872,
   "EuKRHvVHDmE": 1795983582437,
   "D6y9C0bgODg": 1796037161539,
   "qBjGRKOhx5g": 1795987125104,
@@ -1703,9 +1712,9 @@
   "publishedAt": 1794142628000,
   "thumbnailUrl": "https://i.ytimg.com/vi/RkcI7ase0H0/maxresdefault.jpg",
   "watchUrl": "https://www.youtube.com/watch?v=RkcI7ase0H0",
-  "viewCount": 8286894,
-  "likeCount": 158163,
-  "commentCount": 34628,
+  "viewCount": 8289117,
+  "likeCount": 158187,
+  "commentCount": 34641,
   "description": "INMU KINGから、削除の原因・問題になりうる性的要素を排除したものです。問題のある歌詞の音声部分全てに規制を入れています。本動画はYouTubeコミュニティガイドラインの「下品な表現に関するポリシー」に一切違反していません。\n\n※二次利用についてですが、非商用であれば何をしても構いません。また、動画の転載などについても自由なので、これに伴う権利侵害の申し立てをすることは一切ありません。\n\n#例のアレ #ai #野獣先輩 #INMUKING",
   "originalNiconicoUrl": "https://www.nicovideo.jp/watch/sm46647529"
  },
@@ -1782,8 +1791,8 @@
    "1vnTy_ll7Aw",
    "お前嘘臭ぇんだよスギ",
    "チバニャンの波動チャンネル",
-   5498826,
-   26085,
+   5499039,
+   26086,
    1787308289000,
    "https://i.ytimg.com/vi/1vnTy_ll7Aw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=1vnTy_ll7Aw",
@@ -1805,8 +1814,8 @@
    "sm46647529",
    "【MV】INMU KING / YAJU-MC",
    null,
-   5119635,
-   69343,
+   5125819,
+   69393,
    1786287600000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46647529/46647529.14830621",
    "https://www.nicovideo.jp/watch/sm46647529"
@@ -2312,8 +2321,8 @@
    "7Auyb0b-VeE",
    "スマブラでINMU KING歌ってみた【スマブラSP】#スマブラsp #INMU KING  #きほんはまる",
    "きほんはまる",
-   1994739,
-   16314,
+   1997545,
+   16325,
    1789959607000,
    "https://i.ytimg.com/vi/7Auyb0b-VeE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=7Auyb0b-VeE"
@@ -2742,8 +2751,8 @@
    "ZBX8qTgCFMA",
    "のぞいてはいけない・・・[あつまれどうぶつの森]　#inmuking",
    "すいっちょんGAME",
-   1110730,
-   6416,
+   1111077,
+   6419,
    1791958193000,
    "https://i.ytimg.com/vi/ZBX8qTgCFMA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=ZBX8qTgCFMA"
@@ -2764,8 +2773,8 @@
    "yeQtzDWlLR0",
    "INMU KING (WakatteTV ver) #AI",
    "陰童",
-   1089525,
-   13021,
+   1090392,
+   13024,
    1788683503000,
    "https://i.ytimg.com/vi/yeQtzDWlLR0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=yeQtzDWlLR0"
@@ -3604,6 +3613,17 @@
   ],
   [
    "youtube",
+   "Ij0LrnyNTcI",
+   "INMU KING(西暦1000年)",
+   "FAKE J-POP",
+   564599,
+   14633,
+   1795078835000,
+   "https://i.ytimg.com/vi/Ij0LrnyNTcI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Ij0LrnyNTcI"
+  ],
+  [
+   "youtube",
    "SuRU930cyYA",
    "INMU KING（オードリー春日）",
    "うわああ俺の人生はもう終わりで泣く",
@@ -3640,8 +3660,8 @@
    "Y9JP2mL4p74",
    "INMU KING / レトロゲーム風アレンジ",
    "品性が!!!",
-   551458,
-   6664,
+   553461,
+   6675,
    1787623398000,
    "https://i.ytimg.com/vi/Y9JP2mL4p74/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Y9JP2mL4p74"
@@ -3678,17 +3698,6 @@
    1787573606000,
    "https://i.ytimg.com/vi/Qzuy36-IJ64/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Qzuy36-IJ64"
-  ],
-  [
-   "youtube",
-   "Ij0LrnyNTcI",
-   "INMU KING(西暦1000年)",
-   "FAKE J-POP",
-   525270,
-   13943,
-   1795078835000,
-   "https://i.ytimg.com/vi/Ij0LrnyNTcI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Ij0LrnyNTcI"
   ],
   [
    "youtube",
@@ -3739,8 +3748,8 @@
    "sm46932319",
    "【INMU KING】EU KING【アドルフ・ヒトラー】（完全版）",
    null,
-   477551,
-   9930,
+   479459,
+   9953,
    1792150193000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46932319/46932319.93799962",
    "https://www.nicovideo.jp/watch/sm46932319"
@@ -3860,8 +3869,8 @@
    "sm46661285",
    "Fighting INMU KING Way",
    null,
-   428123,
-   6422,
+   428690,
+   6428,
    1786581602000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46661285/46661285.6980343",
    "https://www.nicovideo.jp/watch/sm46661285"
@@ -4125,8 +4134,8 @@
    "sm46659841",
    "INMU KING(Fighting Mashup)",
    null,
-   339611,
-   5455,
+   339939,
+   5456,
    1786545628000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46659841/46659841.4266217",
    "https://www.nicovideo.jp/watch/sm46659841"
@@ -4301,8 +4310,8 @@
    "sm46838082",
    "INMU KING（最終選別で選ばれなかったボツ版）",
    null,
-   284014,
-   5709,
+   284672,
+   5717,
    1790179200000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46838082/46838082.30937530",
    "https://www.nicovideo.jp/watch/sm46838082"
@@ -4357,8 +4366,8 @@
    "sm46957488",
    "【INMU KING】YMIR KING【進撃の巨人】",
    null,
-   262289,
-   6331,
+   263376,
+   6348,
    1792758993000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46957488/46957488.30858604",
    "https://www.nicovideo.jp/watch/sm46957488"
@@ -4368,8 +4377,8 @@
    "y9EskJNFzig",
    "\"INMU KING\"をかっこよくしてみたwwwww#shorts  #おもしろ動画#オペラ#流行り#INMUKING#ネタ",
    "LIBERTY-リバティー",
-   258360,
-   6310,
+   259252,
+   6318,
    1792919011000,
    "https://i.ytimg.com/vi/y9EskJNFzig/hqdefault.jpg",
    "https://www.youtube.com/watch?v=y9EskJNFzig"
@@ -4679,7 +4688,7 @@
    "sm46779503",
    "INMU KING(処刑用)",
    null,
-   172336,
+   172538,
    3294,
    1788949140000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46779503/46779503.94677931",
@@ -4723,7 +4732,7 @@
    "ss46695430",
    "【MMD】INMU_KING【ショートver】",
    null,
-   159767,
+   160105,
    3822,
    1787230800000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46695430/46695430.15954946",
@@ -4789,8 +4798,8 @@
    "sm46944075",
    "【INMU KING】ASIA KING【昭和天皇】",
    null,
-   148645,
-   3086,
+   149051,
+   3089,
    1792408196000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46944075/46944075.89578933",
    "https://www.nicovideo.jp/watch/sm46944075"
@@ -4851,6 +4860,17 @@
    "https://www.youtube.com/watch?v=bhjQZ9O4QUg"
   ],
   [
+   "niconico",
+   "sm46988392",
+   "【Full ver.】ノムリッシュINMU KING feat.四国めたん",
+   null,
+   142433,
+   4999,
+   1793444400000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46988392/46988392.98618539",
+   "https://www.nicovideo.jp/watch/sm46988392"
+  ],
+  [
    "youtube",
    "7tsyJE2u4dM",
    "多分混ぜてるのバレてない #INMUKING",
@@ -4862,23 +4882,12 @@
    "https://www.youtube.com/watch?v=7tsyJE2u4dM"
   ],
   [
-   "niconico",
-   "sm46988392",
-   "【Full ver.】ノムリッシュINMU KING feat.四国めたん",
-   null,
-   141617,
-   4980,
-   1793444400000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46988392/46988392.98618539",
-   "https://www.nicovideo.jp/watch/sm46988392"
-  ],
-  [
    "youtube",
    "KV7S1QZYZa8",
    "唱×INMU KING　#shorts",
    "ラティアス",
-   140764,
-   2038,
+   141607,
+   2047,
    1794386954000,
    "https://i.ytimg.com/vi/KV7S1QZYZa8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=KV7S1QZYZa8"
@@ -4954,8 +4963,8 @@
    "sm46847251",
    "誰でもできる！INMU KING作成講座",
    null,
-   132981,
-   2578,
+   133153,
+   2580,
    1790348844000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46847251/46847251.29011986",
    "https://www.nicovideo.jp/watch/sm46847251"
@@ -5031,8 +5040,8 @@
    "sm46758899",
    "【不完全解説】INMU KINGの元ネタ・登場人物を解説【歌詞・映像】",
    null,
-   120246,
-   2701,
+   120352,
+   2702,
    1788496196000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46758899/46758899.72013685",
    "https://www.nicovideo.jp/watch/sm46758899"
@@ -5094,6 +5103,17 @@
   ],
   [
    "youtube",
+   "2TiFYUVNQfo",
+   "【MV】INMU KING / YAJU-MC　進撃のノア「皆ヒカルにビビって誰も言い寄ってこない」の勘違い発言で炎上　みそじの売れ残りが何言ってんの？と冷笑もVer.　feat.溝口勇児",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   111900,
+   306,
+   1794629570000,
+   "https://i.ytimg.com/vi/2TiFYUVNQfo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=2TiFYUVNQfo"
+  ],
+  [
+   "youtube",
    "IvnubE9Fc0k",
    "【MV】INMU KING / YAJU-MC　銀座ママななえ　違法な路上スカウトで営業停止食らうも、囮捜査だったとか被害者ヅラで陰謀論を垂れ流し炎上Ver.　feat.ラファエル",
    "かったん(｡•ㅅ•｡)ノ♡帝国",
@@ -5102,17 +5122,6 @@
    1794308979000,
    "https://i.ytimg.com/vi/IvnubE9Fc0k/hqdefault.jpg",
    "https://www.youtube.com/watch?v=IvnubE9Fc0k"
-  ],
-  [
-   "youtube",
-   "2TiFYUVNQfo",
-   "【MV】INMU KING / YAJU-MC　進撃のノア「皆ヒカルにビビって誰も言い寄ってこない」の勘違い発言で炎上　みそじの売れ残りが何言ってんの？と冷笑もVer.　feat.溝口勇児",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   110879,
-   303,
-   1794629570000,
-   "https://i.ytimg.com/vi/2TiFYUVNQfo/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=2TiFYUVNQfo"
   ],
   [
    "youtube",
@@ -5130,8 +5139,8 @@
    "sm46987181",
    "間違えて知らない人の家に来てしまったINMU KING",
    null,
-   109864,
-   3276,
+   110078,
+   3277,
    1793427000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46987181/46987181.97766268",
    "https://www.nicovideo.jp/watch/sm46987181"
@@ -5149,6 +5158,17 @@
   ],
   [
    "youtube",
+   "ucMRVa5MdfU",
+   "INMU KING(ステハゲver)が若干バズってる件について【INKYA KING ステハゲチルドレン MV 陰キャキング AI スーツ 高須幹弥 ジョージメンズコーチ デン爺 ブレイクスルー佐々木",
+   "ステハゲチャンネル二代目 SUTEHAGEch 2nd",
+   108878,
+   1528,
+   1794490496000,
+   "https://i.ytimg.com/vi/ucMRVa5MdfU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ucMRVa5MdfU"
+  ],
+  [
+   "youtube",
    "rcUtZAdbxcs",
    "INMU KING｜お前伸びないやないかすぎ #INMUKING #YouTuberあるある #ai  #替え歌 #かっつー",
    "かっつー kattu",
@@ -5157,17 +5177,6 @@
    1793961001000,
    "https://i.ytimg.com/vi/rcUtZAdbxcs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=rcUtZAdbxcs"
-  ],
-  [
-   "youtube",
-   "ucMRVa5MdfU",
-   "INMU KING(ステハゲver)が若干バズってる件について【INKYA KING ステハゲチルドレン MV 陰キャキング AI スーツ 高須幹弥 ジョージメンズコーチ デン爺 ブレイクスルー佐々木",
-   "ステハゲチャンネル二代目 SUTEHAGEch 2nd",
-   107834,
-   1519,
-   1794490496000,
-   "https://i.ytimg.com/vi/ucMRVa5MdfU/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ucMRVa5MdfU"
   ],
   [
    "youtube",
@@ -5229,8 +5238,8 @@
    "ss46648759",
    "【踊ってみた】INMU KING/YAJU-MC(ショート動画ver)",
    null,
-   100952,
-   2658,
+   101296,
+   2664,
    1786317000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46648759/46648759.57064748",
    "https://www.nicovideo.jp/watch/ss46648759"
@@ -5248,6 +5257,17 @@
   ],
   [
    "youtube",
+   "xOav1zGmW3I",
+   "【MV】INMU KING / YAJU-MC　中西香菜　福永活也弁護士に洗脳されウヨ堕ちし激ヤバネトウヨ活動家女と化してしまうVer.　feat.和田彩花",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   100203,
+   482,
+   1794466274000,
+   "https://i.ytimg.com/vi/xOav1zGmW3I/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=xOav1zGmW3I"
+  ],
+  [
+   "youtube",
    "XrQrrzD3VCs",
    "【MV】JOCKEY KING(inmu king(川田将雅))",
    "フフフフフランケール",
@@ -5256,17 +5276,6 @@
    1794571276000,
    "https://i.ytimg.com/vi/XrQrrzD3VCs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=XrQrrzD3VCs"
-  ],
-  [
-   "youtube",
-   "xOav1zGmW3I",
-   "【MV】INMU KING / YAJU-MC　中西香菜　福永活也弁護士に洗脳されウヨ堕ちし激ヤバネトウヨ活動家女と化してしまうVer.　feat.和田彩花",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   98128,
-   475,
-   1794466274000,
-   "https://i.ytimg.com/vi/xOav1zGmW3I/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=xOav1zGmW3I"
   ],
   [
    "youtube",
@@ -5280,12 +5289,23 @@
    "https://www.youtube.com/watch?v=LmCHI08rsqg"
   ],
   [
+   "youtube",
+   "YdOFLPFN5I8",
+   "いろいろとカオスすぎるINMU KING #shorts",
+   "To~no",
+   95177,
+   2213,
+   1794218424000,
+   "https://i.ytimg.com/vi/YdOFLPFN5I8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YdOFLPFN5I8"
+  ],
+  [
    "niconico",
    "sm46699140",
    "INMU KING/四国めたん",
    null,
-   93409,
-   2356,
+   93530,
+   2357,
    1787306206000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46699140/46699140.16497646",
    "https://www.nicovideo.jp/watch/sm46699140"
@@ -5300,17 +5320,6 @@
    1795001411000,
    "https://i.ytimg.com/vi/Cl-RP0nQd3g/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Cl-RP0nQd3g"
-  ],
-  [
-   "youtube",
-   "YdOFLPFN5I8",
-   "いろいろとカオスすぎるINMU KING #shorts",
-   "To~no",
-   92740,
-   2177,
-   1794218424000,
-   "https://i.ytimg.com/vi/YdOFLPFN5I8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=YdOFLPFN5I8"
   ],
   [
    "youtube",
@@ -5373,11 +5382,22 @@
    "sm46720536",
    "INMU_KING神社",
    null,
-   86383,
-   2420,
+   86450,
+   2422,
    1787631669000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46720536/46720536.8059803",
    "https://www.nicovideo.jp/watch/sm46720536"
+  ],
+  [
+   "youtube",
+   "vf3RmGNunJE",
+   "鬼滅の刃×チャンネル登録してほしい黒死牟殿れ #鬼滅の刃 #コスプレ #おもしろ #inmuking #チャンネル登録お願いします #demonslayer #cosplay #shorts",
+   "ちまちま",
+   85326,
+   742,
+   1795149153000,
+   "https://i.ytimg.com/vi/vf3RmGNunJE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=vf3RmGNunJE"
   ],
   [
    "youtube",
@@ -5389,17 +5409,6 @@
    1794391227000,
    "https://i.ytimg.com/vi/8OMQXmmdzGU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=8OMQXmmdzGU"
-  ],
-  [
-   "youtube",
-   "vf3RmGNunJE",
-   "鬼滅の刃×チャンネル登録してほしい黒死牟殿れ #鬼滅の刃 #コスプレ #おもしろ #inmuking #チャンネル登録お願いします #demonslayer #cosplay #shorts",
-   "ちまちま",
-   85062,
-   739,
-   1795149153000,
-   "https://i.ytimg.com/vi/vf3RmGNunJE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=vf3RmGNunJE"
   ],
   [
    "youtube",
@@ -5483,8 +5492,8 @@
    "sm46715859",
    "【MMD】INMU KING",
    null,
-   76322,
-   1299,
+   76456,
+   1300,
    1787526600000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46715859/46715859.94291302",
    "https://www.nicovideo.jp/watch/sm46715859"
@@ -5539,8 +5548,8 @@
    "sm46961960",
    "【MV】INMU KING / YAJU-MC Youtube版",
    null,
-   71775,
-   1186,
+   73431,
+   1188,
    1792851310000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46961960/46961960.66785435",
    "https://www.nicovideo.jp/watch/sm46961960"
@@ -5561,11 +5570,22 @@
    "sm46953153",
    "【INMU KING】AMERICA KING【ドナルド・トランプ】",
    null,
-   70815,
-   1244,
+   71017,
+   1246,
    1792669628000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46953153/46953153.91290115",
    "https://www.nicovideo.jp/watch/sm46953153"
+  ],
+  [
+   "niconico",
+   "sm47045767",
+   "INMU KINGがバズって変わってしまった先輩",
+   null,
+   70365,
+   2380,
+   1794668400000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47045767/47045767.1832328",
+   "https://www.nicovideo.jp/watch/sm47045767"
   ],
   [
    "youtube",
@@ -5591,14 +5611,14 @@
   ],
   [
    "niconico",
-   "sm47045767",
-   "INMU KINGがバズって変わってしまった先輩",
+   "ss46694139",
+   "INMU KING踊ってみた【VRChat】",
    null,
-   69687,
-   2361,
-   1794668400000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47045767/47045767.1832328",
-   "https://www.nicovideo.jp/watch/sm47045767"
+   68573,
+   973,
+   1787218225000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46694139/46694139.21286668",
+   "https://www.nicovideo.jp/watch/ss46694139"
   ],
   [
    "youtube",
@@ -5612,15 +5632,15 @@
    "https://www.youtube.com/watch?v=2K92io0FLhY"
   ],
   [
-   "niconico",
-   "ss46694139",
-   "INMU KING踊ってみた【VRChat】",
-   null,
-   67921,
-   969,
-   1787218225000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46694139/46694139.21286668",
-   "https://www.nicovideo.jp/watch/ss46694139"
+   "youtube",
+   "D6fhdBvnejs",
+   "【MV】SENGO KING/Fukko - MC【INMU KING】",
+   "弁天小僧菊門之助",
+   67941,
+   1097,
+   1795338196000,
+   "https://i.ytimg.com/vi/D6fhdBvnejs/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=D6fhdBvnejs"
   ],
   [
    "youtube",
@@ -5671,7 +5691,7 @@
    "sm46927135",
    "ホモと見る原神で完全再現されたINMU_KINGのPV",
    null,
-   66446,
+   66477,
    872,
    1792031233000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46927135/46927135.76838446",
@@ -5704,22 +5724,11 @@
    "yEN683uvDXs",
    "【朗報】痛車イベントで爆音INMUKINGを流す者現るwww #おもしろ #車",
    "とある家庭の自宅警備員",
-   65469,
-   882,
+   65706,
+   886,
    1794207615000,
    "https://i.ytimg.com/vi/yEN683uvDXs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=yEN683uvDXs"
-  ],
-  [
-   "youtube",
-   "D6fhdBvnejs",
-   "【MV】SENGO KING/Fukko - MC【INMU KING】",
-   "弁天小僧菊門之助",
-   64785,
-   1074,
-   1795338196000,
-   "https://i.ytimg.com/vi/D6fhdBvnejs/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=D6fhdBvnejs"
   ],
   [
    "youtube",
@@ -5744,6 +5753,17 @@
    "https://www.youtube.com/watch?v=kseNpe-zIoU"
   ],
   [
+   "niconico",
+   "sm46722815",
+   "INMU KING / レトロゲーム風アレンジ",
+   null,
+   61794,
+   1447,
+   1787674978000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46722815/46722815.29224781",
+   "https://www.nicovideo.jp/watch/sm46722815"
+  ],
+  [
    "youtube",
    "aIxNaxJ3Eos",
    "ん？ #INMUKING",
@@ -5756,22 +5776,11 @@
   ],
   [
    "niconico",
-   "sm46722815",
-   "INMU KING / レトロゲーム風アレンジ",
-   null,
-   61479,
-   1441,
-   1787674978000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46722815/46722815.29224781",
-   "https://www.nicovideo.jp/watch/sm46722815"
-  ],
-  [
-   "niconico",
    "sm46717291",
    "INMU KING / スペイン語アレンジ",
    null,
-   61025,
-   1063,
+   61152,
+   1065,
    1787554461000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46717291/46717291.78859076",
    "https://www.nicovideo.jp/watch/sm46717291"
@@ -5781,8 +5790,8 @@
    "sm46957091",
    "永久保存版　INMU KING",
    null,
-   60352,
-   661,
+   61132,
+   664,
    1792753424000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46957091/46957091.81492270",
    "https://www.nicovideo.jp/watch/sm46957091"
@@ -5866,6 +5875,17 @@
    "https://www.youtube.com/watch?v=k6p_AVusAR8"
   ],
   [
+   "niconico",
+   "ss46908506",
+   "【MV】INMU_KING ショートver.",
+   null,
+   56587,
+   1958,
+   1791620943000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46908506/46908506.37105698",
+   "https://www.nicovideo.jp/watch/ss46908506"
+  ],
+  [
    "youtube",
    "DtUCCpPb_Tg",
    "【MV】INMU KING / YAJU-MC　ぷろたん　あっすんコラボでまさかの獄中結婚事件について暴露…やっぱり名古屋嬢は気合入りすぎ？Ver.　feat.ゆいぴす",
@@ -5875,17 +5895,6 @@
    1795921210000,
    "https://i.ytimg.com/vi/DtUCCpPb_Tg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=DtUCCpPb_Tg"
-  ],
-  [
-   "niconico",
-   "ss46908506",
-   "【MV】INMU_KING ショートver.",
-   null,
-   55722,
-   1951,
-   1791620943000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46908506/46908506.37105698",
-   "https://www.nicovideo.jp/watch/ss46908506"
   ],
   [
    "youtube",
@@ -5903,8 +5912,8 @@
    "sm46978214",
    "ホモと見るプ○キュアで完全再現されたINMU_KINGのMV",
    null,
-   54261,
-   1173,
+   54409,
+   1174,
    1793228346000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46978214/46978214.23927639",
    "https://www.nicovideo.jp/watch/sm46978214"
@@ -6059,8 +6068,8 @@
    "sm46971696",
    "【MV】GENRO KING/HIROBUMI-MC【INMU KING】",
    null,
-   49774,
-   1251,
+   49966,
+   1253,
    1793081565000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46971696/46971696.51515643",
    "https://www.nicovideo.jp/watch/sm46971696"
@@ -6088,6 +6097,17 @@
    "https://www.youtube.com/watch?v=zeEdCPx9JSg"
   ],
   [
+   "niconico",
+   "sm46956119",
+   "French Emperor ～お前 不可能なさスギ～　ナポレオン　inmu king",
+   null,
+   48163,
+   1204,
+   1792737590000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46956119/46956119.40289954",
+   "https://www.nicovideo.jp/watch/sm46956119"
+  ],
+  [
    "youtube",
    "89e2qpUQrhU",
    "INMU KINGのAI使用が巧みすぎる件 #shorts",
@@ -6097,17 +6117,6 @@
    1794538818000,
    "https://i.ytimg.com/vi/89e2qpUQrhU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=89e2qpUQrhU"
-  ],
-  [
-   "niconico",
-   "sm46956119",
-   "French Emperor ～お前 不可能なさスギ～　ナポレオン　inmu king",
-   null,
-   47857,
-   1204,
-   1792737590000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46956119/46956119.40289954",
-   "https://www.nicovideo.jp/watch/sm46956119"
   ],
   [
    "youtube",
@@ -6147,7 +6156,7 @@
    "sm46970780",
    "【フル公開しました】ノムリッシュINMU KING feat.四国めたん",
    null,
-   46452,
+   46474,
    2051,
    1793098800000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46970780/46970780.42343993",
@@ -6202,7 +6211,7 @@
    "sm46832602",
    "INMU KING 叩いてみた",
    null,
-   44633,
+   44690,
    1182,
    1790154000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46832602/46832602.58211678",
@@ -6246,7 +6255,7 @@
    "sm46768862",
    "【完全版】INMU KINGの元ネタ・登場人物を解説【歌詞・映像】",
    null,
-   43468,
+   43495,
    1085,
    1788684226000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46768862/46768862.37349580",
@@ -6331,6 +6340,17 @@
    "https://www.youtube.com/watch?v=N3YIBQwaLbU"
   ],
   [
+   "niconico",
+   "sm46686099",
+   "INMU KING / YAJU-MC | THE INMU TAKE【最速歌ってみた】",
+   null,
+   37922,
+   1105,
+   1787059118000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46686099/46686099.97281686",
+   "https://www.nicovideo.jp/watch/sm46686099"
+  ],
+  [
    "youtube",
    "TXgN5hpHJVw",
    "MONTAGEM INMU KING",
@@ -6340,17 +6360,6 @@
    1795786321000,
    "https://i.ytimg.com/vi/TXgN5hpHJVw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=TXgN5hpHJVw"
-  ],
-  [
-   "niconico",
-   "sm46686099",
-   "INMU KING / YAJU-MC | THE INMU TAKE【最速歌ってみた】",
-   null,
-   37830,
-   1102,
-   1787059118000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46686099/46686099.97281686",
-   "https://www.nicovideo.jp/watch/sm46686099"
   ],
   [
    "youtube",
@@ -6434,8 +6443,8 @@
    "sm46984608",
    "【INMU KING】GAKUMASU KING",
    null,
-   35645,
-   423,
+   35817,
+   424,
    1793364832000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46984608/46984608.31508052",
    "https://www.nicovideo.jp/watch/sm46984608"
@@ -6463,6 +6472,17 @@
    "https://www.youtube.com/watch?v=6pAkkVE22qY"
   ],
   [
+   "niconico",
+   "sm46714837",
+   "INMU KING.ＤＪリミックス風.suno",
+   null,
+   35184,
+   757,
+   1787491770000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46714837/46714837.68483084",
+   "https://www.nicovideo.jp/watch/sm46714837"
+  ],
+  [
    "youtube",
    "A4GdNwONRJA",
    "INMU KING/ゆいとVer.",
@@ -6475,25 +6495,25 @@
   ],
   [
    "niconico",
-   "sm46714837",
-   "INMU KING.ＤＪリミックス風.suno",
-   null,
-   35090,
-   756,
-   1787491770000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46714837/46714837.68483084",
-   "https://www.nicovideo.jp/watch/sm46714837"
-  ],
-  [
-   "niconico",
    "sm46722433",
    "【完全再現】INMU KING 踊ってみた【フルver】",
    null,
-   34932,
+   34978,
    1136,
    1787667752000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46722433/46722433.20596297",
    "https://www.nicovideo.jp/watch/sm46722433"
+  ],
+  [
+   "youtube",
+   "s-my9pjIgrU",
+   "INMUKING、遂にヨドバシカメラにまで侵略してしまう🤯 #おもしろ #話題",
+   "とある家庭の自宅警備員",
+   34743,
+   529,
+   1794812402000,
+   "https://i.ytimg.com/vi/s-my9pjIgrU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=s-my9pjIgrU"
   ],
   [
    "youtube",
@@ -6551,23 +6571,12 @@
    "https://www.youtube.com/watch?v=3ZXkktv5yTQ"
   ],
   [
-   "youtube",
-   "s-my9pjIgrU",
-   "INMUKING、遂にヨドバシカメラにまで侵略してしまう🤯 #おもしろ #話題",
-   "とある家庭の自宅警備員",
-   34250,
-   524,
-   1794812402000,
-   "https://i.ytimg.com/vi/s-my9pjIgrU/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=s-my9pjIgrU"
-  ],
-  [
    "niconico",
    "sm46655158",
    "【うごメモ風加工】INMUKING",
    null,
-   34135,
-   325,
+   34179,
+   326,
    1786449666000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46655158/46655158.25892730",
    "https://www.nicovideo.jp/watch/sm46655158"
@@ -6687,8 +6696,8 @@
    "sm46713666",
    "INMU KING 踊ってみた",
    null,
-   31472,
-   874,
+   31510,
+   875,
    1787480340000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46713666/46713666.16582411",
    "https://www.nicovideo.jp/watch/sm46713666"
@@ -6698,8 +6707,8 @@
    "sm46760523",
    "INMU KING Jazz Pop 【四国めたんカバー】",
    null,
-   30803,
-   892,
+   30851,
+   893,
    1788689940000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46760523/46760523.382834",
    "https://www.nicovideo.jp/watch/sm46760523"
@@ -6731,8 +6740,8 @@
    "sm46964985",
    "INMU KINGが削除される→各方面への影響がヤバい…",
    null,
-   29958,
-   1024,
+   30029,
+   1026,
    1792926000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46964985/46964985.38370368",
    "https://www.nicovideo.jp/watch/sm46964985"
@@ -6749,6 +6758,17 @@
    "https://www.youtube.com/watch?v=8KcpLeGJGTo"
   ],
   [
+   "niconico",
+   "sm46719204",
+   "【10万コメ】INMU KING / YAJU-MC",
+   null,
+   29756,
+   346,
+   1787584065000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46719204/46719204.45551809",
+   "https://www.nicovideo.jp/watch/sm46719204"
+  ],
+  [
    "youtube",
    "K_SI07cW3lE",
    "INMU KING (HOST KING) #ai",
@@ -6758,17 +6778,6 @@
    1794840505000,
    "https://i.ytimg.com/vi/K_SI07cW3lE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=K_SI07cW3lE"
-  ],
-  [
-   "niconico",
-   "sm46719204",
-   "【10万コメ】INMU KING / YAJU-MC",
-   null,
-   29707,
-   346,
-   1787584065000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46719204/46719204.45551809",
-   "https://www.nicovideo.jp/watch/sm46719204"
   ],
   [
    "youtube",
@@ -6819,7 +6828,7 @@
    "sm46866131",
    "INMU KING(ブリカス)　お前領土広げスギ",
    null,
-   28496,
+   28558,
    681,
    1790762400000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46866131/46866131.15314535",
@@ -6837,6 +6846,17 @@
    "https://www.youtube.com/watch?v=h_ky3x2YLN8"
   ],
   [
+   "niconico",
+   "sm46901132",
+   "INMU KING (アメリカ) #ai お前戦争しスギ",
+   null,
+   27657,
+   624,
+   1791457161000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46901132/46901132.97881920",
+   "https://www.nicovideo.jp/watch/sm46901132"
+  ],
+  [
    "youtube",
    "-jsHgtmlGt4",
    "【MV】 INMU KING (修正版)/YAJU-MC",
@@ -6846,17 +6866,6 @@
    1794216616000,
    "https://i.ytimg.com/vi/-jsHgtmlGt4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=-jsHgtmlGt4"
-  ],
-  [
-   "niconico",
-   "sm46901132",
-   "INMU KING (アメリカ) #ai お前戦争しスギ",
-   null,
-   27599,
-   624,
-   1791457161000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46901132/46901132.97881920",
-   "https://www.nicovideo.jp/watch/sm46901132"
   ],
   [
    "youtube",
@@ -6885,8 +6894,8 @@
    "sm46719238",
    "ヰンムの王 ～INMU KING～ / 田所浩二【昭和歌謡風】",
    null,
-   26458,
-   631,
+   26540,
+   632,
    1787584393000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46719238/46719238.63903968",
    "https://www.nicovideo.jp/watch/sm46719238"
@@ -6929,7 +6938,7 @@
    "sm46787992",
    "INMU KING.冥界風.suno",
    null,
-   25593,
+   25654,
    706,
    1789118737000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46787992/46787992.53040457",
@@ -6962,11 +6971,22 @@
    "sm46933039",
    "INMU_KINGブームに便乗させられるYAJU&amp;U猫",
    null,
-   24775,
-   568,
+   24830,
+   569,
    1792160762000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46933039/46933039.7780742",
    "https://www.nicovideo.jp/watch/sm46933039"
+  ],
+  [
+   "niconico",
+   "sm46719550",
+   "INMU KING / モンゴル語アレンジ",
+   null,
+   24667,
+   384,
+   1787592821000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46719550/46719550.70031362",
+   "https://www.nicovideo.jp/watch/sm46719550"
   ],
   [
    "youtube",
@@ -6981,21 +7001,10 @@
   ],
   [
    "niconico",
-   "sm46719550",
-   "INMU KING / モンゴル語アレンジ",
-   null,
-   24613,
-   384,
-   1787592821000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46719550/46719550.70031362",
-   "https://www.nicovideo.jp/watch/sm46719550"
-  ],
-  [
-   "niconico",
    "sm46778250",
    "INMU KING(甲子園)",
    null,
-   24593,
+   24620,
    423,
    1788909000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46778250/46778250.58901245",
@@ -7022,6 +7031,17 @@
    1794308420000,
    "https://i.ytimg.com/vi/Cal-e8QGMlc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Cal-e8QGMlc"
+  ],
+  [
+   "niconico",
+   "ss46982970",
+   "ノムリッシュINMU KING faet.四国めたん(Short ver.)",
+   null,
+   24170,
+   379,
+   1793358000000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46982970/46982970.59610624",
+   "https://www.nicovideo.jp/watch/ss46982970"
   ],
   [
    "youtube",
@@ -7087,7 +7107,7 @@
    "sm46715321",
    "Fighting INMU KING Way / 宮舞モカ",
    null,
-   23296,
+   23332,
    357,
    1787496963000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46715321/46715321.80710573",
@@ -7105,17 +7125,6 @@
    "https://www.youtube.com/watch?v=0QsoK9l0V0A"
   ],
   [
-   "niconico",
-   "ss46982970",
-   "ノムリッシュINMU KING faet.四国めたん(Short ver.)",
-   null,
-   23250,
-   356,
-   1793358000000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46982970/46982970.59610624",
-   "https://www.nicovideo.jp/watch/ss46982970"
-  ],
-  [
    "youtube",
    "mIXmzMpH0Xo",
    "FURIN KING / ジェンスン・フアン（INMU KING 替え歌）",
@@ -7131,8 +7140,8 @@
    "sm46713869",
    "2拍目と4拍目が入れ替わったINMU KING",
    null,
-   22820,
-   648,
+   22907,
+   651,
    1787480999000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46713869/46713869.93370231",
    "https://www.nicovideo.jp/watch/sm46713869"
@@ -7186,11 +7195,22 @@
    "sm46747019",
    "INMU KING / フランス語アレンジ",
    null,
-   22462,
+   22534,
    343,
    1788188643000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46747019/46747019.32509552",
    "https://www.nicovideo.jp/watch/sm46747019"
+  ],
+  [
+   "niconico",
+   "sm47025905",
+   "【MV】JIMIN KING/KAKUSAN - MC【INMU KING】",
+   null,
+   22373,
+   714,
+   1794214800000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47025905/47025905.18714872",
+   "https://www.nicovideo.jp/watch/sm47025905"
   ],
   [
    "youtube",
@@ -7205,14 +7225,14 @@
   ],
   [
    "niconico",
-   "sm47025905",
-   "【MV】JIMIN KING/KAKUSAN - MC【INMU KING】",
+   "sm47024319",
+   "【MV】INMU KING / YAJU-MC【YouTube用修正版】",
    null,
-   22199,
-   713,
-   1794214800000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47025905/47025905.18714872",
-   "https://www.nicovideo.jp/watch/sm47025905"
+   22153,
+   196,
+   1794149099000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47024319/47024319.55788006",
+   "https://www.nicovideo.jp/watch/sm47024319"
   ],
   [
    "youtube",
@@ -7237,17 +7257,6 @@
    "https://www.youtube.com/watch?v=z-QwNWBdNg4"
   ],
   [
-   "niconico",
-   "sm47024319",
-   "【MV】INMU KING / YAJU-MC【YouTube用修正版】",
-   null,
-   21846,
-   194,
-   1794149099000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47024319/47024319.55788006",
-   "https://www.nicovideo.jp/watch/sm47024319"
-  ],
-  [
    "youtube",
    "mDTjHP0vM1A",
    "試合でINMUKINGやる奴　#shorts #柔道#漫画",
@@ -7257,6 +7266,17 @@
    1795163426000,
    "https://i.ytimg.com/vi/mDTjHP0vM1A/hqdefault.jpg",
    "https://www.youtube.com/watch?v=mDTjHP0vM1A"
+  ],
+  [
+   "niconico",
+   "sm46848684",
+   "お前やりませんねスギ【INMU KING同人】",
+   null,
+   21370,
+   174,
+   1790390978000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46848684/46848684.92555943",
+   "https://www.nicovideo.jp/watch/sm46848684"
   ],
   [
    "youtube",
@@ -7272,21 +7292,10 @@
   ],
   [
    "niconico",
-   "sm46848684",
-   "お前やりませんねスギ【INMU KING同人】",
-   null,
-   21322,
-   173,
-   1790390978000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46848684/46848684.92555943",
-   "https://www.nicovideo.jp/watch/sm46848684"
-  ],
-  [
-   "niconico",
    "sm46757827",
    "INMU KING（北朝鮮）",
    null,
-   21194,
+   21217,
    226,
    1788454835000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46757827/46757827.58240866",
@@ -7319,11 +7328,33 @@
    "sm46688230",
    "【ニコニコ動画】INMU KING 全コメント動画（57000コメ）",
    null,
-   20726,
+   20789,
    206,
    1787113356000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46688230/46688230.5649591",
    "https://www.nicovideo.jp/watch/sm46688230"
+  ],
+  [
+   "youtube",
+   "ZDtJ14UTiQI",
+   "怖い父にINMU KINGで歌詞ドッキリしたらｗｗｗｗ #歌詞ドッキリ＃LINE＃ピヨルカ＃野獣先輩",
+   "ピヨルカ",
+   20569,
+   289,
+   1795590038000,
+   "https://i.ytimg.com/vi/ZDtJ14UTiQI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ZDtJ14UTiQI"
+  ],
+  [
+   "niconico",
+   "sm46717657",
+   "INMU KING (Future Bass Ver).AI",
+   null,
+   20243,
+   576,
+   1787560722000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46717657/46717657.29579380",
+   "https://www.nicovideo.jp/watch/sm46717657"
   ],
   [
    "youtube",
@@ -7336,17 +7367,6 @@
    "https://i.ytimg.com/vi/jMfTayjsJHA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jMfTayjsJHA",
    "gone"
-  ],
-  [
-   "niconico",
-   "sm46717657",
-   "INMU KING (Future Bass Ver).AI",
-   null,
-   20202,
-   576,
-   1787560722000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46717657/46717657.29579380",
-   "https://www.nicovideo.jp/watch/sm46717657"
   ],
   [
    "youtube",
@@ -7372,17 +7392,6 @@
   ],
   [
    "youtube",
-   "ZDtJ14UTiQI",
-   "怖い父にINMU KINGで歌詞ドッキリしたらｗｗｗｗ #歌詞ドッキリ＃LINE＃ピヨルカ＃野獣先輩",
-   "ピヨルカ",
-   19942,
-   285,
-   1795590038000,
-   "https://i.ytimg.com/vi/ZDtJ14UTiQI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ZDtJ14UTiQI"
-  ],
-  [
-   "youtube",
    "UoPlR_fsB6c",
    "INMU KINGは推定何ヶ国で広がっている？#質問回答 #バズれ",
    "あーと地理系",
@@ -7397,8 +7406,8 @@
    "sm46678485",
    "INMU KING(修整版)",
    null,
-   19607,
-   101,
+   19629,
+   102,
    1786885721000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46678485/46678485.9207350",
    "https://www.nicovideo.jp/watch/sm46678485"
@@ -7463,7 +7472,7 @@
    "sm46686215",
    "何がINMU KINGだよこちとらデビュー5日目でINMU QUEENだ馬鹿野郎",
    null,
-   18470,
+   18502,
    710,
    1787061595000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46686215/46686215.34252140",
@@ -7474,8 +7483,8 @@
    "ss46673170",
    "INMU KINGとUNDEAD 相性良い説",
    null,
-   18299,
-   579,
+   18383,
+   582,
    1786791444000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46673170/46673170.64525659",
    "https://www.nicovideo.jp/watch/ss46673170"
@@ -7485,11 +7494,22 @@
    "sm46794192",
    "INMU KING (Wakatte TV)",
    null,
-   18159,
+   18182,
    104,
    1789231028000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46794192/46794192.58753934",
    "https://www.nicovideo.jp/watch/sm46794192"
+  ],
+  [
+   "niconico",
+   "sm46680823",
+   "【4万コメ】INMU KING / YAJU-MC",
+   null,
+   18141,
+   215,
+   1786948935000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46680823/46680823.63405448",
+   "https://www.nicovideo.jp/watch/sm46680823"
   ],
   [
    "youtube",
@@ -7501,17 +7521,6 @@
    1794986657000,
    "https://i.ytimg.com/vi/DFYKLJwd6qU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=DFYKLJwd6qU"
-  ],
-  [
-   "niconico",
-   "sm46680823",
-   "【4万コメ】INMU KING / YAJU-MC",
-   null,
-   18111,
-   215,
-   1786948935000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46680823/46680823.63405448",
-   "https://www.nicovideo.jp/watch/sm46680823"
   ],
   [
    "youtube",
@@ -7529,8 +7538,8 @@
    "sm46711162",
    "INMU KING/宮舞モカ",
    null,
-   17934,
-   256,
+   17952,
+   257,
    1787444616000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46711162/46711162.92598295",
    "https://www.nicovideo.jp/watch/sm46711162"
@@ -7547,6 +7556,17 @@
    "https://www.youtube.com/watch?v=eVQIRQarQsI"
   ],
   [
+   "niconico",
+   "sm47001567",
+   "ホモと見るINMU_KINGを踊る幼稚園児",
+   null,
+   17241,
+   141,
+   1793660705000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47001567/47001567.49176703",
+   "https://www.nicovideo.jp/watch/sm47001567"
+  ],
+  [
    "youtube",
    "pHcHux5duRY",
    "【INMUKING】マイクラのランプだけで再現してみた #inmuking #shorts #minecraft #マインクラフト #マイクラ",
@@ -7556,17 +7576,6 @@
    1794034679000,
    "https://i.ytimg.com/vi/pHcHux5duRY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=pHcHux5duRY"
-  ],
-  [
-   "niconico",
-   "sm47001567",
-   "ホモと見るINMU_KINGを踊る幼稚園児",
-   null,
-   17230,
-   141,
-   1793660705000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47001567/47001567.49176703",
-   "https://www.nicovideo.jp/watch/sm47001567"
   ],
   [
    "youtube",
@@ -7595,8 +7604,8 @@
    "sm46928843",
    "【INMUKING】DEMON KING【鬼滅の刃】",
    null,
-   16827,
-   198,
+   16854,
+   199,
    1792063486000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46928843/46928843.89548679",
    "https://www.nicovideo.jp/watch/sm46928843"
@@ -7646,6 +7655,28 @@
    "https://www.youtube.com/watch?v=Y-3761Eks0E"
   ],
   [
+   "niconico",
+   "sm47009530",
+   "INMU KING　ベース　演奏してみた",
+   null,
+   16271,
+   898,
+   1793854169000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47009530/47009530.98606843",
+   "https://www.nicovideo.jp/watch/sm47009530"
+  ],
+  [
+   "youtube",
+   "ZUs33Jc0Cl8",
+   "トイレでできたらINMU KINGがヤバすぎてwww #shorts",
+   "To~no",
+   16238,
+   586,
+   1795168807000,
+   "https://i.ytimg.com/vi/ZUs33Jc0Cl8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ZUs33Jc0Cl8"
+  ],
+  [
    "youtube",
    "Nq5TsqpLLPk",
    "三味線でINMUKINGを弾くらしいんだけど",
@@ -7658,14 +7689,14 @@
   ],
   [
    "niconico",
-   "sm47009530",
-   "INMU KING　ベース　演奏してみた",
+   "sm46908483",
+   "【音声のみ】INMUKING(出荷版)× INMUKING(最終選別ボツ版)【マッシュアップ】",
    null,
-   16185,
-   894,
-   1793854169000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47009530/47009530.98606843",
-   "https://www.nicovideo.jp/watch/sm47009530"
+   16123,
+   600,
+   1791621342000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46908483/46908483.74610895",
+   "https://www.nicovideo.jp/watch/sm46908483"
   ],
   [
    "youtube",
@@ -7680,26 +7711,15 @@
    "gone"
   ],
   [
-   "youtube",
-   "ZUs33Jc0Cl8",
-   "トイレでできたらINMU KINGがヤバすぎてwww #shorts",
-   "To~no",
-   16070,
-   582,
-   1795168807000,
-   "https://i.ytimg.com/vi/ZUs33Jc0Cl8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ZUs33Jc0Cl8"
-  ],
-  [
    "niconico",
-   "sm46908483",
-   "【音声のみ】INMUKING(出荷版)× INMUKING(最終選別ボツ版)【マッシュアップ】",
+   "sm46699517",
+   "重音テト「INMU KINGフルバージョン もうカラオケに入ってんじゃん」",
    null,
-   16020,
-   599,
-   1791621342000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46908483/46908483.74610895",
-   "https://www.nicovideo.jp/watch/sm46908483"
+   16056,
+   326,
+   1787297034000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46699517/46699517.15076685",
+   "https://www.nicovideo.jp/watch/sm46699517"
   ],
   [
    "youtube",
@@ -7711,17 +7731,6 @@
    1794050802000,
    "https://i.ytimg.com/vi/8Lw0aWIunLU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=8Lw0aWIunLU"
-  ],
-  [
-   "niconico",
-   "sm46699517",
-   "重音テト「INMU KINGフルバージョン もうカラオケに入ってんじゃん」",
-   null,
-   16014,
-   326,
-   1787297034000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46699517/46699517.15076685",
-   "https://www.nicovideo.jp/watch/sm46699517"
   ],
   [
    "youtube",
@@ -7772,8 +7781,8 @@
    "sm46708351",
    "INMU KINGがTV番組だった世界（提供15秒尺+OP89秒尺）おまけもありますねぇ！",
    null,
-   15694,
-   178,
+   15727,
+   179,
    1787393140000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46708351/46708351.40482878",
    "https://www.nicovideo.jp/watch/sm46708351"
@@ -7838,7 +7847,7 @@
    "sm46741482",
    "ホモと見るINMU KING好きすぎてPCの前独占する猫",
    null,
-   15411,
+   15418,
    346,
    1788085634000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46741482/46741482.42585624",
@@ -7879,6 +7888,28 @@
   ],
   [
    "youtube",
+   "P-EI8_7lQTM",
+   "【新作】インドのINMU KING #bollywood #bollywoodsongs  疲れからか、インドに観光に来てしまった田所浩二。 宮殿が出した王の条件とは…",
+   "みほ（みみ）",
+   15141,
+   153,
+   1795614019000,
+   "https://i.ytimg.com/vi/P-EI8_7lQTM/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=P-EI8_7lQTM"
+  ],
+  [
+   "niconico",
+   "sm47056315",
+   "ホモと見る真面目な公開討論で突然INMU KINGのポーズをしながら「お前やりますねぇスギ」と言う台湾の政治家兄貴",
+   null,
+   15045,
+   290,
+   1794895862000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47056315/47056315.41577015",
+   "https://www.nicovideo.jp/watch/sm47056315"
+  ],
+  [
+   "youtube",
    "36WA1ztTGDk",
    "INMU KING  owピアノ部",
    "トロール76",
@@ -7901,17 +7932,6 @@
   ],
   [
    "youtube",
-   "P-EI8_7lQTM",
-   "【新作】インドのINMU KING #bollywood #bollywoodsongs  疲れからか、インドに観光に来てしまった田所浩二。 宮殿が出した王の条件とは…",
-   "みほ（みみ）",
-   14907,
-   151,
-   1795614019000,
-   "https://i.ytimg.com/vi/P-EI8_7lQTM/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=P-EI8_7lQTM"
-  ],
-  [
-   "youtube",
    "NFu7Vc2rTys",
    "INMU KING trombone tutorial",
    "Danny Kirkhum",
@@ -7923,25 +7943,25 @@
   ],
   [
    "niconico",
-   "sm47056315",
-   "ホモと見る真面目な公開討論で突然INMU KINGのポーズをしながら「お前やりますねぇスギ」と言う台湾の政治家兄貴",
-   null,
-   14748,
-   286,
-   1794895862000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47056315/47056315.41577015",
-   "https://www.nicovideo.jp/watch/sm47056315"
-  ],
-  [
-   "niconico",
    "sm46981898",
    "【速報】INMU KING 逮捕者を出す",
    null,
-   14513,
+   14555,
    1188,
    1793304005000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46981898/46981898.29345566",
    "https://www.nicovideo.jp/watch/sm46981898"
+  ],
+  [
+   "youtube",
+   "Hs_YwoNvFaQ",
+   "【￼㊗️1万再生】INMU KINGのサビ！　#inmuking",
+   "うい",
+   14523,
+   162,
+   1795260304000,
+   "https://i.ytimg.com/vi/Hs_YwoNvFaQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Hs_YwoNvFaQ"
   ],
   [
    "youtube",
@@ -7956,17 +7976,6 @@
   ],
   [
    "youtube",
-   "Hs_YwoNvFaQ",
-   "【￼㊗️1万再生】INMU KINGのサビ！　#inmuking",
-   "うい",
-   14397,
-   162,
-   1795260304000,
-   "https://i.ytimg.com/vi/Hs_YwoNvFaQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Hs_YwoNvFaQ"
-  ],
-  [
-   "youtube",
    "3wQjWA91Xpc",
    "INMU KING ロナルド・雷電将軍・レグルスまで踊らされる…【全員解説パート71】#INMUKING",
    "地球(公式)",
@@ -7975,6 +7984,17 @@
    1795825486000,
    "https://i.ytimg.com/vi/3wQjWA91Xpc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=3wQjWA91Xpc"
+  ],
+  [
+   "niconico",
+   "sm47002713",
+   "【SI MV】WORLD KING / DJ Trump 【INMU KING】",
+   null,
+   14287,
+   315,
+   1793690367000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47002713/47002713.39608537",
+   "https://www.nicovideo.jp/watch/sm47002713"
   ],
   [
    "youtube",
@@ -7997,17 +8017,6 @@
    1795211332000,
    "https://i.ytimg.com/vi/mHCFGzftJ0A/hqdefault.jpg",
    "https://www.youtube.com/watch?v=mHCFGzftJ0A"
-  ],
-  [
-   "niconico",
-   "sm47002713",
-   "【SI MV】WORLD KING / DJ Trump 【INMU KING】",
-   null,
-   14159,
-   311,
-   1793690367000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47002713/47002713.39608537",
-   "https://www.nicovideo.jp/watch/sm47002713"
   ],
   [
    "youtube",
@@ -8036,8 +8045,8 @@
    "sm46779030",
    "INMU KING(オーケストラ)",
    null,
-   13844,
-   283,
+   13870,
+   284,
    1789031400000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46779030/46779030.6642231",
    "https://www.nicovideo.jp/watch/sm46779030"
@@ -8052,6 +8061,17 @@
    1795776300000,
    "https://i.ytimg.com/vi/AjtowtuuI_w/hqdefault.jpg",
    "https://www.youtube.com/watch?v=AjtowtuuI_w"
+  ],
+  [
+   "niconico",
+   "sm46973814",
+   "ホモと見るINMU_KINGを熱唱するひろゆき",
+   null,
+   13629,
+   48,
+   1793111863000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46973814/46973814.66613783",
+   "https://www.nicovideo.jp/watch/sm46973814"
   ],
   [
    "youtube",
@@ -8091,8 +8111,8 @@
    "sm46725301",
    "【リズム天国】INMU KING",
    null,
-   13527,
-   378,
+   13553,
+   379,
    1787743329000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46725301/46725301.69878462",
    "https://www.nicovideo.jp/watch/sm46725301"
@@ -8157,7 +8177,7 @@
    "sm46833819",
    "INMU KING - 歌ってみた＆演奏してみた＆踊ってみた",
    null,
-   12946,
+   12952,
    565,
    1790251200000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46833819/46833819.56943838",
@@ -8179,7 +8199,7 @@
    "sm46863014",
    "INMU_KING撮影中に乱入される放送事故.24hTV",
    null,
-   12912,
+   12920,
    1138,
    1790676070000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46863014/46863014.29394136",
@@ -8208,23 +8228,12 @@
    "https://www.youtube.com/watch?v=_olJcyIIdNk"
   ],
   [
-   "niconico",
-   "sm46973814",
-   "ホモと見るINMU_KINGを熱唱するひろゆき",
-   null,
-   12514,
-   43,
-   1793111863000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46973814/46973814.66613783",
-   "https://www.nicovideo.jp/watch/sm46973814"
-  ],
-  [
    "youtube",
    "unvnWMOkSX0",
    "サブスクのお礼にINMUKINGを踊るむらまこ【2026/11/12】",
    "むらまこ楽しい切り抜き",
-   12425,
-   79,
+   12552,
+   80,
    1794538281000,
    "https://i.ytimg.com/vi/unvnWMOkSX0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=unvnWMOkSX0"
@@ -8297,21 +8306,10 @@
   ],
   [
    "niconico",
-   "sm46677603",
-   "下北沢に住んでるピアノやってる奴【INMU KING AI Arrange】",
-   null,
-   12088,
-   245,
-   1786875210000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46677603/46677603.92402045",
-   "https://www.nicovideo.jp/watch/sm46677603"
-  ],
-  [
-   "niconico",
    "sm46913189",
    "INMU KING(八田與一(悪))",
    null,
-   12049,
+   12117,
    170,
    1791712893000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46913189/46913189.68225011",
@@ -8322,11 +8320,22 @@
    "sm46985994",
    "【MV】INMU KING / 豊川祥子",
    null,
-   12031,
+   12113,
    290,
    1793402394000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46985994/46985994.21808243",
    "https://www.nicovideo.jp/watch/sm46985994"
+  ],
+  [
+   "niconico",
+   "sm46677603",
+   "下北沢に住んでるピアノやってる奴【INMU KING AI Arrange】",
+   null,
+   12104,
+   245,
+   1786875210000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46677603/46677603.92402045",
+   "https://www.nicovideo.jp/watch/sm46677603"
   ],
   [
    "youtube",
@@ -8422,7 +8431,7 @@
    "sm46761973",
    "INMU KING / 南アフリカ風アレンジ",
    null,
-   11342,
+   11371,
    160,
    1788545254000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46761973/46761973.28923774",
@@ -8466,7 +8475,7 @@
    "sm46778709",
    "INMU KING(電波ソング)",
    null,
-   11192,
+   11204,
    122,
    1788945000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46778709/46778709.56339427",
@@ -8488,7 +8497,7 @@
    "-GzyUSUHzew",
    "台湾の学校でのINMUKING",
    "しかねこ",
-   11117,
+   11132,
    139,
    1794392108000,
    "https://i.ytimg.com/vi/-GzyUSUHzew/hqdefault.jpg",
@@ -8543,7 +8552,7 @@
    "sm46675088",
    "INMU KING×フレッシュプリキュアED 比較",
    null,
-   10749,
+   10753,
    128,
    1786833235000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46675088/46675088.33974776",
@@ -8561,6 +8570,17 @@
    "https://www.youtube.com/watch?v=TMLQAYm3Too"
   ],
   [
+   "niconico",
+   "sm46808572",
+   "INMU KING English ver(Fanmade)",
+   null,
+   10687,
+   172,
+   1789566062000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46808572/46808572.95857721",
+   "https://www.nicovideo.jp/watch/sm46808572"
+  ],
+  [
    "youtube",
    "PFnzvgInHNo",
    "inmu kingの力を借りました...",
@@ -8573,14 +8593,14 @@
   ],
   [
    "niconico",
-   "sm46808572",
-   "INMU KING English ver(Fanmade)",
+   "sm47013801",
+   "【INMU KING】本家YURI KING キュアアルカナ・シャドウ エディション | Cure Arcana Shadow Edition【修正後バージョン】",
    null,
-   10642,
-   172,
-   1789566062000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46808572/46808572.95857721",
-   "https://www.nicovideo.jp/watch/sm46808572"
+   10660,
+   228,
+   1793947876000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47013801/47013801.45540558",
+   "https://www.nicovideo.jp/watch/sm47013801"
   ],
   [
    "youtube",
@@ -8628,6 +8648,17 @@
    "gone"
   ],
   [
+   "niconico",
+   "sm47058248",
+   "INMU KING撮影中に幽体離脱してしまった先輩",
+   null,
+   10528,
+   624,
+   1794927221000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47058248/47058248.71378970",
+   "https://www.nicovideo.jp/watch/sm47058248"
+  ],
+  [
    "youtube",
    "X8Udoz0PDJM",
    "【朗報】プロ野球、楽天の辰巳選手、INMUKINGを踊ってしまうwww #おもしろ #野球 #ダンス",
@@ -8639,17 +8670,6 @@
    "https://www.youtube.com/watch?v=X8Udoz0PDJM"
   ],
   [
-   "niconico",
-   "sm47058248",
-   "INMU KING撮影中に幽体離脱してしまった先輩",
-   null,
-   10424,
-   622,
-   1794927221000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47058248/47058248.71378970",
-   "https://www.nicovideo.jp/watch/sm47058248"
-  ],
-  [
    "youtube",
    "VWuIfRMTmoQ",
    "【INMU KING】SEED KING【機動戦士ガンダムSEED】",
@@ -8659,17 +8679,6 @@
    1794625206000,
    "https://i.ytimg.com/vi/VWuIfRMTmoQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=VWuIfRMTmoQ"
-  ],
-  [
-   "niconico",
-   "sm47013801",
-   "【INMU KING】本家YURI KING キュアアルカナ・シャドウ エディション | Cure Arcana Shadow Edition【修正後バージョン】",
-   null,
-   10351,
-   226,
-   1793947876000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47013801/47013801.45540558",
-   "https://www.nicovideo.jp/watch/sm47013801"
   ],
   [
    "youtube",
@@ -8687,11 +8696,22 @@
    "sm46735075",
    "INMU KING India",
    null,
-   10104,
+   10127,
    171,
    1787971932000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46735075/46735075.78552545",
    "https://www.nicovideo.jp/watch/sm46735075"
+  ],
+  [
+   "niconico",
+   "sm46853566",
+   "ローカルでつくるINMU KING作成講座",
+   null,
+   10001,
+   329,
+   1790484132000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46853566/46853566.49029818",
+   "https://www.nicovideo.jp/watch/sm46853566"
   ],
   [
    "youtube",
@@ -8703,17 +8723,6 @@
    1795773889000,
    "https://i.ytimg.com/vi/qWWwG83SI9o/hqdefault.jpg",
    "https://www.youtube.com/watch?v=qWWwG83SI9o"
-  ],
-  [
-   "niconico",
-   "sm46853566",
-   "ローカルでつくるINMU KING作成講座",
-   null,
-   9965,
-   328,
-   1790484132000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46853566/46853566.49029818",
-   "https://www.nicovideo.jp/watch/sm46853566"
   ],
   [
    "youtube",
@@ -8731,11 +8740,33 @@
    "ss46838206",
    "INMU KING 叩いてみた（ショートver）",
    null,
-   9765,
+   9848,
    226,
    1790586000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46838206/46838206.1808726",
    "https://www.nicovideo.jp/watch/ss46838206"
+  ],
+  [
+   "niconico",
+   "sm47050093",
+   "Lîlîn KING【INMU KING × エヴァンゲリオン】",
+   null,
+   9763,
+   291,
+   1794743662000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47050093/47050093.70039195",
+   "https://www.nicovideo.jp/watch/sm47050093"
+  ],
+  [
+   "niconico",
+   "sm47062405",
+   "メタモルフォーゼ × INMU KING (Mashup)",
+   null,
+   9695,
+   174,
+   1795031549000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47062405/47062405.44669354",
+   "https://www.nicovideo.jp/watch/sm47062405"
   ],
   [
    "youtube",
@@ -8783,28 +8814,6 @@
    "https://www.youtube.com/watch?v=toiTe89oZXw"
   ],
   [
-   "niconico",
-   "sm47050093",
-   "Lîlîn KING【INMU KING × エヴァンゲリオン】",
-   null,
-   9539,
-   287,
-   1794743662000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47050093/47050093.70039195",
-   "https://www.nicovideo.jp/watch/sm47050093"
-  ],
-  [
-   "niconico",
-   "sm47062405",
-   "メタモルフォーゼ × INMU KING (Mashup)",
-   null,
-   9537,
-   165,
-   1795031549000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47062405/47062405.44669354",
-   "https://www.nicovideo.jp/watch/sm47062405"
-  ],
-  [
    "youtube",
    "kpz2ozgOU1k",
    "【バウンティ】お前環境イスギ #バウンティ #ワンピース #バウンティラッシュ #inmuking",
@@ -8831,11 +8840,22 @@
    "sm46768458",
    "INMU KING(ヴィジュアル系)",
    null,
-   9259,
+   9265,
    196,
    1788685800000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46768458/46768458.36046933",
    "https://www.nicovideo.jp/watch/sm46768458"
+  ],
+  [
+   "niconico",
+   "sm47099868",
+   "INMU KING（遊城十代）",
+   null,
+   9250,
+   208,
+   1795872964000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47099868/47099868.73713830",
+   "https://www.nicovideo.jp/watch/sm47099868"
   ],
   [
    "youtube",
@@ -8919,7 +8939,7 @@
    "sm46829254",
    "【宮舞モカ】INMU KING English Version【Synthesizer V Cover】",
    null,
-   9066,
+   9068,
    138,
    1790005643000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46829254/46829254.74787208",
@@ -8937,6 +8957,28 @@
    "https://www.youtube.com/watch?v=uaX7kg-EbU4"
   ],
   [
+   "niconico",
+   "ss46970331",
+   "ホモと見る配信中にINMU KINGを歌うAIひろゆき",
+   null,
+   8858,
+   31,
+   1793028470000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46970331/46970331.75735718",
+   "https://www.nicovideo.jp/watch/ss46970331"
+  ],
+  [
+   "niconico",
+   "sm46821710",
+   "GNIK_KING（左右対称 INMU_KING）",
+   null,
+   8842,
+   122,
+   1789872300000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46821710/46821710.64080518",
+   "https://www.nicovideo.jp/watch/sm46821710"
+  ],
+  [
    "youtube",
    "Z2TVWPQ2iM0",
    "【MV】INMU KING / YAJU-MC　星乃リア磨童まさをデスドル運営とのツーショットがプチ炎上？無修正ライチャ流出とダブルショックでバースデーイベントに暗雲Ver.　feat.地雷ちゃん",
@@ -8949,25 +8991,14 @@
   ],
   [
    "niconico",
-   "sm46821710",
-   "GNIK_KING（左右対称 INMU_KING）",
+   "sm46958578",
+   "INMU KING（池田大作）",
    null,
-   8813,
-   121,
-   1789872300000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46821710/46821710.64080518",
-   "https://www.nicovideo.jp/watch/sm46821710"
-  ],
-  [
-   "niconico",
-   "ss46970331",
-   "ホモと見る配信中にINMU KINGを歌うAIひろゆき",
-   null,
-   8805,
-   30,
-   1793028470000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46970331/46970331.75735718",
-   "https://www.nicovideo.jp/watch/ss46970331"
+   8777,
+   108,
+   1792786102000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46958578/46958578.82903363",
+   "https://www.nicovideo.jp/watch/sm46958578"
   ],
   [
    "youtube",
@@ -8979,17 +9010,6 @@
    1794297638000,
    "https://i.ytimg.com/vi/536AEcDta_k/hqdefault.jpg",
    "https://www.youtube.com/watch?v=536AEcDta_k"
-  ],
-  [
-   "niconico",
-   "sm46958578",
-   "INMU KING（池田大作）",
-   null,
-   8708,
-   107,
-   1792786102000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46958578/46958578.82903363",
-   "https://www.nicovideo.jp/watch/sm46958578"
   ],
   [
    "niconico",
@@ -9074,11 +9094,22 @@
    "sm46777830",
    "INMU KING feat.四国めたん",
    null,
-   8491,
+   8507,
    407,
    1788873218000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46777830/46777830.91076750",
    "https://www.nicovideo.jp/watch/sm46777830"
+  ],
+  [
+   "niconico",
+   "sm46961336",
+   "ホモと学ぶyoutubeからINMU_KINGが消された理由",
+   null,
+   8395,
+   54,
+   1792842605000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46961336/46961336.66483061",
+   "https://www.nicovideo.jp/watch/sm46961336"
   ],
   [
    "youtube",
@@ -9093,21 +9124,10 @@
   ],
   [
    "niconico",
-   "sm46961336",
-   "ホモと学ぶyoutubeからINMU_KINGが消された理由",
-   null,
-   8366,
-   53,
-   1792842605000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46961336/46961336.66483061",
-   "https://www.nicovideo.jp/watch/sm46961336"
-  ],
-  [
-   "niconico",
    "sm46840513",
    "【ヤニねこ】INMU KING / ヤニねこver【野獣先輩】",
    null,
-   8354,
+   8359,
    66,
    1790247600000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46840513/46840513.75950029",
@@ -9202,6 +9222,17 @@
    "https://www.youtube.com/watch?v=KYt8f2Qu7io"
   ],
   [
+   "niconico",
+   "sm47069337",
+   "ホモと見るスタメン紹介でINMU KINGポーズをするサッカー選手",
+   null,
+   8116,
+   15,
+   1795191443000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47069337/47069337.65928806",
+   "https://www.nicovideo.jp/watch/sm47069337"
+  ],
+  [
    "youtube",
    "dr5OVKRILOM",
    "Bolshevik Leader ～権力を集めスギ～ レーニン INMU KING【黒歴史編】",
@@ -9279,6 +9310,17 @@
    "https://www.youtube.com/watch?v=A1_lxCnRqlc"
   ],
   [
+   "youtube",
+   "YsNRgWTLmfM",
+   "Lîlîn KING【INMU KING × Evangelion】 (English Subtitles)",
+   "Oblivion-404",
+   7834,
+   155,
+   1794906764000,
+   "https://i.ytimg.com/vi/YsNRgWTLmfM/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YsNRgWTLmfM"
+  ],
+  [
    "niconico",
    "sm46774309",
    "INMU KING 多言語サビメドレー",
@@ -9327,7 +9369,7 @@
    "ZRXjadceAN8",
    "🍜 【INMU KING】邊唱邊跳邊發出惡臭【白湯】 #Vtuber #台V #Cover #inmuking",
    "麵音白湯 Paitan",
-   7622,
+   7644,
    0,
    1794562239000,
    "https://i.ytimg.com/vi/ZRXjadceAN8/hqdefault.jpg",
@@ -9335,14 +9377,14 @@
   ],
   [
    "niconico",
-   "sm47069337",
-   "ホモと見るスタメン紹介でINMU KINGポーズをするサッカー選手",
+   "ss46958559",
+   "【MV】INMU_KING 雁木真理 集団いじめ告発され 逆ギレ追い開示 AI",
    null,
-   7544,
-   15,
-   1795191443000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47069337/47069337.65928806",
-   "https://www.nicovideo.jp/watch/sm47069337"
+   7589,
+   636,
+   1792784667000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46958559/46958559.13864306",
+   "https://www.nicovideo.jp/watch/ss46958559"
   ],
   [
    "youtube",
@@ -9354,17 +9396,6 @@
    1795497060000,
    "https://i.ytimg.com/vi/wNOCFt-5kjI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=wNOCFt-5kjI"
-  ],
-  [
-   "niconico",
-   "ss46958559",
-   "【MV】INMU_KING 雁木真理 集団いじめ告発され 逆ギレ追い開示 AI",
-   null,
-   7538,
-   636,
-   1792784667000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46958559/46958559.13864306",
-   "https://www.nicovideo.jp/watch/ss46958559"
   ],
   [
    "youtube",
@@ -9555,17 +9586,6 @@
    "https://www.youtube.com/watch?v=MvpHEUezhsU"
   ],
   [
-   "niconico",
-   "sm47099868",
-   "INMU KING（遊城十代）",
-   null,
-   6699,
-   153,
-   1795872964000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47099868/47099868.73713830",
-   "https://www.nicovideo.jp/watch/sm47099868"
-  ],
-  [
    "youtube",
    "1wJuQk7L3g0",
    "東大で「INMU KING」が大流行してしまう",
@@ -9676,17 +9696,6 @@
    "https://i.ytimg.com/vi/mreuPes-S7Q/hqdefault.jpg",
    "https://www.youtube.com/watch?v=mreuPes-S7Q",
    "gone"
-  ],
-  [
-   "youtube",
-   "YsNRgWTLmfM",
-   "Lîlîn KING【INMU KING × Evangelion】 (English Subtitles)",
-   "Oblivion-404",
-   6475,
-   134,
-   1794906764000,
-   "https://i.ytimg.com/vi/YsNRgWTLmfM/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=YsNRgWTLmfM"
   ],
   [
    "niconico",
@@ -10009,6 +10018,17 @@
    "https://www.youtube.com/watch?v=wObil8YI-Ac"
   ],
   [
+   "niconico",
+   "sm46931222",
+   "INMU_KINGにも貢献した動画サポート宣伝 [満足度931.5% ゴMNTが出資したやつ]",
+   null,
+   5635,
+   1078,
+   1792132787000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46931222/46931222.8464271",
+   "https://www.nicovideo.jp/watch/sm46931222"
+  ],
+  [
    "youtube",
    "5WKKULC53hk",
    "🔴を押してスピードアップ💨 #speed #effects #effect #inmuking",
@@ -10018,17 +10038,6 @@
    1796024379000,
    "https://i.ytimg.com/vi/5WKKULC53hk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=5WKKULC53hk"
-  ],
-  [
-   "niconico",
-   "sm46931222",
-   "INMU_KINGにも貢献した動画サポート宣伝 [満足度931.5% ゴMNTが出資したやつ]",
-   null,
-   5613,
-   1078,
-   1792132787000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46931222/46931222.8464271",
-   "https://www.nicovideo.jp/watch/sm46931222"
   ],
   [
    "youtube",
@@ -10134,7 +10143,7 @@
    "sm46884019",
    "ホモと見る集団でINMUKINGを踊る中国人",
    null,
-   5149,
+   5174,
    48,
    1791128801000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46884019/46884019.88545273",
@@ -10156,11 +10165,22 @@
    "sm46687139",
    "INMUKING踊ってみた兄貴BB.yoshi",
    null,
-   5133,
+   5136,
    100,
    1787072376000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46687139/46687139.78913046",
    "https://www.nicovideo.jp/watch/sm46687139"
+  ],
+  [
+   "niconico",
+   "sm47075130",
+   "【MV】SENGO KING/Fukko - MC【INMU KING】",
+   null,
+   5040,
+   242,
+   1795329378000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47075130/47075130.9900418",
+   "https://www.nicovideo.jp/watch/sm47075130"
   ],
   [
    "youtube",
@@ -10230,17 +10250,6 @@
    "https://www.youtube.com/watch?v=i7i8-_ZYYB0"
   ],
   [
-   "niconico",
-   "sm47075130",
-   "【MV】SENGO KING/Fukko - MC【INMU KING】",
-   null,
-   4940,
-   239,
-   1795329378000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47075130/47075130.9900418",
-   "https://www.nicovideo.jp/watch/sm47075130"
-  ],
-  [
    "youtube",
    "3T1xuFXb0ew",
    "INMUKING✖️ブロスタ",
@@ -10262,6 +10271,28 @@
    1795826339000,
    "https://i.ytimg.com/vi/Dv0DsDPbTsM/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Dv0DsDPbTsM"
+  ],
+  [
+   "niconico",
+   "sm47041087",
+   "ドアが開かなかったINMU_KING",
+   null,
+   4885,
+   107,
+   1794569601000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47041087/47041087.42582144",
+   "https://www.nicovideo.jp/watch/sm47041087"
+  ],
+  [
+   "niconico",
+   "sm47076942",
+   "ホモと見る台湾で大ブレイクしてしまうINMU_KING",
+   null,
+   4871,
+   15,
+   1795351723000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47076942/47076942.53003173",
+   "https://www.nicovideo.jp/watch/sm47076942"
   ],
   [
    "youtube",
@@ -10295,17 +10326,6 @@
    1795251983000,
    "https://i.ytimg.com/vi/m2dBcIDsmgk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=m2dBcIDsmgk"
-  ],
-  [
-   "niconico",
-   "sm47041087",
-   "ドアが開かなかったINMU_KING",
-   null,
-   4827,
-   107,
-   1794569601000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47041087/47041087.42582144",
-   "https://www.nicovideo.jp/watch/sm47041087"
   ],
   [
    "youtube",
@@ -10397,6 +10417,17 @@
    "https://www.youtube.com/watch?v=GoS-zNf71QI"
   ],
   [
+   "niconico",
+   "sm47024975",
+   "【INMU_KING】BUNKER_KING   -地下壕の王- 【MV】",
+   null,
+   4611,
+   119,
+   1794177419000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47024975/47024975.51419634",
+   "https://www.nicovideo.jp/watch/sm47024975"
+  ],
+  [
    "youtube",
    "Ud_bM2_KKVY",
    "そこの君🫵登録しろよー #野獣先輩 #inmuking",
@@ -10406,17 +10437,6 @@
    1794030965000,
    "https://i.ytimg.com/vi/Ud_bM2_KKVY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Ud_bM2_KKVY"
-  ],
-  [
-   "niconico",
-   "sm47024975",
-   "【INMU_KING】BUNKER_KING   -地下壕の王- 【MV】",
-   null,
-   4568,
-   119,
-   1794177419000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47024975/47024975.51419634",
-   "https://www.nicovideo.jp/watch/sm47024975"
   ],
   [
    "youtube",
@@ -10544,7 +10564,7 @@
    "sm47055965",
    "ホモと見るバンドリで完全再現されたINMU_KINGのMV",
    null,
-   4251,
+   4274,
    75,
    1794886729000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47055965/47055965.36818065",
@@ -10555,7 +10575,7 @@
    "ss46943892",
    "【MV】例のアレ投稿者の不祥事で応援歌1-9 ＠ピザ INMU_KING ゴMNT",
    null,
-   4247,
+   4255,
    303,
    1792405210000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46943892/46943892.37409150",
@@ -10571,6 +10591,17 @@
    1794829190000,
    "https://i.ytimg.com/vi/CSihzySGfnk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=CSihzySGfnk"
+  ],
+  [
+   "youtube",
+   "rUNhbuib4Cc",
+   "INMUKING(だいっぺ) お前マジうるさスギィ ※使用したAIツールは、説明欄に貼っておきます！ #ai #INMUKING #おまえやりますねえすぎ #乃木オタ #おすすめ",
+   "だいっぺ🥁┊ 乃木フラ・Tiktok",
+   4231,
+   18,
+   1794826811000,
+   "https://i.ytimg.com/vi/rUNhbuib4Cc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=rUNhbuib4Cc"
   ],
   [
    "youtube",
@@ -10677,7 +10708,7 @@
    "sm46958535",
    "【MV】INMU_KING 雁木真理 集団いじめ告発され 逆ギレ追い開示 AI",
    null,
-   4017,
+   4018,
    42,
    1792784245000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46958535/46958535.17628903",
@@ -10825,17 +10856,6 @@
    1794828791000,
    "https://i.ytimg.com/vi/beZ_8njB7kE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=beZ_8njB7kE"
-  ],
-  [
-   "youtube",
-   "rUNhbuib4Cc",
-   "INMUKING(だいっぺ) お前マジうるさスギィ ※使用したAIツールは、説明欄に貼っておきます！ #ai #INMUKING #おまえやりますねえすぎ #乃木オタ #おすすめ",
-   "だいっぺ🥁┊ 乃木フラ・Tiktok",
-   3613,
-   17,
-   1794826811000,
-   "https://i.ytimg.com/vi/rUNhbuib4Cc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=rUNhbuib4Cc"
   ],
   [
    "youtube",
@@ -11005,6 +11025,17 @@
    "https://www.youtube.com/watch?v=o6WaAM5hdc8"
   ],
   [
+   "niconico",
+   "sm47064154",
+   "【悲報】INMUKINGの工作が発覚する [やじゅまん ゴMNT なんJ反応]",
+   null,
+   3146,
+   462,
+   1795083551000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47064154/47064154.5161142",
+   "https://www.nicovideo.jp/watch/sm47064154"
+  ],
+  [
    "youtube",
    "yZ2IC3TTbFc",
    "INMU KING【健全歌詞】【アニメティック・ハードロック ver.】",
@@ -11014,17 +11045,6 @@
    1794394377000,
    "https://i.ytimg.com/vi/yZ2IC3TTbFc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=yZ2IC3TTbFc"
-  ],
-  [
-   "niconico",
-   "sm47064154",
-   "【悲報】INMUKINGの工作が発覚する [やじゅまん ゴMNT なんJ反応]",
-   null,
-   3111,
-   462,
-   1795083551000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47064154/47064154.5161142",
-   "https://www.nicovideo.jp/watch/sm47064154"
   ],
   [
    "youtube",
@@ -11061,6 +11081,17 @@
   ],
   [
    "youtube",
+   "HgA9lHXaGc4",
+   "東京大学オタマトーン同好会、学園祭でINMU KINGを演奏してしまう",
+   "野楼さぎ【東大数理学科が教える高校の数学・物理・化学】",
+   3042,
+   33,
+   1795339623000,
+   "https://i.ytimg.com/vi/HgA9lHXaGc4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=HgA9lHXaGc4"
+  ],
+  [
+   "youtube",
    "Yjqr6LujdPI",
    "INMU KING [MIDIで再現してみた(256Key)] (曲+映像)",
    "РИО",
@@ -11069,6 +11100,17 @@
    1795901919000,
    "https://i.ytimg.com/vi/Yjqr6LujdPI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Yjqr6LujdPI"
+  ],
+  [
+   "niconico",
+   "sm47080284",
+   "INMU KING (日本）お前長生きしスギ",
+   null,
+   3023,
+   171,
+   1795428000000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47080284/47080284.87614237",
+   "https://www.nicovideo.jp/watch/sm47080284"
   ],
   [
    "youtube",
@@ -11080,17 +11122,6 @@
    1794955707000,
    "https://i.ytimg.com/vi/wR9aY4WFXQo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=wR9aY4WFXQo"
-  ],
-  [
-   "youtube",
-   "HgA9lHXaGc4",
-   "東京大学オタマトーン同好会、学園祭でINMU KINGを演奏してしまう",
-   "野楼さぎ【東大数理学科が教える高校の数学・物理・化学】",
-   3008,
-   32,
-   1795339623000,
-   "https://i.ytimg.com/vi/HgA9lHXaGc4/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=HgA9lHXaGc4"
   ],
   [
    "youtube",
@@ -11126,17 +11157,6 @@
    "https://www.youtube.com/watch?v=6sWm8lWfmYc"
   ],
   [
-   "niconico",
-   "sm47080284",
-   "INMU KING (日本）お前長生きしスギ",
-   null,
-   2917,
-   169,
-   1795428000000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47080284/47080284.87614237",
-   "https://www.nicovideo.jp/watch/sm47080284"
-  ],
-  [
    "youtube",
    "SrOgVe9RVxY",
    "【ティザーPV】INMU KING (キセキの世代2014) #ai",
@@ -11163,7 +11183,7 @@
    "sm47063192",
    "ホモと見る０円で作られたINMU_KING",
    null,
-   2854,
+   2878,
    16,
    1795063219000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47063192/47063192.41791265",
@@ -11338,6 +11358,17 @@
    "https://www.youtube.com/watch?v=3esCw6-bhiQ"
   ],
   [
+   "niconico",
+   "sm47084779",
+   "【MV】MAO ZEDONG｜Chairman Mao【毛沢東×INMU KING】",
+   null,
+   2687,
+   110,
+   1795520283000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47084779/47084779.56800299",
+   "https://www.nicovideo.jp/watch/sm47084779"
+  ],
+  [
    "youtube",
    "YbL2bz9JLGA",
    "INMU KINGは世紀のダサ曲と合うのか#インムキング",
@@ -11386,7 +11417,7 @@
    "sm47024179",
    "ホモと見る時のオカリナリメイクで演奏されてしまうINMU_KING",
    null,
-   2602,
+   2614,
    24,
    1794146874000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47024179/47024179.69076427",
@@ -11441,7 +11472,7 @@
    "sm47006900",
    "ホモと見るイスラム圏に進出してしまうINMU_KING",
    null,
-   2487,
+   2493,
    39,
    1793783765000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47006900/47006900.50681232",
@@ -11526,6 +11557,17 @@
    "https://www.youtube.com/watch?v=NyicnhKwLtQ"
   ],
   [
+   "niconico",
+   "sm47088082",
+   "INMU KING　修正前　避難所にでも使ってください！",
+   null,
+   2381,
+   2,
+   1795605564000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47088082/47088082.45575159",
+   "https://www.nicovideo.jp/watch/sm47088082"
+  ],
+  [
    "youtube",
    "oow8bzBc8f0",
    "お前視聴者増えスギ【くろねINMU KING】",
@@ -11592,17 +11634,6 @@
    "https://www.youtube.com/watch?v=tqrHXP855FY"
   ],
   [
-   "niconico",
-   "sm47084779",
-   "【MV】MAO ZEDONG｜Chairman Mao【毛沢東×INMU KING】",
-   null,
-   2314,
-   98,
-   1795520283000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47084779/47084779.56800299",
-   "https://www.nicovideo.jp/watch/sm47084779"
-  ],
-  [
    "youtube",
    "kwH0fiuG-ZI",
    "INMU KING    2B KING#inmuking歌詞はコメに",
@@ -11648,6 +11679,17 @@
   ],
   [
    "youtube",
+   "fmKu0A_qma8",
+   "焼肉きんぐ #カバー #歌詞動画 #焼肉きんぐ #inmuking #肉",
+   "hydeチャンネル",
+   2264,
+   28,
+   1795564010000,
+   "https://i.ytimg.com/vi/fmKu0A_qma8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=fmKu0A_qma8"
+  ],
+  [
+   "youtube",
    "krz8D08khzc",
    "INMUKING×YAJU&U #INMUKING #野獣先輩 #YAJU&U #自作編集 #ばずれ",
    "ガブポケ【年内500人目標】",
@@ -11662,7 +11704,7 @@
    "sm46900768",
    "【東方MMD】東方キャラで「INMU_KING_YAJU-MC」",
    null,
-   2245,
+   2254,
    58,
    1791451222000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46900768/46900768.80207627",
@@ -11740,7 +11782,7 @@
    "3x_MaLq6U24",
    "【海外視察費】INMUKINGで海外視察費をランキングにしてみた。 #inmuking #ニュース解説 #mad動画 #mad動画 #政治 #国会 #日本政治 #野獣先輩 #政治ニュース",
    "政治系のアレ",
-   2184,
+   2188,
    14,
    1795587197000,
    "https://i.ytimg.com/vi/3x_MaLq6U24/hqdefault.jpg",
@@ -11751,7 +11793,7 @@
    "sm46855877",
    "四天王にINMU_KINGを踊ってもらった",
    null,
-   2184,
+   2185,
    64,
    1790510906000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46855877/46855877.37139851",
@@ -11795,7 +11837,7 @@
    "upCrQPHf0Vs",
    "先輩頂上決戦#野獣先輩 #inmuking #強さ比べ #ハクマイgg",
    "ハクマイ　200人目標",
-   2123,
+   2125,
    34,
    1795154406000,
    "https://i.ytimg.com/vi/upCrQPHf0Vs/hqdefault.jpg",
@@ -11836,6 +11878,17 @@
    "https://www.youtube.com/watch?v=nFCd93OaHN4"
   ],
   [
+   "niconico",
+   "sm47061836",
+   "ホモと見るさっそくINMU_KINGを踊らされるSuicaの新キャラ",
+   null,
+   2105,
+   30,
+   1795013016000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47061836/47061836.83733172",
+   "https://www.nicovideo.jp/watch/sm47061836"
+  ],
+  [
    "youtube",
    "My2pIrUKxJo",
    "Prime Minister of Democratic Kampuchea ～暮らしを縛りスギ～ ポル・ポト INMU KING【黒歴史編】",
@@ -11845,28 +11898,6 @@
    1795683636000,
    "https://i.ytimg.com/vi/My2pIrUKxJo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=My2pIrUKxJo"
-  ],
-  [
-   "youtube",
-   "fmKu0A_qma8",
-   "焼肉きんぐ #カバー #歌詞動画 #焼肉きんぐ #inmuking #肉",
-   "hydeチャンネル",
-   2060,
-   25,
-   1795564010000,
-   "https://i.ytimg.com/vi/fmKu0A_qma8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=fmKu0A_qma8"
-  ],
-  [
-   "niconico",
-   "sm47061836",
-   "ホモと見るさっそくINMU_KINGを踊らされるSuicaの新キャラ",
-   null,
-   2058,
-   30,
-   1795013016000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47061836/47061836.83733172",
-   "https://www.nicovideo.jp/watch/sm47061836"
   ],
   [
    "youtube",
@@ -11911,17 +11942,6 @@
    1795824354000,
    "https://i.ytimg.com/vi/-FmwVCRodNU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=-FmwVCRodNU"
-  ],
-  [
-   "niconico",
-   "sm47088082",
-   "INMU KING　修正前　避難所にでも使ってください！",
-   null,
-   1948,
-   2,
-   1795605564000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47088082/47088082.45575159",
-   "https://www.nicovideo.jp/watch/sm47088082"
   ],
   [
    "youtube",
@@ -12024,6 +12044,28 @@
    "https://www.youtube.com/watch?v=79-sGtLxVtE"
   ],
   [
+   "niconico",
+   "sm46968417",
+   "ホモと見るINMUKINGめっちゃ上手いホモガキ",
+   null,
+   1895,
+   33,
+   1793001050000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46968417/46968417.40610516",
+   "https://www.nicovideo.jp/watch/sm46968417"
+  ],
+  [
+   "niconico",
+   "sm46956035",
+   "（削除覚悟）【MV】INMUKING",
+   null,
+   1889,
+   30,
+   1792736230000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46956035/46956035.7492331",
+   "https://www.nicovideo.jp/watch/sm46956035"
+  ],
+  [
    "youtube",
    "yBHx_pFASQU",
    "INMU KING (新Vtuber島) #ai",
@@ -12033,17 +12075,6 @@
    1795259428000,
    "https://i.ytimg.com/vi/yBHx_pFASQU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=yBHx_pFASQU"
-  ],
-  [
-   "niconico",
-   "sm46968417",
-   "ホモと見るINMUKINGめっちゃ上手いホモガキ",
-   null,
-   1885,
-   33,
-   1793001050000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46968417/46968417.40610516",
-   "https://www.nicovideo.jp/watch/sm46968417"
   ],
   [
    "youtube",
@@ -12077,17 +12108,6 @@
    1794724205000,
    "https://i.ytimg.com/vi/lrZvShch4E0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=lrZvShch4E0"
-  ],
-  [
-   "niconico",
-   "sm46956035",
-   "（削除覚悟）【MV】INMUKING",
-   null,
-   1852,
-   30,
-   1792736230000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46956035/46956035.7492331",
-   "https://www.nicovideo.jp/watch/sm46956035"
   ],
   [
    "youtube",
@@ -12146,6 +12166,17 @@
   ],
   [
    "youtube",
+   "ZS6MHX_fa_o",
+   "キノピオにINMU KING踊らせみたwww 🍄 #マリカワ #マリオカートワールド #キノピオ #踊ってみた #inmuking #インムキング #マリカー #マリオ #任天堂",
+   "たいちょうキノピオ! 【ゲーム実況】",
+   1831,
+   10,
+   1793532117000,
+   "https://i.ytimg.com/vi/ZS6MHX_fa_o/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ZS6MHX_fa_o"
+  ],
+  [
+   "youtube",
    "wTiXAfnXYeI",
    "世界的ピアニストが弾く「INMU KING」ピアノソロコンサート #piano #concert",
    "みほ（みみ）",
@@ -12154,17 +12185,6 @@
    1795858743000,
    "https://i.ytimg.com/vi/wTiXAfnXYeI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=wTiXAfnXYeI"
-  ],
-  [
-   "youtube",
-   "ZS6MHX_fa_o",
-   "キノピオにINMU KING踊らせみたwww 🍄 #マリカワ #マリオカートワールド #キノピオ #踊ってみた #inmuking #インムキング #マリカー #マリオ #任天堂",
-   "たいちょうキノピオ! 【ゲーム実況】",
-   1826,
-   10,
-   1793532117000,
-   "https://i.ytimg.com/vi/ZS6MHX_fa_o/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ZS6MHX_fa_o"
   ],
   [
    "youtube",
@@ -12220,17 +12240,6 @@
    1795672127000,
    "https://i.ytimg.com/vi/ZKsD2kKK58I/hqdefault.jpg",
    "https://www.youtube.com/watch?v=ZKsD2kKK58I"
-  ],
-  [
-   "niconico",
-   "sm47076942",
-   "ホモと見る台湾で大ブレイクしてしまうINMU_KING",
-   null,
-   1765,
-   9,
-   1795351723000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47076942/47076942.53003173",
-   "https://www.nicovideo.jp/watch/sm47076942"
   ],
   [
    "youtube",
@@ -12289,6 +12298,17 @@
    "https://www.youtube.com/watch?v=9sn72zp1MNY"
   ],
   [
+   "niconico",
+   "sm47065479",
+   "ホモと見る香港のニュースで放映されたINMU KING",
+   null,
+   1704,
+   16,
+   1795101450000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47065479/47065479.95785604",
+   "https://www.nicovideo.jp/watch/sm47065479"
+  ],
+  [
    "youtube",
    "XRnX85xglM8",
    "自分の猫可愛すぎ  #inmuking  #バズりたい",
@@ -12342,17 +12362,6 @@
    1794607210000,
    "https://i.ytimg.com/vi/1jg1uxVS-wU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=1jg1uxVS-wU"
-  ],
-  [
-   "niconico",
-   "sm47065479",
-   "ホモと見る香港のニュースで放映されたINMU KING",
-   null,
-   1660,
-   15,
-   1795101450000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47065479/47065479.95785604",
-   "https://www.nicovideo.jp/watch/sm47065479"
   ],
   [
    "youtube",
@@ -12447,7 +12456,7 @@
    "YKZnFUb-Lvc",
    "INMU KING / どこでも田所浩二 「お前ちいかわと違うんかぃスギィ！」 【パロディ】 #shorts",
    "パロディですわYO",
-   1607,
+   1609,
    27,
    1794562221000,
    "https://i.ytimg.com/vi/YKZnFUb-Lvc/hqdefault.jpg",
@@ -12502,7 +12511,7 @@
    "sm46939380",
    "ホモと見る小学生の間でも大流行していたINMU_KING",
    null,
-   1570,
+   1571,
    18,
    1792305608000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46939380/46939380.83822507",
@@ -12540,6 +12549,17 @@
    1795833036000,
    "https://i.ytimg.com/vi/aiD4zDLtJBw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=aiD4zDLtJBw"
+  ],
+  [
+   "niconico",
+   "sm46897663",
+   "INMUKING",
+   null,
+   1562,
+   22,
+   1791399604000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46897663/46897663.68640486",
+   "https://www.nicovideo.jp/watch/sm46897663"
   ],
   [
    "youtube",
@@ -12631,17 +12651,6 @@
    "https://www.youtube.com/watch?v=H1zB84p0UWY"
   ],
   [
-   "niconico",
-   "sm46897663",
-   "INMUKING",
-   null,
-   1533,
-   22,
-   1791399604000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46897663/46897663.68640486",
-   "https://www.nicovideo.jp/watch/sm46897663"
-  ],
-  [
    "youtube",
    "DFZU2t4dUGs",
    "Empereur des Français ～グランダルメの栄光と没落～ ナポレオン・ボナパルト INMU KING",
@@ -12679,7 +12688,7 @@
    "sm46938449",
    "INMUKING【カルロスゴーン】",
    null,
-   1514,
+   1515,
    3,
    1792290033000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46938449/46938449.35952823",
@@ -13015,6 +13024,17 @@
    1795423910000,
    "https://i.ytimg.com/vi/sQMa5JXy5AE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=sQMa5JXy5AE"
+  ],
+  [
+   "youtube",
+   "tM_Fx_4gNhA",
+   "［YURI KING / INMU KING］「名偵探光之美少女」Cure Arcana Shadow Edition",
+   "疾風赤夜",
+   1420,
+   35,
+   1794536394000,
+   "https://i.ytimg.com/vi/tM_Fx_4gNhA/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=tM_Fx_4gNhA"
   ],
   [
    "youtube",
@@ -13714,6 +13734,17 @@
   ],
   [
    "youtube",
+   "ud5lx3POh8s",
+   "CHIMERAに『INMU KING』を歌わせてみた",
+   "四角いすいか",
+   1327,
+   21,
+   1794478212000,
+   "https://i.ytimg.com/vi/ud5lx3POh8s/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ud5lx3POh8s"
+  ],
+  [
+   "youtube",
    "OB--oJF4Vn0",
    "5万で作ったAI曲が世界席巻！？INMU KINGの衝撃を30秒で解説！",
    "DTM・音楽制作ニュース ─ ラジオ感覚で聴く最新トレンド ─",
@@ -13823,17 +13854,6 @@
    1794138388000,
    "https://i.ytimg.com/vi/hx6u8fRCYmU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=hx6u8fRCYmU"
-  ],
-  [
-   "youtube",
-   "ud5lx3POh8s",
-   "CHIMERAに『INMU KING』を歌わせてみた",
-   "四角いすいか",
-   1315,
-   21,
-   1794478212000,
-   "https://i.ytimg.com/vi/ud5lx3POh8s/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ud5lx3POh8s"
   ],
   [
    "youtube",
@@ -13966,17 +13986,6 @@
    1795784433000,
    "https://i.ytimg.com/vi/sZL-oFkxmtA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=sZL-oFkxmtA"
-  ],
-  [
-   "youtube",
-   "tM_Fx_4gNhA",
-   "［YURI KING / INMU KING］「名偵探光之美少女」Cure Arcana Shadow Edition",
-   "疾風赤夜",
-   1292,
-   30,
-   1794536394000,
-   "https://i.ytimg.com/vi/tM_Fx_4gNhA/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=tM_Fx_4gNhA"
   ],
   [
    "youtube",
@@ -14399,6 +14408,17 @@
   ],
   [
    "youtube",
+   "vQOo-NNoIik",
+   "INMU KING はオケ音源がなくても楽しい",
+   "迷いました。",
+   1228,
+   0,
+   1794746488000,
+   "https://i.ytimg.com/vi/vQOo-NNoIik/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=vQOo-NNoIik"
+  ],
+  [
+   "youtube",
    "qkJLAvAbr14",
    "#INMUKING木琴ver",
    "水の玉条",
@@ -14418,17 +14438,6 @@
    1795405209000,
    "https://i.ytimg.com/vi/-6XQ0NMpv4g/hqdefault.jpg",
    "https://www.youtube.com/watch?v=-6XQ0NMpv4g"
-  ],
-  [
-   "youtube",
-   "vQOo-NNoIik",
-   "INMU KING はオケ音源がなくても楽しい",
-   "迷いました。",
-   1225,
-   0,
-   1794746488000,
-   "https://i.ytimg.com/vi/vQOo-NNoIik/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=vQOo-NNoIik"
   ],
   [
    "youtube",
@@ -15130,6 +15139,17 @@
    "https://www.youtube.com/watch?v=EKneg4qSkt0"
   ],
   [
+   "niconico",
+   "sm47055955",
+   "ホモと見るINMU_KINGを踊らされるJKアイドル",
+   null,
+   1147,
+   13,
+   1794886344000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47055955/47055955.22534855",
+   "https://www.nicovideo.jp/watch/sm47055955"
+  ],
+  [
    "youtube",
    "QDRBCx8flRU",
    "ついに、ロブロにINMU KINGのエモートがあったぞ！#ロブロックス",
@@ -15163,6 +15183,17 @@
    "https://i.ytimg.com/vi/FuOcbHnQKrE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=FuOcbHnQKrE",
    "gone"
+  ],
+  [
+   "niconico",
+   "sm46953222",
+   "INMUKING 規制版",
+   null,
+   1142,
+   8,
+   1792671212000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46953222/46953222.66740518",
+   "https://www.nicovideo.jp/watch/sm46953222"
   ],
   [
    "youtube",
@@ -15207,17 +15238,6 @@
    1795964436000,
    "https://i.ytimg.com/vi/muMn8B4FvvI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=muMn8B4FvvI"
-  ],
-  [
-   "niconico",
-   "sm46953222",
-   "INMUKING 規制版",
-   null,
-   1138,
-   8,
-   1792671212000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46953222/46953222.66740518",
-   "https://www.nicovideo.jp/watch/sm46953222"
   ],
   [
    "youtube",
@@ -15308,17 +15328,6 @@
    1795643281000,
    "https://i.ytimg.com/vi/hOs2tPoWcJY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=hOs2tPoWcJY"
-  ],
-  [
-   "niconico",
-   "sm47055955",
-   "ホモと見るINMU_KINGを踊らされるJKアイドル",
-   null,
-   1130,
-   13,
-   1794886344000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47055955/47055955.22534855",
-   "https://www.nicovideo.jp/watch/sm47055955"
   ],
   [
    "youtube",
@@ -15808,6 +15817,17 @@
    "https://www.youtube.com/watch?v=yLI6ct4IJ7U"
   ],
   [
+   "niconico",
+   "sm47061478",
+   "ハイビスタスことマラっさんでINMU KING Ver2",
+   null,
+   1056,
+   2,
+   1795007760000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47061478/47061478.54163589",
+   "https://www.nicovideo.jp/watch/sm47061478"
+  ],
+  [
    "youtube",
    "XK4ER0-ZpTE",
    "やりますねスギ#shorts #inmuking #viralvideo",
@@ -15840,17 +15860,6 @@
    1795399699000,
    "https://i.ytimg.com/vi/6KhextN9E7g/hqdefault.jpg",
    "https://www.youtube.com/watch?v=6KhextN9E7g"
-  ],
-  [
-   "niconico",
-   "sm47061478",
-   "ハイビスタスことマラっさんでINMU KING Ver2",
-   null,
-   1046,
-   2,
-   1795007760000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47061478/47061478.54163589",
-   "https://www.nicovideo.jp/watch/sm47061478"
   ],
   [
    "youtube",
@@ -15897,6 +15906,17 @@
    "https://www.youtube.com/watch?v=MMxrPCqgUxk"
   ],
   [
+   "niconico",
+   "sm47083332",
+   "TOKYO INMU KING｜東京淫夢王",
+   null,
+   1031,
+   34,
+   1795494397000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47083332/47083332.49642608",
+   "https://www.nicovideo.jp/watch/sm47083332"
+  ],
+  [
    "youtube",
    "LEvIxfVGpsc",
    "#田所浩二　INMU KING インムキング　野獣先輩",
@@ -15906,6 +15926,17 @@
    1794215503000,
    "https://i.ytimg.com/vi/LEvIxfVGpsc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=LEvIxfVGpsc"
+  ],
+  [
+   "niconico",
+   "sm47072432",
+   "ANI KING 【INMU KING×ガチムチ】",
+   null,
+   1026,
+   56,
+   1795261172000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47072432/47072432.41047317",
+   "https://www.nicovideo.jp/watch/sm47072432"
   ],
   [
    "youtube",
@@ -15931,6 +15962,17 @@
    "https://www.youtube.com/watch?v=_dbjwqC0ZiU"
   ],
   [
+   "niconico",
+   "sm46900781",
+   "【MMD】INMU_KINGを踊る桜羽エマGB",
+   null,
+   1023,
+   12,
+   1791451449000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46900781/46900781.84889105",
+   "https://www.nicovideo.jp/watch/sm46900781"
+  ],
+  [
    "youtube",
    "HyhVAh6lGCk",
    "Why INMU KING Hits So Hard | YAJU-MC - Piano Breakdown #Shorts",
@@ -15951,17 +15993,6 @@
    1795008132000,
    "https://i.ytimg.com/vi/eNruTnyqS9A/hqdefault.jpg",
    "https://www.youtube.com/watch?v=eNruTnyqS9A"
-  ],
-  [
-   "niconico",
-   "sm46900781",
-   "【MMD】INMU_KINGを踊る桜羽エマGB",
-   null,
-   1018,
-   12,
-   1791451449000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46900781/46900781.84889105",
-   "https://www.nicovideo.jp/watch/sm46900781"
   ],
   [
    "youtube",
@@ -16053,6 +16084,17 @@
   ],
   [
    "youtube",
+   "-c394VRIP0U",
+   "【自作ボカロ】INMU KINGでうちのボカロをデビューさせてみた！　 #shots #バズれ #ボカロ #inmuking #野獣先輩 #例のアレ",
+   "ミスターイワシ",
+   1002,
+   8,
+   1794387201000,
+   "https://i.ytimg.com/vi/-c394VRIP0U/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=-c394VRIP0U"
+  ],
+  [
+   "youtube",
    "InyFjMkVtlQ",
    "悲しい😭#inmuking #淫夢#インムキング#king",
    "knightTV",
@@ -16061,17 +16103,6 @@
    1793878091000,
    "https://i.ytimg.com/vi/InyFjMkVtlQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=InyFjMkVtlQ"
-  ],
-  [
-   "youtube",
-   "-c394VRIP0U",
-   "【自作ボカロ】INMU KINGでうちのボカロをデビューさせてみた！　 #shots #バズれ #ボカロ #inmuking #野獣先輩 #例のアレ",
-   "ミスターイワシ",
-   1001,
-   8,
-   1794387201000,
-   "https://i.ytimg.com/vi/-c394VRIP0U/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=-c394VRIP0U"
   ],
   [
    "youtube",
@@ -16139,17 +16170,6 @@
    1795856205000,
    "https://i.ytimg.com/vi/mIiGemwbneg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=mIiGemwbneg"
-  ],
-  [
-   "niconico",
-   "sm47072432",
-   "ANI KING 【INMU KING×ガチムチ】",
-   null,
-   976,
-   53,
-   1795261172000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47072432/47072432.41047317",
-   "https://www.nicovideo.jp/watch/sm47072432"
   ],
   [
    "youtube",
@@ -16422,7 +16442,7 @@
    "yHuyv6P0_E8",
    "最後まで見て　#INMUKING #歌詞動画",
    "イレブン",
-   883,
+   890,
    5,
    1794222496000,
    "https://i.ytimg.com/vi/yHuyv6P0_E8/hqdefault.jpg",
@@ -16562,17 +16582,6 @@
    "https://www.youtube.com/watch?v=PSAlPRcQOPg"
   ],
   [
-   "niconico",
-   "sm47083332",
-   "TOKYO INMU KING｜東京淫夢王",
-   null,
-   844,
-   30,
-   1795494397000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47083332/47083332.49642608",
-   "https://www.nicovideo.jp/watch/sm47083332"
-  ],
-  [
    "youtube",
    "qPBAGmvauZE",
    "It's King (It's Me × INMU KING)",
@@ -16596,6 +16605,17 @@
   ],
   [
    "youtube",
+   "13DDajyG2v8",
+   "あっすん逮捕/INMU KING  #ai",
+   "クロコダイル2",
+   833,
+   9,
+   1794705456000,
+   "https://i.ytimg.com/vi/13DDajyG2v8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=13DDajyG2v8"
+  ],
+  [
+   "youtube",
    "DWsdqtxl9Mc",
    "inmu king #art #illustrative #drawing",
    "Yooo就是愛畫畫",
@@ -16604,17 +16624,6 @@
    1794721271000,
    "https://i.ytimg.com/vi/DWsdqtxl9Mc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=DWsdqtxl9Mc"
-  ],
-  [
-   "youtube",
-   "13DDajyG2v8",
-   "あっすん逮捕/INMU KING  #ai",
-   "クロコダイル2",
-   829,
-   9,
-   1794705456000,
-   "https://i.ytimg.com/vi/13DDajyG2v8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=13DDajyG2v8"
   ],
   [
    "youtube",
@@ -16842,11 +16851,22 @@
    "sm47061385",
    "ハイビスタスことマラっさんでINMU KING Ver1",
    null,
-   720,
+   724,
    4,
    1795007283000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47061385/47061385.86141905",
    "https://www.nicovideo.jp/watch/sm47061385"
+  ],
+  [
+   "niconico",
+   "ss46919258",
+   "INMUKING野獣先輩を妖怪ウォッチで呼んでみた",
+   null,
+   724,
+   26,
+   1791828866000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46919258/46919258.12651511",
+   "https://www.nicovideo.jp/watch/ss46919258"
   ],
   [
    "youtube",
@@ -16902,17 +16922,6 @@
    1794295387000,
    "https://i.ytimg.com/vi/NF3wPO9sO7k/hqdefault.jpg",
    "https://www.youtube.com/watch?v=NF3wPO9sO7k"
-  ],
-  [
-   "niconico",
-   "ss46919258",
-   "INMUKING野獣先輩を妖怪ウォッチで呼んでみた",
-   null,
-   714,
-   26,
-   1791828866000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46919258/46919258.12651511",
-   "https://www.nicovideo.jp/watch/ss46919258"
   ],
   [
    "youtube",
@@ -17371,6 +17380,17 @@
    "https://www.youtube.com/watch?v=rq7u-FbwBpw"
   ],
   [
+   "niconico",
+   "sm47057884",
+   "INMU KING【アレンジInst.】重音テト＆宮舞モカ Cover",
+   null,
+   538,
+   8,
+   1794922318000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47057884/47057884.96562923",
+   "https://www.nicovideo.jp/watch/sm47057884"
+  ],
+  [
    "youtube",
    "OELsV4Kj02o",
    "Vibed to \"INMU KING UK Grime/Drill Remix\" #vrchat #vrchatdancer",
@@ -17416,14 +17436,14 @@
   ],
   [
    "niconico",
-   "sm47057884",
-   "INMU KING【アレンジInst.】重音テト＆宮舞モカ Cover",
+   "sm47056570",
+   "INMU KING（キセキの世代2014）",
    null,
    526,
-   8,
-   1794922318000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47057884/47057884.96562923",
-   "https://www.nicovideo.jp/watch/sm47057884"
+   5,
+   1794901951000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47056570/47056570.14646865",
+   "https://www.nicovideo.jp/watch/sm47056570"
   ],
   [
    "youtube",
@@ -17463,7 +17483,7 @@
    "ss46700726",
    "INMUKING.odo(SpedUp)",
    null,
-   518,
+   519,
    9,
    1787305625000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46700726/46700726.70636989",
@@ -17513,17 +17533,6 @@
    1795117560000,
    "https://i.ytimg.com/vi/alkDnWaLBgk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=alkDnWaLBgk"
-  ],
-  [
-   "niconico",
-   "sm47056570",
-   "INMU KING（キセキの世代2014）",
-   null,
-   515,
-   5,
-   1794901951000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47056570/47056570.14646865",
-   "https://www.nicovideo.jp/watch/sm47056570"
   ],
   [
    "youtube",
@@ -17659,6 +17668,17 @@
    "https://www.youtube.com/watch?v=16xc67a6WcM"
   ],
   [
+   "niconico",
+   "ss46945023",
+   "ホモと見るマレーシアの淫夢厨の車で流れるINMU_KING",
+   null,
+   483,
+   7,
+   1792421457000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46945023/46945023.14311323",
+   "https://www.nicovideo.jp/watch/ss46945023"
+  ],
+  [
    "youtube",
    "0kKZkr9IAOY",
    "【MV】INMU KING / YAJU-MC　堀大輔視聴者から貰ったプレゼントをメルカリに転売疑惑が浮上し炎上！配信で突っ込まれると開き直って逆ギレの地獄Ver.　feat.山澤礼明",
@@ -17691,17 +17711,6 @@
    "https://i.ytimg.com/vi/VFhBIf4hUnQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=VFhBIf4hUnQ",
    "gone"
-  ],
-  [
-   "niconico",
-   "ss46945023",
-   "ホモと見るマレーシアの淫夢厨の車で流れるINMU_KING",
-   null,
-   471,
-   7,
-   1792421457000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46945023/46945023.14311323",
-   "https://www.nicovideo.jp/watch/ss46945023"
   ],
   [
    "youtube",
@@ -17741,7 +17750,7 @@
    "xh3ecVgUDUA",
    "【INMU KING】野獣先輩とアイスティー【R&B Lofi】",
    "ちんぼうチャンネル",
-   447,
+   450,
    3,
    1794429956000,
    "https://i.ytimg.com/vi/xh3ecVgUDUA/hqdefault.jpg",
@@ -17792,6 +17801,17 @@
    "https://www.youtube.com/watch?v=y3KDWYwGFlw"
   ],
   [
+   "niconico",
+   "sm47044428",
+   "無理やりINMUKINGに出演しようとして討死する武田信玄",
+   null,
+   422,
+   20,
+   1794641934000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47044428/47044428.68281593",
+   "https://www.nicovideo.jp/watch/sm47044428"
+  ],
+  [
    "youtube",
    "vNJC8-ehOhw",
    "INMU KING 編集ber#野獣先輩 #inmuking #野獣の日 #野獣 #野獣先輩ダンス #流行れ",
@@ -17815,6 +17835,17 @@
   ],
   [
    "youtube",
+   "ZVO59I2ncDg",
+   "逆再生してみた【MV】 INMU KING（修正版）/YAJU-MC",
+   "らくとちゃんねる",
+   410,
+   13,
+   1794295808000,
+   "https://i.ytimg.com/vi/ZVO59I2ncDg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ZVO59I2ncDg"
+  ],
+  [
+   "youtube",
    "M_I30Cffc1I",
    "【AI】INMU KING クリスマスエディション　Xmas Edition ",
    "淫夢ニキ",
@@ -17823,6 +17854,28 @@
    1794038042000,
    "https://i.ytimg.com/vi/M_I30Cffc1I/hqdefault.jpg",
    "https://www.youtube.com/watch?v=M_I30Cffc1I"
+  ],
+  [
+   "niconico",
+   "sm47074754",
+   "INMU KING / YAJU-MC【ボカロ風Ver.】",
+   null,
+   407,
+   16,
+   1795321589000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47074754/47074754.39485462",
+   "https://www.nicovideo.jp/watch/sm47074754"
+  ],
+  [
+   "youtube",
+   "y5p3KjLSJwE",
+   "INMU KING (キング本田Cheap) #ai",
+   "インムパラダイス",
+   407,
+   1,
+   1794558321000,
+   "https://i.ytimg.com/vi/y5p3KjLSJwE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=y5p3KjLSJwE"
   ],
   [
    "niconico",
@@ -17837,17 +17890,6 @@
   ],
   [
    "youtube",
-   "ZVO59I2ncDg",
-   "逆再生してみた【MV】 INMU KING（修正版）/YAJU-MC",
-   "らくとちゃんねる",
-   402,
-   13,
-   1794295808000,
-   "https://i.ytimg.com/vi/ZVO59I2ncDg/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ZVO59I2ncDg"
-  ],
-  [
-   "youtube",
    "EIJAqOngxEk",
    "@牛ノ龍-うしのたつ3986 【CATTKE KING】 #inmuking #田所浩二 #野獣先輩 #野獣先輩ダンス お前やりますねぇすぎぃ ",
    "SUの日常",
@@ -17856,17 +17898,6 @@
    1794470647000,
    "https://i.ytimg.com/vi/EIJAqOngxEk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=EIJAqOngxEk"
-  ],
-  [
-   "niconico",
-   "sm47044428",
-   "無理やりINMUKINGに出演しようとして討死する武田信玄",
-   null,
-   399,
-   19,
-   1794641934000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47044428/47044428.68281593",
-   "https://www.nicovideo.jp/watch/sm47044428"
   ],
   [
    "youtube",
@@ -17878,6 +17909,17 @@
    1795043848000,
    "https://i.ytimg.com/vi/YZ86wtNu4nE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=YZ86wtNu4nE"
+  ],
+  [
+   "niconico",
+   "sm47072091",
+   "【MMD】INMU KING【アイマス、艦これ、金カム、DB、JOJO＋α】",
+   null,
+   396,
+   14,
+   1795256890000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47072091/47072091.16169451",
+   "https://www.nicovideo.jp/watch/sm47072091"
   ],
   [
    "youtube",
@@ -17900,17 +17942,6 @@
    1794123145000,
    "https://i.ytimg.com/vi/iaFGWQYzpkY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=iaFGWQYzpkY"
-  ],
-  [
-   "niconico",
-   "sm47072091",
-   "【MMD】INMU KING【アイマス、艦これ、金カム、DB、JOJO＋α】",
-   null,
-   392,
-   14,
-   1795256890000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47072091/47072091.16169451",
-   "https://www.nicovideo.jp/watch/sm47072091"
   ],
   [
    "youtube",
@@ -18057,17 +18088,6 @@
    "https://www.youtube.com/watch?v=FmY3IRUuenM"
   ],
   [
-   "niconico",
-   "sm47074754",
-   "INMU KING / YAJU-MC【ボカロ風Ver.】",
-   null,
-   370,
-   15,
-   1795321589000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47074754/47074754.39485462",
-   "https://www.nicovideo.jp/watch/sm47074754"
-  ],
-  [
    "youtube",
    "7iNuvKE-Kh8",
    "いいよ！来いよ!#shorts #shortvideo #inmuking #野獣先輩",
@@ -18146,15 +18166,15 @@
    "https://www.youtube.com/watch?v=f820boI_X7E"
   ],
   [
-   "youtube",
-   "y5p3KjLSJwE",
-   "INMU KING (キング本田Cheap) #ai",
-   "インムパラダイス",
-   347,
-   1,
-   1794558321000,
-   "https://i.ytimg.com/vi/y5p3KjLSJwE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=y5p3KjLSJwE"
+   "niconico",
+   "ss47067040",
+   "新しいINMU KINGのダンス",
+   null,
+   349,
+   6,
+   1795153788000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47067040/47067040.80957681",
+   "https://www.nicovideo.jp/watch/ss47067040"
   ],
   [
    "youtube",
@@ -18236,6 +18256,17 @@
    "https://www.youtube.com/watch?v=9-CIOwB-cjo"
   ],
   [
+   "niconico",
+   "ss46995271",
+   "セイバーにINMUKING踊ってもらった",
+   null,
+   334,
+   2,
+   1793576323000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46995271/46995271.15090364",
+   "https://www.nicovideo.jp/watch/ss46995271"
+  ],
+  [
    "youtube",
    "YwQHF-UaCCU",
    "【洋楽ロック風】INMU KINGをフレディマーキュリーが歌ったらこうなる【INMU QUEEN】",
@@ -18302,6 +18333,17 @@
    "https://www.youtube.com/watch?v=ohwB3-ZkeJQ"
   ],
   [
+   "niconico",
+   "sm46747136",
+   "音割れINMU_KING",
+   null,
+   320,
+   6,
+   1788190356000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46747136/46747136.74440930",
+   "https://www.nicovideo.jp/watch/sm46747136"
+  ],
+  [
    "youtube",
    "IWUkFZuBzyw",
    "モーティス #ブロスタ #roblox #edit #モーティス #inmuking #brawlstars",
@@ -18311,39 +18353,6 @@
    1795956533000,
    "https://i.ytimg.com/vi/IWUkFZuBzyw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=IWUkFZuBzyw"
-  ],
-  [
-   "niconico",
-   "ss46995271",
-   "セイバーにINMUKING踊ってもらった",
-   null,
-   318,
-   2,
-   1793576323000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46995271/46995271.15090364",
-   "https://www.nicovideo.jp/watch/ss46995271"
-  ],
-  [
-   "niconico",
-   "ss47067040",
-   "新しいINMU KINGのダンス",
-   null,
-   317,
-   6,
-   1795153788000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47067040/47067040.80957681",
-   "https://www.nicovideo.jp/watch/ss47067040"
-  ],
-  [
-   "niconico",
-   "sm46747136",
-   "音割れINMU_KING",
-   null,
-   316,
-   6,
-   1788190356000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46747136/46747136.74440930",
-   "https://www.nicovideo.jp/watch/sm46747136"
   ],
   [
    "youtube",
@@ -18414,10 +18423,21 @@
   ],
   [
    "niconico",
+   "ss47096397",
+   "ホモと見るINMU KINGを踊る野球選手",
+   null,
+   297,
+   2,
+   1795793467000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47096397/47096397.926093",
+   "https://www.nicovideo.jp/watch/ss47096397"
+  ],
+  [
+   "niconico",
    "sm47017922",
    "BAH KING【INMUKING×踊るノコノコ】",
    null,
-   291,
+   296,
    16,
    1794032791000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47017922/47017922.32080506",
@@ -18582,17 +18602,6 @@
    "gone"
   ],
   [
-   "niconico",
-   "ss47096397",
-   "ホモと見るINMU KINGを踊る野球選手",
-   null,
-   269,
-   2,
-   1795793467000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47096397/47096397.926093",
-   "https://www.nicovideo.jp/watch/ss47096397"
-  ],
-  [
    "youtube",
    "ARhGmRUs5T4",
    "INMU KINGってなんだ？！第2話",
@@ -18627,6 +18636,17 @@
   ],
   [
    "niconico",
+   "sm46978390",
+   "音mad】INMU KING の気持ちになるですよ！",
+   null,
+   264,
+   8,
+   1795186860000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46978390/46978390.74076342",
+   "https://www.nicovideo.jp/watch/sm46978390"
+  ],
+  [
+   "niconico",
    "ss47024209",
    "【マッシュアップ】INMU スタイル （INMU KING×江南スタイル） short ver.",
    null,
@@ -18648,6 +18668,17 @@
    "https://www.youtube.com/watch?v=Yu0_9zfYn2Q"
   ],
   [
+   "niconico",
+   "sm46952621",
+   "【MAD】ゴクウブラック✖︎Inmu_King",
+   null,
+   262,
+   5,
+   1792663701000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46952621/46952621.7641474",
+   "https://www.nicovideo.jp/watch/sm46952621"
+  ],
+  [
    "youtube",
    "TW8FYbqRH_w",
    "INMU KING【健全歌詞】【アニメティック・ハードロック ver.】",
@@ -18660,14 +18691,14 @@
   ],
   [
    "niconico",
-   "sm46952621",
-   "【MAD】ゴクウブラック✖︎Inmu_King",
+   "sm47083561",
+   "ホモと見るINMU_KINGを踊ってくれる小学生",
    null,
-   260,
-   5,
-   1792663701000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46952621/46952621.7641474",
-   "https://www.nicovideo.jp/watch/sm46952621"
+   261,
+   6,
+   1795500157000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47083561/47083561.86261302",
+   "https://www.nicovideo.jp/watch/sm47083561"
   ],
   [
    "youtube",
@@ -18792,6 +18823,17 @@
    "https://www.youtube.com/watch?v=_dzWozgAQhU"
   ],
   [
+   "niconico",
+   "sm46952633",
+   "【消すと増えます】INMUKING",
+   null,
+   247,
+   7,
+   1792663857000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46952633/46952633.61325585",
+   "https://www.nicovideo.jp/watch/sm46952633"
+  ],
+  [
    "youtube",
    "4xmX85AjtnA",
    "INMU KING (無修正版)(国宝)",
@@ -18803,17 +18845,6 @@
    "https://www.youtube.com/watch?v=4xmX85AjtnA"
   ],
   [
-   "niconico",
-   "sm46952633",
-   "【消すと増えます】INMUKING",
-   null,
-   245,
-   7,
-   1792663857000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46952633/46952633.61325585",
-   "https://www.nicovideo.jp/watch/sm46952633"
-  ],
-  [
    "youtube",
    "VfRCwd2tqbM",
    "#歌ってみた #ダンス #dj #beatbox #dance #inmuking #ai #野獣先輩 #例のアレ #ポケモン",
@@ -18823,17 +18854,6 @@
    1794744871000,
    "https://i.ytimg.com/vi/VfRCwd2tqbM/hqdefault.jpg",
    "https://www.youtube.com/watch?v=VfRCwd2tqbM"
-  ],
-  [
-   "niconico",
-   "sm47083561",
-   "ホモと見るINMU_KINGを踊ってくれる小学生",
-   null,
-   243,
-   6,
-   1795500157000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47083561/47083561.86261302",
-   "https://www.nicovideo.jp/watch/sm47083561"
   ],
   [
    "youtube",
@@ -18859,6 +18879,17 @@
   ],
   [
    "niconico",
+   "sm47065667",
+   "Last Queen ～お前 誤解されスギ～ マリー・アントワネット INMU KING",
+   null,
+   242,
+   9,
+   1795165200000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47065667/47065667.63898243",
+   "https://www.nicovideo.jp/watch/sm47065667"
+  ],
+  [
+   "niconico",
    "sm47037461",
    "Carthaginian General ～ローマへの敵意つよスギ～ ハンニバル INMU KING",
    null,
@@ -18867,17 +18898,6 @@
    1794481723000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47037461/47037461.95611517",
    "https://www.nicovideo.jp/watch/sm47037461"
-  ],
-  [
-   "niconico",
-   "sm46978390",
-   "音mad】INMU KING の気持ちになるですよ！",
-   null,
-   240,
-   8,
-   1795186860000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46978390/46978390.74076342",
-   "https://www.nicovideo.jp/watch/sm46978390"
   ],
   [
    "youtube",
@@ -18900,17 +18920,6 @@
    1794560649000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47040680/47040680.61739317",
    "https://www.nicovideo.jp/watch/sm47040680"
-  ],
-  [
-   "niconico",
-   "sm47065667",
-   "Last Queen ～お前 誤解されスギ～ マリー・アントワネット INMU KING",
-   null,
-   233,
-   8,
-   1795165200000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47065667/47065667.63898243",
-   "https://www.nicovideo.jp/watch/sm47065667"
   ],
   [
    "youtube",
@@ -18946,6 +18955,17 @@
    "https://www.youtube.com/watch?v=oc6IGMBk0-8"
   ],
   [
+   "niconico",
+   "sm47060397",
+   "台湾の高校生 新入生歓迎会で「INMU KING」「HOT LIMIT」を披露",
+   null,
+   231,
+   3,
+   1794991514000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47060397/47060397.45040125",
+   "https://www.nicovideo.jp/watch/sm47060397"
+  ],
+  [
    "youtube",
    "JvWdtomxdvQ",
    "【Lofi】野獣先輩のLofiなINMU KING RAP #野獣先輩 #inmuking #休み明け #music #名言 #lofi #hiphop",
@@ -18977,17 +18997,6 @@
    1795038645000,
    "https://i.ytimg.com/vi/TXF-3W4pP-0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=TXF-3W4pP-0"
-  ],
-  [
-   "niconico",
-   "sm47060397",
-   "台湾の高校生 新入生歓迎会で「INMU KING」「HOT LIMIT」を披露",
-   null,
-   226,
-   3,
-   1794991514000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47060397/47060397.45040125",
-   "https://www.nicovideo.jp/watch/sm47060397"
   ],
   [
    "youtube",
@@ -19081,6 +19090,17 @@
    "https://www.nicovideo.jp/watch/sm46979440"
   ],
   [
+   "niconico",
+   "ss47079898",
+   "【マッシュアップ】INMU KING×今（HIKAKIN &amp; SEIKIN）short ver.",
+   null,
+   218,
+   1,
+   1795423153000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47079898/47079898.99866865",
+   "https://www.nicovideo.jp/watch/ss47079898"
+  ],
+  [
    "youtube",
    "v1BT9cC1wM4",
    "INMUKING実写バージョン2",
@@ -19112,6 +19132,17 @@
    1794730132000,
    "https://i.ytimg.com/vi/ad1Sj_sP7kE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=ad1Sj_sP7kE"
+  ],
+  [
+   "niconico",
+   "sm47076296",
+   "【PSO2】[サビMV]ZENCHI KING ～今こそ全痴（知）を掴む時！～【INMU KING替え歌】",
+   null,
+   215,
+   6,
+   1795343270000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47076296/47076296.99029473",
+   "https://www.nicovideo.jp/watch/sm47076296"
   ],
   [
    "youtube",
@@ -19204,6 +19235,17 @@
   ],
   [
    "niconico",
+   "sm47093854",
+   "INMU KING -Big Heavy Mix-／森下うたた feat. フリモメン(原曲：YAJU-MC様)",
+   null,
+   208,
+   28,
+   1795993800000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47093854/47093854.40434158",
+   "https://www.nicovideo.jp/watch/sm47093854"
+  ],
+  [
+   "niconico",
    "sm47043343",
    "INMU KING 古典風替歌　feat.四国めたん",
    null,
@@ -19247,17 +19289,6 @@
    "https://www.nicovideo.jp/watch/sm47029394"
   ],
   [
-   "niconico",
-   "ss47079898",
-   "【マッシュアップ】INMU KING×今（HIKAKIN &amp; SEIKIN）short ver.",
-   null,
-   203,
-   1,
-   1795423153000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47079898/47079898.99866865",
-   "https://www.nicovideo.jp/watch/ss47079898"
-  ],
-  [
    "youtube",
    "R5H3fIdef4k",
    "일본 게이 밈 INMU KING #VRCDance #VRCHAT",
@@ -19273,7 +19304,7 @@
    "ss46900258",
    "inmuking お風呂で歌ってみた",
    null,
-   201,
+   202,
    4,
    1791438907000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46900258/46900258.35771054",
@@ -19367,17 +19398,6 @@
    1795615744000,
    "https://i.ytimg.com/vi/CmcjZ7JxpN8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=CmcjZ7JxpN8"
-  ],
-  [
-   "niconico",
-   "sm47076296",
-   "【PSO2】[サビMV]ZENCHI KING ～今こそ全痴（知）を掴む時！～【INMU KING替え歌】",
-   null,
-   197,
-   6,
-   1795343270000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47076296/47076296.99029473",
-   "https://www.nicovideo.jp/watch/sm47076296"
   ],
   [
    "youtube",
@@ -19492,6 +19512,17 @@
    "https://www.youtube.com/watch?v=GH0i0Xs7e_Q"
   ],
   [
+   "niconico",
+   "sm47090618",
+   "【合唱】INMU KING【HEY！】【RE:MODIFIED】",
+   null,
+   188,
+   7,
+   1795867200000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47090618/47090618.28482938",
+   "https://www.nicovideo.jp/watch/sm47090618"
+  ],
+  [
    "youtube",
    "HYS8Ic8E6sg",
    "#music #hardstyle #remix #automobile #dj #cool #edit #good #funny #inmuking #comedy #404notfound",
@@ -19524,6 +19555,17 @@
    1793241019000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46978626/46978626.79285324",
    "https://www.nicovideo.jp/watch/ss46978626"
+  ],
+  [
+   "niconico",
+   "sm47073392",
+   "大淫夢共栄圏（INMU KING × HYDRO KING × INMU PRINCESS）",
+   null,
+   183,
+   3,
+   1795315503000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47073392/47073392.13870693",
+   "https://www.nicovideo.jp/watch/sm47073392"
   ],
   [
    "youtube",
@@ -19563,7 +19605,7 @@
    "sm46824008",
    "INMU_KINGがつちからはえてくるんだ",
    null,
-   175,
+   177,
    7,
    1789908665000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46824008/46824008.92148743",
@@ -19605,14 +19647,14 @@
   ],
   [
    "niconico",
-   "sm47073392",
-   "大淫夢共栄圏（INMU KING × HYDRO KING × INMU PRINCESS）",
+   "ss46975547",
+   "高町なのはINMUKING踊った",
    null,
    173,
-   3,
-   1795315503000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47073392/47073392.13870693",
-   "https://www.nicovideo.jp/watch/sm47073392"
+   0,
+   1793168671000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46975547/46975547.35799239",
+   "https://www.nicovideo.jp/watch/ss46975547"
   ],
   [
    "niconico",
@@ -19648,17 +19690,6 @@
    "https://www.youtube.com/watch?v=e55yrybWojE"
   ],
   [
-   "niconico",
-   "ss46975547",
-   "高町なのはINMUKING踊った",
-   null,
-   170,
-   0,
-   1793168671000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46975547/46975547.35799239",
-   "https://www.nicovideo.jp/watch/ss46975547"
-  ],
-  [
    "youtube",
    "J1C_SNxlf9Y",
    "【क्रांति】आज जापान में सबसे लोकप्रिय मीम, INMUKING, यहाँ है। #inmuking #mumbai #インムキング #mentalhealth",
@@ -19682,6 +19713,17 @@
   ],
   [
    "niconico",
+   "sm47089205",
+   "VRChatでINMU_KINGを熱唱してしまうホモガキ",
+   null,
+   167,
+   2,
+   1795621761000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47089205/47089205.84348436",
+   "https://www.nicovideo.jp/watch/sm47089205"
+  ],
+  [
+   "niconico",
    "sm47072911",
    "【合唱】INMU KING【HEY！】",
    null,
@@ -19690,6 +19732,17 @@
    1795269600000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47072911/47072911.40417169",
    "https://www.nicovideo.jp/watch/sm47072911"
+  ],
+  [
+   "niconico",
+   "sm47056090",
+   "[りりぴ]INMU KING（インムキング）「お前やりますねぇスギ」　20261115",
+   null,
+   164,
+   1,
+   1794891600000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47056090/47056090.83531718",
+   "https://www.nicovideo.jp/watch/sm47056090"
   ],
   [
    "youtube",
@@ -19746,17 +19799,6 @@
    1790485996000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46853652/46853652.84647340",
    "https://www.nicovideo.jp/watch/ss46853652"
-  ],
-  [
-   "niconico",
-   "sm47056090",
-   "[りりぴ]INMU KING（インムキング）「お前やりますねぇスギ」　20261115",
-   null,
-   160,
-   1,
-   1794891600000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47056090/47056090.83531718",
-   "https://www.nicovideo.jp/watch/sm47056090"
   ],
   [
    "niconico",
@@ -19838,17 +19880,6 @@
    "https://www.youtube.com/watch?v=wL4PnbLwf-w"
   ],
   [
-   "niconico",
-   "sm47089205",
-   "VRChatでINMU_KINGを熱唱してしまうホモガキ",
-   null,
-   155,
-   2,
-   1795621761000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47089205/47089205.84348436",
-   "https://www.nicovideo.jp/watch/sm47089205"
-  ],
-  [
    "youtube",
    "ldZfT5T0ZW8",
    "일본에서 유행하는 AI 뮤직비디오 춤 따라하기 #inmuking #shorts",
@@ -19880,6 +19911,17 @@
    1794721455000,
    "https://i.ytimg.com/vi/axG2d6x9u3Y/hqdefault.jpg",
    "https://www.youtube.com/watch?v=axG2d6x9u3Y"
+  ],
+  [
+   "niconico",
+   "sm47072551",
+   "Great Khan ～草原を一つに結べ～ チンギス・ハーン INMU KING",
+   null,
+   153,
+   5,
+   1795338000000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47072551/47072551.64193595",
+   "https://www.nicovideo.jp/watch/sm47072551"
   ],
   [
    "youtube",
@@ -19927,25 +19969,14 @@
   ],
   [
    "niconico",
-   "sm47090618",
-   "【合唱】INMU KING【HEY！】【RE:MODIFIED】",
+   "sm46936660",
+   "INMU_KINGを踊る武田信玄",
    null,
-   149,
+   150,
    6,
-   1795867200000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47090618/47090618.28482938",
-   "https://www.nicovideo.jp/watch/sm47090618"
-  ],
-  [
-   "niconico",
-   "sm47072551",
-   "Great Khan ～草原を一つに結べ～ チンギス・ハーン INMU KING",
-   null,
-   148,
-   5,
-   1795338000000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47072551/47072551.64193595",
-   "https://www.nicovideo.jp/watch/sm47072551"
+   1792241570000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46936660/46936660.82314154",
+   "https://www.nicovideo.jp/watch/sm46936660"
   ],
   [
    "youtube",
@@ -19960,6 +19991,17 @@
   ],
   [
    "youtube",
+   "Yl1jtxOK_Kw",
+   "INMUKING 堀大輔ver",
+   "切り抜き職人タカハシ",
+   148,
+   3,
+   1794054273000,
+   "https://i.ytimg.com/vi/Yl1jtxOK_Kw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Yl1jtxOK_Kw"
+  ],
+  [
+   "youtube",
    "skI6qXRakxk",
    "MINECRAFT INMU KING",
    "すぱーし",
@@ -19969,17 +20011,6 @@
    "https://i.ytimg.com/vi/skI6qXRakxk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=skI6qXRakxk",
    "gone"
-  ],
-  [
-   "niconico",
-   "sm46936660",
-   "INMU_KINGを踊る武田信玄",
-   null,
-   147,
-   6,
-   1792241570000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46936660/46936660.82314154",
-   "https://www.nicovideo.jp/watch/sm46936660"
   ],
   [
    "youtube",
@@ -20027,15 +20058,15 @@
    "https://www.nicovideo.jp/watch/sm47037653"
   ],
   [
-   "youtube",
-   "Yl1jtxOK_Kw",
-   "INMUKING 堀大輔ver",
-   "切り抜き職人タカハシ",
+   "niconico",
+   "sm47093126",
+   "ホモと見るINMU_KINGを踊るChatGPTの擬人化キャラクター",
+   null,
    144,
-   3,
-   1794054273000,
-   "https://i.ytimg.com/vi/Yl1jtxOK_Kw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Yl1jtxOK_Kw"
+   5,
+   1795732825000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47093126/47093126.53406263",
+   "https://www.nicovideo.jp/watch/sm47093126"
   ],
   [
    "youtube",
@@ -20084,6 +20115,17 @@
   ],
   [
    "niconico",
+   "sm47075767",
+   "Demon King ～天下布武、夢は本能寺に散る～ 織田信長 INMU KING【英雄歴史編】",
+   null,
+   140,
+   5,
+   1795510800000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47075767/47075767.15207145",
+   "https://www.nicovideo.jp/watch/sm47075767"
+  ],
+  [
+   "niconico",
    "sm47053009",
    "Second French Emperor ～帝国、それは平和だスギ～ ナポレオン三世 INMU KING",
    null,
@@ -20128,6 +20170,17 @@
   ],
   [
    "youtube",
+   "YTZuPvXm2wc",
+   "きまぐれクックINMU KING#インムキング#きまぐれクック #音楽 #おすすめ #ばずれ ",
+   "けん玉のたまりばʕ•̫͡•ʕ•̫͡•ʔ",
+   135,
+   9,
+   1794642786000,
+   "https://i.ytimg.com/vi/YTZuPvXm2wc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YTZuPvXm2wc"
+  ],
+  [
+   "youtube",
    "VFN1rsoTQ84",
    "INMU KING / YAJU-MC｜ソロギター",
    "kurosu",
@@ -20162,25 +20215,14 @@
   ],
   [
    "niconico",
-   "sm47075767",
-   "Demon King ～天下布武、夢は本能寺に散る～ 織田信長 INMU KING【英雄歴史編】",
+   "sm47096721",
+   "【INMU KING】ライナーver.※曲のみ",
    null,
-   133,
-   5,
-   1795510800000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47075767/47075767.15207145",
-   "https://www.nicovideo.jp/watch/sm47075767"
-  ],
-  [
-   "youtube",
-   "YTZuPvXm2wc",
-   "きまぐれクックINMU KING#インムキング#きまぐれクック #音楽 #おすすめ #ばずれ ",
-   "けん玉のたまりばʕ•̫͡•ʕ•̫͡•ʔ",
    132,
-   9,
-   1794642786000,
-   "https://i.ytimg.com/vi/YTZuPvXm2wc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=YTZuPvXm2wc"
+   3,
+   1795803097000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47096721/47096721.22472559",
+   "https://www.nicovideo.jp/watch/sm47096721"
   ],
   [
    "youtube",
@@ -20263,21 +20305,10 @@
   ],
   [
    "niconico",
-   "sm47093126",
-   "ホモと見るINMU_KINGを踊るChatGPTの擬人化キャラクター",
-   null,
-   127,
-   5,
-   1795732825000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47093126/47093126.53406263",
-   "https://www.nicovideo.jp/watch/sm47093126"
-  ],
-  [
-   "niconico",
    "sm47078792",
    "[AI]SHOWA KING（音声のみ）【昭和天皇×INMU KING】",
    null,
-   125,
+   128,
    5,
    1795401009000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47078792/47078792.39827167",
@@ -20316,6 +20347,17 @@
    "https://i.ytimg.com/vi/-k6X2CGewPY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=-k6X2CGewPY",
    "gone"
+  ],
+  [
+   "niconico",
+   "sm47098723",
+   "INMU KING 別班 お前何者なんだスギ",
+   null,
+   122,
+   8,
+   1795854662000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47098723/47098723.82636528",
+   "https://www.nicovideo.jp/watch/sm47098723"
   ],
   [
    "youtube",
@@ -20363,6 +20405,17 @@
    "https://www.nicovideo.jp/watch/ss47050522"
   ],
   [
+   "niconico",
+   "sm47039450",
+   "ホモと見るINMUKINGを踊らされた害獣",
+   null,
+   118,
+   1,
+   1794536051000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47039450/47039450.75708458",
+   "https://www.nicovideo.jp/watch/sm47039450"
+  ],
+  [
    "youtube",
    "f4p0mrLOoIU",
    "yasu道の皆で最近流行ってるINMU KINGに挑戦！？",
@@ -20395,17 +20448,6 @@
    1794886121000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47055903/47055903.60031460",
    "https://www.nicovideo.jp/watch/sm47055903"
-  ],
-  [
-   "niconico",
-   "sm47039450",
-   "ホモと見るINMUKINGを踊らされた害獣",
-   null,
-   117,
-   1,
-   1794536051000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47039450/47039450.75708458",
-   "https://www.nicovideo.jp/watch/sm47039450"
   ],
   [
    "niconico",
@@ -20442,6 +20484,17 @@
   ],
   [
    "niconico",
+   "sm47004162",
+   "実機ファミコンでINMUKING再生してみた",
+   null,
+   116,
+   6,
+   1793709786000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47004162/47004162.92458485",
+   "https://www.nicovideo.jp/watch/sm47004162"
+  ],
+  [
+   "niconico",
    "sm47004315",
    "台湾の高校生が「INMU KING」を踊る動画・観客席バージョン！",
    null,
@@ -20461,17 +20514,6 @@
    1794567660000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47031243/47031243.10535091",
    "https://www.nicovideo.jp/watch/sm47031243"
-  ],
-  [
-   "niconico",
-   "sm47004162",
-   "実機ファミコンでINMUKING再生してみた",
-   null,
-   115,
-   6,
-   1793709786000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47004162/47004162.92458485",
-   "https://www.nicovideo.jp/watch/sm47004162"
   ],
   [
    "youtube",
@@ -20518,6 +20560,17 @@
    "https://www.nicovideo.jp/watch/sm47030567"
   ],
   [
+   "niconico",
+   "sm47068113",
+   "Bolshevik Leader ～権力を集めスギ～ レーニン INMU KING【黒歴史編】",
+   null,
+   112,
+   4,
+   1795251600000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47068113/47068113.4046241",
+   "https://www.nicovideo.jp/watch/sm47068113"
+  ],
+  [
    "youtube",
    "sPkDbH_ttJ0",
    "INMUKING（修正前）サビ  #inmuking #例のアレ #野獣先輩",
@@ -20527,6 +20580,28 @@
    1795840786000,
    "https://i.ytimg.com/vi/sPkDbH_ttJ0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=sPkDbH_ttJ0"
+  ],
+  [
+   "niconico",
+   "sm47072679",
+   "Chairman of the Chinese Communist Party ～権力集めスギ～ 毛沢東 INMU KING【黒歴史編】",
+   null,
+   111,
+   0,
+   1795424400000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47072679/47072679.75397981",
+   "https://www.nicovideo.jp/watch/sm47072679"
+  ],
+  [
+   "niconico",
+   "sm47075925",
+   "Prime Minister of Democratic Kampuchea ～暮らしを縛りスギ～ ポル・ポト INMU KING【黒歴史編】",
+   null,
+   111,
+   5,
+   1795597200000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47075925/47075925.91255230",
+   "https://www.nicovideo.jp/watch/sm47075925"
   ],
   [
    "youtube",
@@ -20574,17 +20649,6 @@
    "https://www.youtube.com/watch?v=t8SJuKOuZg8"
   ],
   [
-   "niconico",
-   "sm47068113",
-   "Bolshevik Leader ～権力を集めスギ～ レーニン INMU KING【黒歴史編】",
-   null,
-   108,
-   4,
-   1795251600000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47068113/47068113.4046241",
-   "https://www.nicovideo.jp/watch/sm47068113"
-  ],
-  [
    "youtube",
    "ML6D1Tn01pc",
    "インムキング (INMU KING) 4K 60fps",
@@ -20594,6 +20658,17 @@
    1795980181000,
    "https://i.ytimg.com/vi/ML6D1Tn01pc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=ML6D1Tn01pc"
+  ],
+  [
+   "niconico",
+   "sm47095933",
+   "【INMU KING】KOUKO KING【ゴッドハンド・藤村新一】",
+   null,
+   108,
+   5,
+   1795786679000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47095933/47095933.47000205",
+   "https://www.nicovideo.jp/watch/sm47095933"
   ],
   [
    "youtube",
@@ -20641,6 +20716,17 @@
   ],
   [
    "niconico",
+   "sm47059527",
+   "European Father ～お前 ヨーロッパの父スギ～ シャルルマーニュ INMU KING",
+   null,
+   105,
+   2,
+   1794974734000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47059527/47059527.59269240",
+   "https://www.nicovideo.jp/watch/sm47059527"
+  ],
+  [
+   "niconico",
    "sm46700677",
    "INMUKING.odo",
    null,
@@ -20649,17 +20735,6 @@
    1787305441000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46700677/46700677.27003439",
    "https://www.nicovideo.jp/watch/sm46700677"
-  ],
-  [
-   "niconico",
-   "sm47072679",
-   "Chairman of the Chinese Communist Party ～権力集めスギ～ 毛沢東 INMU KING【黒歴史編】",
-   null,
-   104,
-   0,
-   1795424400000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47072679/47072679.75397981",
-   "https://www.nicovideo.jp/watch/sm47072679"
   ],
   [
    "niconico",
@@ -20682,17 +20757,6 @@
    1794194888000,
    "https://i.ytimg.com/vi/NdnToyEHQoo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=NdnToyEHQoo"
-  ],
-  [
-   "niconico",
-   "sm47059527",
-   "European Father ～お前 ヨーロッパの父スギ～ シャルルマーニュ INMU KING",
-   null,
-   103,
-   2,
-   1794974734000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47059527/47059527.59269240",
-   "https://www.nicovideo.jp/watch/sm47059527"
   ],
   [
    "youtube",
@@ -20751,6 +20815,17 @@
    "https://www.nicovideo.jp/watch/sm47037746"
   ],
   [
+   "niconico",
+   "ss46931416",
+   "ワイ、INMU_KINGを踊ってしまう【なんJ民パペット】",
+   null,
+   102,
+   3,
+   1792467863000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46931416/46931416.4808871",
+   "https://www.nicovideo.jp/watch/ss46931416"
+  ],
+  [
    "youtube",
    "Zf09xxdlFj0",
    "#野獣先輩 #インムキング #inmuking",
@@ -20762,17 +20837,6 @@
    "https://www.youtube.com/watch?v=Zf09xxdlFj0"
   ],
   [
-   "niconico",
-   "ss46931416",
-   "ワイ、INMU_KINGを踊ってしまう【なんJ民パペット】",
-   null,
-   101,
-   3,
-   1792467863000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46931416/46931416.4808871",
-   "https://www.nicovideo.jp/watch/ss46931416"
-  ],
-  [
    "youtube",
    "UbCRk9QGTRk",
    "今流行中の【INMUKING】踊ってみた前より上手い？🤔田所浩二愛好家♥️",
@@ -20782,6 +20846,17 @@
    1795833085000,
    "https://i.ytimg.com/vi/UbCRk9QGTRk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=UbCRk9QGTRk"
+  ],
+  [
+   "niconico",
+   "sm47076794",
+   "KING DDD【INMU KING × デデデ大王】",
+   null,
+   101,
+   6,
+   1795350723000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47076794/47076794.78756080",
+   "https://www.nicovideo.jp/watch/sm47076794"
   ],
   [
    "niconico",
@@ -20804,6 +20879,17 @@
    1794068029000,
    "https://i.ytimg.com/vi/o_hnrR8rohs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=o_hnrR8rohs"
+  ],
+  [
+   "niconico",
+   "sm47056942",
+   "ピアノにもかかわらず何故か歌声が聴こえてしまうINMU KING",
+   null,
+   99,
+   2,
+   1794908716000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47056942/47056942.94974140",
+   "https://www.nicovideo.jp/watch/sm47056942"
   ],
   [
    "niconico",
@@ -20848,6 +20934,17 @@
    1795781773000,
    "https://i.ytimg.com/vi/5lYocHrrIFE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=5lYocHrrIFE"
+  ],
+  [
+   "niconico",
+   "ss46966034",
+   "INMUKINGパロディ動画のリクエスト来たので作ってみた",
+   null,
+   98,
+   0,
+   1792933343000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46966034/46966034.99080827",
+   "https://www.nicovideo.jp/watch/ss46966034"
   ],
   [
    "niconico",
@@ -20905,28 +21002,6 @@
    "https://www.youtube.com/watch?v=3tHIFYWXDG8"
   ],
   [
-   "niconico",
-   "ss46966034",
-   "INMUKINGパロディ動画のリクエスト来たので作ってみた",
-   null,
-   97,
-   0,
-   1792933343000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46966034/46966034.99080827",
-   "https://www.nicovideo.jp/watch/ss46966034"
-  ],
-  [
-   "niconico",
-   "sm47056942",
-   "ピアノにもかかわらず何故か歌声が聴こえてしまうINMU KING",
-   null,
-   97,
-   2,
-   1794908716000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47056942/47056942.94974140",
-   "https://www.nicovideo.jp/watch/sm47056942"
-  ],
-  [
    "youtube",
    "MnZDTRXJ2eM",
    "KICHIGUY_KING　　(INMU KING)(MAD)",
@@ -20936,28 +21011,6 @@
    1793631217000,
    "https://i.ytimg.com/vi/MnZDTRXJ2eM/hqdefault.jpg",
    "https://www.youtube.com/watch?v=MnZDTRXJ2eM"
-  ],
-  [
-   "niconico",
-   "sm47076794",
-   "KING DDD【INMU KING × デデデ大王】",
-   null,
-   96,
-   5,
-   1795350723000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47076794/47076794.78756080",
-   "https://www.nicovideo.jp/watch/sm47076794"
-  ],
-  [
-   "niconico",
-   "sm47075925",
-   "Prime Minister of Democratic Kampuchea ～暮らしを縛りスギ～ ポル・ポト INMU KING【黒歴史編】",
-   null,
-   96,
-   3,
-   1795597200000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47075925/47075925.91255230",
-   "https://www.nicovideo.jp/watch/sm47075925"
   ],
   [
    "youtube",
@@ -20991,17 +21044,6 @@
    1794147794000,
    "https://i.ytimg.com/vi/fE9WPP7htyc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=fE9WPP7htyc"
-  ],
-  [
-   "niconico",
-   "sm47095933",
-   "【INMU KING】KOUKO KING【ゴッドハンド・藤村新一】",
-   null,
-   93,
-   5,
-   1795786679000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47095933/47095933.47000205",
-   "https://www.nicovideo.jp/watch/sm47095933"
   ],
   [
    "niconico",
@@ -21149,17 +21191,6 @@
   ],
   [
    "niconico",
-   "sm47096721",
-   "【INMU KING】ライナーver.※曲のみ",
-   null,
-   87,
-   1,
-   1795803097000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47096721/47096721.22472559",
-   "https://www.nicovideo.jp/watch/sm47096721"
-  ],
-  [
-   "niconico",
    "sm47032822",
    "【MV】新・INMU KING",
    null,
@@ -21226,14 +21257,25 @@
   ],
   [
    "niconico",
-   "sm47098723",
-   "INMU KING 別班 お前何者なんだスギ",
+   "ss47075628",
+   "INMUKING(修正前)サビ比較【イヤホン推奨】",
    null,
    84,
-   7,
-   1795854662000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47098723/47098723.82636528",
-   "https://www.nicovideo.jp/watch/sm47098723"
+   0,
+   1795336292000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47075628/47075628.9202428",
+   "https://www.nicovideo.jp/watch/ss47075628"
+  ],
+  [
+   "niconico",
+   "sm47098351",
+   "Empereur des Français ～グランダルメの栄光と没落～ ナポレオン・ボナパルト INMU KING",
+   null,
+   84,
+   1,
+   1795849606000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47098351/47098351.23601207",
+   "https://www.nicovideo.jp/watch/sm47098351"
   ],
   [
    "niconico",
@@ -21313,17 +21355,6 @@
    1794307116000,
    "https://i.ytimg.com/vi/AtzQ0SNClYU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=AtzQ0SNClYU"
-  ],
-  [
-   "niconico",
-   "ss47075628",
-   "INMUKING(修正前)サビ比較【イヤホン推奨】",
-   null,
-   82,
-   0,
-   1795336292000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47075628/47075628.9202428",
-   "https://www.nicovideo.jp/watch/ss47075628"
   ],
   [
    "youtube",
@@ -21427,6 +21458,17 @@
   ],
   [
    "niconico",
+   "sm47078064",
+   "イキスギイレブン【INMU KING】",
+   null,
+   79,
+   2,
+   1795373967000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47078064/47078064.93346196",
+   "https://www.nicovideo.jp/watch/sm47078064"
+  ],
+  [
+   "niconico",
    "sm47004423",
    "INMU KING.LED",
    null,
@@ -21459,17 +21501,6 @@
    "https://www.youtube.com/watch?v=RjJQBjSwff8"
   ],
   [
-   "niconico",
-   "sm47078064",
-   "イキスギイレブン【INMU KING】",
-   null,
-   78,
-   1,
-   1795373967000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47078064/47078064.93346196",
-   "https://www.nicovideo.jp/watch/sm47078064"
-  ],
-  [
    "youtube",
    "GGUwq3Bxuh0",
    "【誕生日歌ってみた】INMU KING",
@@ -21479,6 +21510,17 @@
    1795687207000,
    "https://i.ytimg.com/vi/GGUwq3Bxuh0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=GGUwq3Bxuh0"
+  ],
+  [
+   "niconico",
+   "sm47035772",
+   "INMUKINGをVRChatで踊らせてみました",
+   null,
+   77,
+   1,
+   1794443595000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47035772/47035772.30404179",
+   "https://www.nicovideo.jp/watch/sm47035772"
   ],
   [
    "niconico",
@@ -21503,17 +21545,6 @@
    "https://www.youtube.com/watch?v=LgJ-jrXAj5Y"
   ],
   [
-   "niconico",
-   "sm47035772",
-   "INMUKINGをVRChatで踊らせてみました",
-   null,
-   76,
-   1,
-   1794443595000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47035772/47035772.30404179",
-   "https://www.nicovideo.jp/watch/sm47035772"
-  ],
-  [
    "youtube",
    "xK2lNr6N2mY",
    "台湾の政治家　#野獣先輩  #inmuking #INMUKING #淫夢 #INMU_KING",
@@ -21534,6 +21565,28 @@
    1793736840000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46994204/46994204.55610453",
    "https://www.nicovideo.jp/watch/sm46994204"
+  ],
+  [
+   "niconico",
+   "sm47060883",
+   "Last Roman General ～お前 忠義の将スギ～ ベリサリウス INMU KING",
+   null,
+   75,
+   2,
+   1795075200000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47060883/47060883.3120981",
+   "https://www.nicovideo.jp/watch/sm47060883"
+  ],
+  [
+   "niconico",
+   "ss47090678",
+   "【ヨーヨー】気ままに『INMU KING』踊ってみた",
+   null,
+   75,
+   3,
+   1795748400000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47090678/47090678.45208437",
+   "https://www.nicovideo.jp/watch/ss47090678"
   ],
   [
    "niconico",
@@ -21615,17 +21668,6 @@
    "https://www.youtube.com/watch?v=k95ghSyErSU"
   ],
   [
-   "niconico",
-   "sm47060883",
-   "Last Roman General ～お前 忠義の将スギ～ ベリサリウス INMU KING",
-   null,
-   73,
-   2,
-   1795075200000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47060883/47060883.3120981",
-   "https://www.nicovideo.jp/watch/sm47060883"
-  ],
-  [
    "youtube",
    "uSGaU05_bLA",
    "INMU KING / どこでも田所浩二 「お前、名探偵隊ぃスギィ！」 【パロディ】",
@@ -21646,6 +21688,17 @@
    1795772214000,
    "https://i.ytimg.com/vi/Wlin_i29mlg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Wlin_i29mlg"
+  ],
+  [
+   "niconico",
+   "sm47091271",
+   "【ヤニねこ】[サビMV]YANI KASU ～家賃を煙に変えた女～【INMU KING替え歌】",
+   null,
+   73,
+   1,
+   1795688866000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47091271/47091271.72200574",
+   "https://www.nicovideo.jp/watch/sm47091271"
   ],
   [
    "youtube",
@@ -21715,17 +21768,6 @@
    "https://www.youtube.com/watch?v=iSvP8f9YCTw"
   ],
   [
-   "niconico",
-   "ss47090678",
-   "【ヨーヨー】気ままに『INMU KING』踊ってみた",
-   null,
-   71,
-   3,
-   1795748400000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47090678/47090678.45208437",
-   "https://www.nicovideo.jp/watch/ss47090678"
-  ],
-  [
    "youtube",
    "PwQrF8YfVZg",
    "試跳INMU KING，下次自己唱",
@@ -21746,6 +21788,17 @@
    1794551113000,
    "https://i.ytimg.com/vi/0EKYETZ_Uxg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=0EKYETZ_Uxg"
+  ],
+  [
+   "niconico",
+   "sm47074387",
+   "台湾の政治家 INMU KING",
+   null,
+   71,
+   4,
+   1795314607000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47074387/47074387.18921021",
+   "https://www.nicovideo.jp/watch/sm47074387"
   ],
   [
    "niconico",
@@ -21825,17 +21878,6 @@
    "https://www.youtube.com/watch?v=SVAzXCmnQHs"
   ],
   [
-   "niconico",
-   "sm47098351",
-   "Empereur des Français ～グランダルメの栄光と没落～ ナポレオン・ボナパルト INMU KING",
-   null,
-   68,
-   1,
-   1795849606000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47098351/47098351.23601207",
-   "https://www.nicovideo.jp/watch/sm47098351"
-  ],
-  [
    "youtube",
    "lc-PM5f8ycc",
    "230いっちゃぁ！#inmuking",
@@ -21845,6 +21887,17 @@
    1795773895000,
    "https://i.ytimg.com/vi/lc-PM5f8ycc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=lc-PM5f8ycc"
+  ],
+  [
+   "niconico",
+   "ss47006926",
+   "ゴジラ-0.0INMUKING踊る",
+   null,
+   68,
+   1,
+   1793784193000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47006926/47006926.98473627",
+   "https://www.nicovideo.jp/watch/ss47006926"
   ],
   [
    "youtube",
@@ -21891,17 +21944,6 @@
    "https://www.nicovideo.jp/watch/ss46947580"
   ],
   [
-   "niconico",
-   "ss47006926",
-   "ゴジラ-0.0INMUKING踊る",
-   null,
-   66,
-   1,
-   1793784193000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47006926/47006926.98473627",
-   "https://www.nicovideo.jp/watch/ss47006926"
-  ],
-  [
    "youtube",
    "HBcUu9rhz9Y",
    "【MV】INMU KING/YAJU-MC お前ネット禁止スギ Ver. #INMUKING",
@@ -21911,17 +21953,6 @@
    1794411147000,
    "https://i.ytimg.com/vi/HBcUu9rhz9Y/hqdefault.jpg",
    "https://www.youtube.com/watch?v=HBcUu9rhz9Y"
-  ],
-  [
-   "niconico",
-   "sm47074387",
-   "台湾の政治家 INMU KING",
-   null,
-   66,
-   3,
-   1795314607000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47074387/47074387.18921021",
-   "https://www.nicovideo.jp/watch/sm47074387"
   ],
   [
    "youtube",
@@ -21947,17 +21978,6 @@
   ],
   [
    "niconico",
-   "sm47091271",
-   "【ヤニねこ】[サビMV]YANI KASU ～家賃を煙に変えた女～【INMU KING替え歌】",
-   null,
-   64,
-   1,
-   1795688866000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47091271/47091271.72200574",
-   "https://www.nicovideo.jp/watch/sm47091271"
-  ],
-  [
-   "niconico",
    "sm46978631",
    "『INMU KING」を耳コピで弾いてみた！",
    null,
@@ -21980,6 +22000,17 @@
   ],
   [
    "niconico",
+   "ss46939753",
+   "六兆年と淫夢物語【INMUKINGを添えた六兆年と一夜物語】",
+   null,
+   63,
+   2,
+   1792312043000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/46939753/46939753.79373943",
+   "https://www.nicovideo.jp/watch/ss46939753"
+  ],
+  [
+   "niconico",
    "sm46976051",
    "INMU KINGをベースで弾いてみた",
    null,
@@ -21999,17 +22030,6 @@
    1793220343000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46978020/46978020.13108815",
    "https://www.nicovideo.jp/watch/sm46978020"
-  ],
-  [
-   "niconico",
-   "ss46939753",
-   "六兆年と淫夢物語【INMUKINGを添えた六兆年と一夜物語】",
-   null,
-   62,
-   1,
-   1792312043000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/46939753/46939753.79373943",
-   "https://www.nicovideo.jp/watch/ss46939753"
   ],
   [
    "niconico",
@@ -22057,6 +22077,17 @@
   ],
   [
    "niconico",
+   "sm47042569",
+   "ミニオンボイスになったINMUKING",
+   null,
+   60,
+   1,
+   1794591705000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47042569/47042569.26057946",
+   "https://www.nicovideo.jp/watch/sm47042569"
+  ],
+  [
+   "niconico",
    "sm46979208",
    "【うごメモ変換】INMU KING",
    null,
@@ -22076,17 +22107,6 @@
    1793432914000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46987591/46987591.54217181",
    "https://www.nicovideo.jp/watch/sm46987591"
-  ],
-  [
-   "niconico",
-   "sm47042569",
-   "ミニオンボイスになったINMUKING",
-   null,
-   59,
-   1,
-   1794591705000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47042569/47042569.26057946",
-   "https://www.nicovideo.jp/watch/sm47042569"
   ],
   [
    "youtube",
@@ -22120,6 +22140,17 @@
    1794735869000,
    "https://i.ytimg.com/vi/xl9_bTZo4EE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=xl9_bTZo4EE"
+  ],
+  [
+   "niconico",
+   "sm47077248",
+   "First Emperor of Qin ～永遠求めスギ～ 始皇帝 INMU KING【黒歴史編】",
+   null,
+   59,
+   4,
+   1795770000000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47077248/47077248.86587266",
+   "https://www.nicovideo.jp/watch/sm47077248"
   ],
   [
    "youtube",
@@ -22179,6 +22210,28 @@
   ],
   [
    "niconico",
+   "sm47017837",
+   "笑ってはいけないINMUKING",
+   null,
+   57,
+   1,
+   1794031395000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47017837/47017837.66330262",
+   "https://www.nicovideo.jp/watch/sm47017837"
+  ],
+  [
+   "niconico",
+   "ss47047303",
+   "[頂点の光へ] by Gemini - INMUKINGの歌詞が不適切なためかっこいい歌詞にしてとAiに頼んだら新曲作ってきたw",
+   null,
+   57,
+   1,
+   1794698895000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47047303/47047303.90923451",
+   "https://www.nicovideo.jp/watch/ss47047303"
+  ],
+  [
+   "niconico",
    "sm47028731",
    "ホモと見るINMU KINGでオタ芸をする男",
    null,
@@ -22190,25 +22243,14 @@
   ],
   [
    "niconico",
-   "sm47017837",
-   "笑ってはいけないINMUKING",
+   "sm47100226",
+   "【MMD】ケンタウロスマンでINMU KING",
    null,
    56,
-   1,
-   1794031395000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47017837/47017837.66330262",
-   "https://www.nicovideo.jp/watch/sm47017837"
-  ],
-  [
-   "niconico",
-   "ss47047303",
-   "[頂点の光へ] by Gemini - INMUKINGの歌詞が不適切なためかっこいい歌詞にしてとAiに頼んだら新曲作ってきたw",
-   null,
-   56,
-   1,
-   1794698895000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47047303/47047303.90923451",
-   "https://www.nicovideo.jp/watch/ss47047303"
+   5,
+   1795874471000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47100226/47100226.21371269",
+   "https://www.nicovideo.jp/watch/sm47100226"
   ],
   [
    "niconico",
@@ -22287,28 +22329,6 @@
    1793509586000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46991813/46991813.52987127",
    "https://www.nicovideo.jp/watch/ss46991813"
-  ],
-  [
-   "niconico",
-   "sm47077248",
-   "First Emperor of Qin ～永遠求めスギ～ 始皇帝 INMU KING【黒歴史編】",
-   null,
-   54,
-   4,
-   1795770000000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47077248/47077248.86587266",
-   "https://www.nicovideo.jp/watch/sm47077248"
-  ],
-  [
-   "niconico",
-   "sm47100226",
-   "【MMD】ケンタウロスマンでINMU KING",
-   null,
-   54,
-   5,
-   1795874471000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47100226/47100226.21371269",
-   "https://www.nicovideo.jp/watch/sm47100226"
   ],
   [
    "youtube",
@@ -22458,6 +22478,17 @@
   ],
   [
    "niconico",
+   "sm47069772",
+   "【PSO2】[サビMV]DECHAU KING ～たかがゲームじゃないか（笑）～【INMU KING替え歌】",
+   null,
+   48,
+   1,
+   1795211026000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47069772/47069772.72405833",
+   "https://www.nicovideo.jp/watch/sm47069772"
+  ],
+  [
+   "niconico",
    "sm47003637",
    "INMU KING（トヨタプリウス）",
    null,
@@ -22589,6 +22620,17 @@
    "https://www.youtube.com/watch?v=rcRPMzrYrOw"
   ],
   [
+   "niconico",
+   "sm47076567",
+   "Golden Taiko ～天下の夢は夢のまた夢～ 豊臣秀吉 INMU KING",
+   null,
+   46,
+   0,
+   1795683600000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47076567/47076567.21266057",
+   "https://www.nicovideo.jp/watch/sm47076567"
+  ],
+  [
    "youtube",
    "BCuFD7k5sJI",
    "新しいINMU KING（やじゅまん2世さんの修正版）の踊り方#踊り #野獣先輩 #野獣先輩ダンス",
@@ -22655,17 +22697,6 @@
    "https://i.ytimg.com/vi/o_9096QLK7g/hqdefault.jpg",
    "https://www.youtube.com/watch?v=o_9096QLK7g",
    "gone"
-  ],
-  [
-   "niconico",
-   "sm47076567",
-   "Golden Taiko ～天下の夢は夢のまた夢～ 豊臣秀吉 INMU KING",
-   null,
-   44,
-   0,
-   1795683600000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47076567/47076567.21266057",
-   "https://www.nicovideo.jp/watch/sm47076567"
   ],
   [
    "niconico",
@@ -22769,6 +22800,39 @@
   ],
   [
    "niconico",
+   "sm47015849",
+   "INMUKING×京葉線旧発車メロディー「varde rayo v2」",
+   null,
+   43,
+   1,
+   1793976886000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47015849/47015849.9067965",
+   "https://www.nicovideo.jp/watch/sm47015849"
+  ],
+  [
+   "niconico",
+   "sm47077225",
+   "[ミュントゥ] 王宮でチマチョゴリ INMU KING　　220261122　",
+   null,
+   43,
+   1,
+   1795428000000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47077225/47077225.69620655",
+   "https://www.nicovideo.jp/watch/sm47077225"
+  ],
+  [
+   "niconico",
+   "sm47080298",
+   "Edo Shogun ～乱世を越えて世をつなげ～ 徳川家康 INMU KING",
+   null,
+   43,
+   1,
+   1795856400000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47080298/47080298.91760041",
+   "https://www.nicovideo.jp/watch/sm47080298"
+  ],
+  [
+   "niconico",
    "sm46994175",
    "【Soramimic】INMU KINGを野球選手名で歌ってみた",
    null,
@@ -22835,39 +22899,6 @@
    "https://www.youtube.com/watch?v=RyrvNW4owWs"
   ],
   [
-   "niconico",
-   "sm47015849",
-   "INMUKING×京葉線旧発車メロディー「varde rayo v2」",
-   null,
-   42,
-   1,
-   1793976886000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47015849/47015849.9067965",
-   "https://www.nicovideo.jp/watch/sm47015849"
-  ],
-  [
-   "niconico",
-   "sm47077225",
-   "[ミュントゥ] 王宮でチマチョゴリ INMU KING　　220261122　",
-   null,
-   42,
-   1,
-   1795428000000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47077225/47077225.69620655",
-   "https://www.nicovideo.jp/watch/sm47077225"
-  ],
-  [
-   "niconico",
-   "sm47069772",
-   "【PSO2】[サビMV]DECHAU KING ～たかがゲームじゃないか（笑）～【INMU KING替え歌】",
-   null,
-   42,
-   1,
-   1795211026000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47069772/47069772.72405833",
-   "https://www.nicovideo.jp/watch/sm47069772"
-  ],
-  [
    "youtube",
    "5QTr6OozOJo",
    "【比較】INMU KING 修正版と本家 比較してみた #INMUKING #野獣先輩 #比較 #やじゅまん",
@@ -22889,6 +22920,17 @@
    1794951214000,
    "https://i.ytimg.com/vi/F4F4w4r-muo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=F4F4w4r-muo"
+  ],
+  [
+   "niconico",
+   "sm47069782",
+   "【名越稔洋】[サビMV]CHIIGYU KING ～スタジオを消した男～【INMU KING替え歌】",
+   null,
+   41,
+   0,
+   1795211245000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47069782/47069782.88544204",
+   "https://www.nicovideo.jp/watch/sm47069782"
   ],
   [
    "niconico",
@@ -22956,6 +22998,17 @@
    1795824111000,
    "https://i.ytimg.com/vi/JARYD8eucLs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=JARYD8eucLs"
+  ],
+  [
+   "niconico",
+   "sm47088887",
+   "Mumbai INMU KING Yaistee MIX - 印度淫夢王",
+   null,
+   40,
+   2,
+   1795616437000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47088887/47088887.51580286",
+   "https://www.nicovideo.jp/watch/sm47088887"
   ],
   [
    "niconico",
@@ -23146,14 +23199,14 @@
   ],
   [
    "niconico",
-   "sm47069782",
-   "【名越稔洋】[サビMV]CHIIGYU KING ～スタジオを消した男～【INMU KING替え歌】",
+   "ss47057372",
+   "【プロスピA応援歌】INMU KING",
    null,
    37,
    0,
-   1795211245000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47069782/47069782.88544204",
-   "https://www.nicovideo.jp/watch/sm47069782"
+   1794914569000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47057372/47057372.57505884",
+   "https://www.nicovideo.jp/watch/ss47057372"
   ],
   [
    "niconico",
@@ -23221,17 +23274,6 @@
    1794747531000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47050432/47050432.68384625",
    "https://www.nicovideo.jp/watch/ss47050432"
-  ],
-  [
-   "niconico",
-   "ss47057372",
-   "【プロスピA応援歌】INMU KING",
-   null,
-   36,
-   0,
-   1794914569000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47057372/47057372.57505884",
-   "https://www.nicovideo.jp/watch/ss47057372"
   ],
   [
    "niconico",
@@ -23333,28 +23375,6 @@
    "https://www.youtube.com/watch?v=KdVAnn4jULc"
   ],
   [
-   "niconico",
-   "sm47088887",
-   "Mumbai INMU KING Yaistee MIX - 印度淫夢王",
-   null,
-   35,
-   2,
-   1795616437000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47088887/47088887.51580286",
-   "https://www.nicovideo.jp/watch/sm47088887"
-  ],
-  [
-   "niconico",
-   "sm47080298",
-   "Edo Shogun ～乱世を越えて世をつなげ～ 徳川家康 INMU KING",
-   null,
-   35,
-   1,
-   1795856400000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47080298/47080298.91760041",
-   "https://www.nicovideo.jp/watch/sm47080298"
-  ],
-  [
    "youtube",
    "Of8T3vmlFOk",
    "inmu king",
@@ -23366,6 +23386,17 @@
    "https://www.youtube.com/watch?v=Of8T3vmlFOk"
   ],
   [
+   "youtube",
+   "1q3cj-bZL_E",
+   "INMU KING 復活版 音声のみ",
+   "unyaa-sub",
+   35,
+   0,
+   1794995298000,
+   "https://i.ytimg.com/vi/1q3cj-bZL_E/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=1q3cj-bZL_E"
+  ],
+  [
    "niconico",
    "sm47007788",
    "Scratchのペン機能でINMU KING流してみた",
@@ -23375,17 +23406,6 @@
    1793798116000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47007788/47007788.92890194",
    "https://www.nicovideo.jp/watch/sm47007788"
-  ],
-  [
-   "youtube",
-   "1q3cj-bZL_E",
-   "INMU KING 復活版 音声のみ",
-   "unyaa-sub",
-   34,
-   0,
-   1794995298000,
-   "https://i.ytimg.com/vi/1q3cj-bZL_E/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=1q3cj-bZL_E"
   ],
   [
    "youtube",
@@ -23408,6 +23428,17 @@
    1795518345000,
    "https://i.ytimg.com/vi/PgXkOdLmaBI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=PgXkOdLmaBI"
+  ],
+  [
+   "niconico",
+   "sm47093939",
+   "INMU KING Goa Trance mix",
+   null,
+   34,
+   1,
+   1795756943000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47093939/47093939.84952008",
+   "https://www.nicovideo.jp/watch/sm47093939"
   ],
   [
    "niconico",
@@ -23544,14 +23575,14 @@
   ],
   [
    "niconico",
-   "sm47093939",
-   "INMU KING Goa Trance mix",
+   "sm47060942",
+   "【演奏してみた】INMU KINGリコーダー5重奏.full【全部俺の笛】",
    null,
    31,
    1,
-   1795756943000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47093939/47093939.84952008",
-   "https://www.nicovideo.jp/watch/sm47093939"
+   1795000188000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47060942/47060942.46633399",
+   "https://www.nicovideo.jp/watch/sm47060942"
   ],
   [
    "youtube",
@@ -23586,17 +23617,6 @@
    1795435946000,
    "https://i.ytimg.com/vi/tHUiuSewqPo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=tHUiuSewqPo"
-  ],
-  [
-   "niconico",
-   "sm47060942",
-   "【演奏してみた】INMU KINGリコーダー5重奏.full【全部俺の笛】",
-   null,
-   30,
-   1,
-   1795000188000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47060942/47060942.46633399",
-   "https://www.nicovideo.jp/watch/sm47060942"
   ],
   [
    "youtube",
@@ -23800,6 +23820,17 @@
    "https://www.youtube.com/watch?v=gwcmqhecHno"
   ],
   [
+   "niconico",
+   "sm47080498",
+   "PRINCEPS ～平和の礎に刻まれた光と影～ アウグストゥス INMU KING",
+   null,
+   26,
+   0,
+   1795942800000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47080498/47080498.95164657",
+   "https://www.nicovideo.jp/watch/sm47080498"
+  ],
+  [
    "youtube",
    "8IqMP-PfPKM",
    "【INMU KING】春日俊彰はなぜ踊らされた？ #INMUKING #memebuzzAI",
@@ -23821,6 +23852,28 @@
    1794326949000,
    "https://i.ytimg.com/vi/KgrlkkhjmJ8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=KgrlkkhjmJ8"
+  ],
+  [
+   "niconico",
+   "sm47059917",
+   "【演奏してみた】INMU KING リコーダー5重奏【全部俺の笛】",
+   null,
+   25,
+   0,
+   1794983848000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47059917/47059917.53018200",
+   "https://www.nicovideo.jp/watch/sm47059917"
+  ],
+  [
+   "niconico",
+   "sm47103641",
+   "INMUKing【ＭＶ】",
+   null,
+   25,
+   1,
+   1795947705000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47103641/47103641.76219815",
+   "https://www.nicovideo.jp/watch/sm47103641"
   ],
   [
    "youtube",
@@ -23925,17 +23978,6 @@
   ],
   [
    "niconico",
-   "sm47059917",
-   "【演奏してみた】INMU KING リコーダー5重奏【全部俺の笛】",
-   null,
-   24,
-   0,
-   1794983848000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47059917/47059917.53018200",
-   "https://www.nicovideo.jp/watch/sm47059917"
-  ],
-  [
-   "niconico",
    "sm47055578",
    "【替え歌MV】どうでしょう KING / INMU KING",
    null,
@@ -23980,6 +24022,17 @@
   ],
   [
    "niconico",
+   "sm47076287",
+   "INMU KING 5倍速",
+   null,
+   24,
+   0,
+   1795343290000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47076287/47076287.3229748",
+   "https://www.nicovideo.jp/watch/sm47076287"
+  ],
+  [
+   "niconico",
    "ss46978639",
    "「INMU KING」をおしゃれに演奏してみた！",
    null,
@@ -24000,17 +24053,6 @@
    "https://i.ytimg.com/vi/D_0YlL2Wyc8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=D_0YlL2Wyc8",
    "gone"
-  ],
-  [
-   "niconico",
-   "sm47076287",
-   "INMU KING 5倍速",
-   null,
-   23,
-   0,
-   1795343290000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47076287/47076287.3229748",
-   "https://www.nicovideo.jp/watch/sm47076287"
   ],
   [
    "niconico",
@@ -24078,6 +24120,17 @@
    1795091280000,
    "https://i.ytimg.com/vi/VDkH1EeBqFI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=VDkH1EeBqFI"
+  ],
+  [
+   "niconico",
+   "sm47107973",
+   "INMU KING / YAJU-MC  音声編集",
+   null,
+   22,
+   0,
+   1796038862000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47107973/47107973.59269825",
+   "https://www.nicovideo.jp/watch/sm47107973"
   ],
   [
    "youtube",
@@ -24461,6 +24514,17 @@
   ],
   [
    "niconico",
+   "sm47087593",
+   "INMU KING　（熊谷正寿)",
+   null,
+   16,
+   0,
+   1795597387000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47087593/47087593.69380842",
+   "https://www.nicovideo.jp/watch/sm47087593"
+  ],
+  [
+   "niconico",
    "sm46994177",
    "【Soramimic】INMU KINGをファイアーエムブレムのキャラで歌ってみた",
    null,
@@ -24536,17 +24600,6 @@
    1795757603000,
    "https://i.ytimg.com/vi/pyN38DIb_ck/hqdefault.jpg",
    "https://www.youtube.com/watch?v=pyN38DIb_ck"
-  ],
-  [
-   "niconico",
-   "sm47087593",
-   "INMU KING　（熊谷正寿)",
-   null,
-   15,
-   0,
-   1795597387000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47087593/47087593.69380842",
-   "https://www.nicovideo.jp/watch/sm47087593"
   ],
   [
    "youtube",
@@ -24819,17 +24872,6 @@
    "https://www.youtube.com/watch?v=gG16hiKmBmI"
   ],
   [
-   "niconico",
-   "sm47080498",
-   "PRINCEPS ～平和の礎に刻まれた光と影～ アウグストゥス INMU KING",
-   null,
-   12,
-   0,
-   1795942800000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47080498/47080498.95164657",
-   "https://www.nicovideo.jp/watch/sm47080498"
-  ],
-  [
    "youtube",
    "2OqMRsOIEP0",
    "INMU_KING",
@@ -24861,6 +24903,28 @@
    1795089419000,
    "https://i.ytimg.com/vi/lAjkCvuaNIs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=lAjkCvuaNIs"
+  ],
+  [
+   "niconico",
+   "sm47102896",
+   "INMU KING (白上虎太郎)",
+   null,
+   12,
+   0,
+   1795938052000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47102896/47102896.95069944",
+   "https://www.nicovideo.jp/watch/sm47102896"
+  ],
+  [
+   "niconico",
+   "sm47079068",
+   "ascii_INMU KING",
+   null,
+   12,
+   2,
+   1795407499000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47079068/47079068.71985469",
+   "https://www.nicovideo.jp/watch/sm47079068"
   ],
   [
    "youtube",
@@ -24906,17 +24970,6 @@
    1794758988000,
    "https://i.ytimg.com/vi/eOPcPxgj4jw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=eOPcPxgj4jw"
-  ],
-  [
-   "niconico",
-   "sm47102896",
-   "INMU KING (白上虎太郎)",
-   null,
-   11,
-   0,
-   1795938052000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47102896/47102896.95069944",
-   "https://www.nicovideo.jp/watch/sm47102896"
   ],
   [
    "niconico",
@@ -25154,6 +25207,17 @@
    "https://www.youtube.com/watch?v=Lm2d_OmFTdg"
   ],
   [
+   "niconico",
+   "sm47105369",
+   "【INMU KING】htopでINMU KING再生してみた",
+   null,
+   8,
+   0,
+   1795970254000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47105369/47105369.86149851",
+   "https://www.nicovideo.jp/watch/sm47105369"
+  ],
+  [
    "youtube",
    "S5PT8oc5QJE",
    "#inmuking #野獣先輩 #田所浩二",
@@ -25220,17 +25284,6 @@
    1795597233000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47087581/47087581.68464328",
    "https://www.nicovideo.jp/watch/sm47087581"
-  ],
-  [
-   "niconico",
-   "sm47103641",
-   "INMUKing【ＭＶ】",
-   null,
-   7,
-   1,
-   1795947705000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47103641/47103641.76219815",
-   "https://www.nicovideo.jp/watch/sm47103641"
   ],
   [
    "youtube",
@@ -25333,6 +25386,17 @@
    "https://www.youtube.com/watch?v=2uyKOFn4_DI"
   ],
   [
+   "niconico",
+   "sm47101101",
+   "INMUKING×IRISOUT",
+   null,
+   6,
+   0,
+   1795895116000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47101101/47101101.59603248",
+   "https://www.nicovideo.jp/watch/sm47101101"
+  ],
+  [
    "youtube",
    "lHDc8MF20Xg",
    "INMUKING INMUKINGを取り返せ！",
@@ -25422,17 +25486,6 @@
    1795921613000,
    "https://i.ytimg.com/vi/EXy_N0-2GRE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=EXy_N0-2GRE"
-  ],
-  [
-   "niconico",
-   "sm47101101",
-   "INMUKING×IRISOUT",
-   null,
-   5,
-   0,
-   1795895116000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47101101/47101101.59603248",
-   "https://www.nicovideo.jp/watch/sm47101101"
   ],
   [
    "youtube",
@@ -25628,6 +25681,28 @@
    "https://www.youtube.com/watch?v=rSZOwvmVJvM"
   ],
   [
+   "niconico",
+   "sm47084279",
+   "PRINCEPS ～国を支えろ、その影も語れ～ ティベリウス INMU KING",
+   null,
+   3,
+   0,
+   1796029200000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47084279/47084279.26302820",
+   "https://www.nicovideo.jp/watch/sm47084279"
+  ],
+  [
+   "niconico",
+   "sm47107204",
+   "INMU KING TOKYO NIGHT REMIX",
+   null,
+   3,
+   0,
+   1796028260000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47107204/47107204.61144738",
+   "https://www.nicovideo.jp/watch/sm47107204"
+  ],
+  [
    "youtube",
    "pncOn7XqFJU",
    "環境えぐいてぇ…………#ブロスタ # #114514 # #inmuking # #野獣先輩 #shorts",
@@ -25802,6 +25877,39 @@
    "https://www.youtube.com/watch?v=uDYeGuUFekU"
   ],
   [
+   "niconico",
+   "sm47107166",
+   "INMU KING   &quot;Gaba-listening&quot; REMIX  2'34",
+   null,
+   1,
+   0,
+   1796027837000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47107166/47107166.53560603",
+   "https://www.nicovideo.jp/watch/sm47107166"
+  ],
+  [
+   "niconico",
+   "sm47107099",
+   "INMU KING   &quot;Gaba-listening&quot; REMIX  4'32",
+   null,
+   1,
+   0,
+   1796026779000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47107099/47107099.57349525",
+   "https://www.nicovideo.jp/watch/sm47107099"
+  ],
+  [
+   "niconico",
+   "sm47107150",
+   "INMUKING最初ちょい改良版ｱﾝﾏｷﾀｲｼﾅｲﾃﾞ",
+   null,
+   1,
+   0,
+   1796027758000,
+   "https://nicovideo.cdn.nimg.jp/thumbnails/47107150/47107150.18857665",
+   "https://www.nicovideo.jp/watch/sm47107150"
+  ],
+  [
    "youtube",
    "xBzip8ZthxU",
    "インド版INMU KING #野獣先輩 #野獣先輩ダンス #ai",
@@ -25914,17 +26022,6 @@
    1795899249000,
    "https://i.ytimg.com/vi/cTYM8e75nhE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=cTYM8e75nhE"
-  ],
-  [
-   "niconico",
-   "sm47105369",
-   "【INMU KING】htopでINMU KING再生してみた",
-   null,
-   0,
-   0,
-   1795970254000,
-   "https://nicovideo.cdn.nimg.jp/thumbnails/47105369/47105369.86149851",
-   "https://www.nicovideo.jp/watch/sm47105369"
   ],
   [
    "youtube",
