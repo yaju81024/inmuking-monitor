@@ -1,15 +1,74 @@
 {
- "updatedAt": "2026-12-20 14:43 JST",
- "updatedAtMs": 1797745396789,
- "total": 3149,
- "youtube": 2550,
+ "updatedAt": "2026-12-20 20:13 JST",
+ "updatedAtMs": 1797765189225,
+ "total": 3207,
+ "youtube": 2608,
  "niconico": 599,
- "newKeys": [],
- "lastSearchMs": 1797668920138,
- "lastPopularMs": 1797668920138,
+ "newKeys": [
+  "youtube:-1f8jUcKWG4",
+  "youtube:-f9UPXqBSHQ",
+  "youtube:1k_bES4y740",
+  "youtube:2BBKk3soIUA",
+  "youtube:3BHGcwGZ38A",
+  "youtube:4YHereqy8Fc",
+  "youtube:5GIhNwCuqUU",
+  "youtube:5U4K-_HoCII",
+  "youtube:7Yh0wO4joM8",
+  "youtube:8QsF-Rj8LLc",
+  "youtube:9KOKrmvh1rs",
+  "youtube:9m4-KySJT2s",
+  "youtube:AQm2it_AoZQ",
+  "youtube:E8DA3ZdYqRE",
+  "youtube:EQXZ6bSCCpE",
+  "youtube:FHTrOB-GyoE",
+  "youtube:FnXym608v18",
+  "youtube:J2J90KzWqg8",
+  "youtube:K9Rs-XD_BpI",
+  "youtube:KF6almMbPfA",
+  "youtube:Kt2lpccNItM",
+  "youtube:KvAfLgUs6rE",
+  "youtube:LDC5uJOqzK0",
+  "youtube:LN_6IxphQNA",
+  "youtube:NBUJdewzsrU",
+  "youtube:NedGH193GI8",
+  "youtube:RLHFRJVs4JY",
+  "youtube:SQ0HyLvapmQ",
+  "youtube:XO0pe709W9c",
+  "youtube:Xh0hmUnNlhw",
+  "youtube:YCM7v1DgURU",
+  "youtube:YY6UzwHEPxU",
+  "youtube:Yyw97Tdq99Q",
+  "youtube:a-PTYqEWCLc",
+  "youtube:aGOqUh1Idto",
+  "youtube:anIn_X_mV10",
+  "youtube:dKpV4fMjhJ8",
+  "youtube:fpeFhxMS9iY",
+  "youtube:ftnmWYOg-Jg",
+  "youtube:gA34jl-GN7E",
+  "youtube:hK3JuuPDs6o",
+  "youtube:i30XRw2R694",
+  "youtube:iGaAz5zee0M",
+  "youtube:kn7soW9t1Sk",
+  "youtube:mdbWtvZd4dI",
+  "youtube:nbWeq3YeDrM",
+  "youtube:o6AfAkuzWzk",
+  "youtube:pLbVyxU1oy0",
+  "youtube:rAC8TN9a4jo",
+  "youtube:rOHz0_KAFgc",
+  "youtube:sg2_uoQj46k",
+  "youtube:szpRwDXIiQg",
+  "youtube:uY_UEkr5VHg",
+  "youtube:vNnCrJMldyg",
+  "youtube:vOCTnoAMga4",
+  "youtube:viCRPKhMyK0",
+  "youtube:vikQh0urUsU",
+  "youtube:xM_1OYfkO20"
+ ],
+ "lastSearchMs": 1797765174113,
+ "lastPopularMs": 1797765174113,
  "fetchedAt": {
-  "1vnTy_ll7Aw": 1797745255846,
-  "-6wUi9zrTJc": 1797668920138,
+  "1vnTy_ll7Aw": 1797765174113,
+  "-6wUi9zrTJc": 1797765174113,
   "-U9cGt6OtQc": 1795722554241,
   "-V_2Xw_EEQc": 1797606091410,
   "-YbYt5ONIgg": 1797623163206,
@@ -23,7 +82,7 @@
   "0BmuDqy_K7k": 1797636311422,
   "0EOR5ELYUyc": 1797636311422,
   "0EVJg72ZFak": 1797174151992,
-  "0Rwp5-VZWx0": 1797668920138,
+  "0Rwp5-VZWx0": 1797765174113,
   "0VPFzIxLnto": 1796954647885,
   "0VpJ5gaZTxE": 1797636311422,
   "0_5DrKaSHwg": 1796812053166,
@@ -46,19 +105,19 @@
   "2dmO25p688k": 1796830443257,
   "36WA1ztTGDk": 1796892290894,
   "37bkqOSvNLs": 1795232024091,
-  "39cwXbYOKqQ": 1797668920138,
+  "39cwXbYOKqQ": 1797765174113,
   "3T1xuFXb0ew": 1795599460103,
   "3TxNzhs1erQ": 1797226880612,
   "3fWx7wTd_MU": 1797226880612,
   "3hAWhQx8xBA": 1797226880612,
-  "3isER-BQakc": 1797668920138,
+  "3isER-BQakc": 1797765174113,
   "3tHIFYWXDG8": 1797226880612,
   "3tZRDce3Hvw": 1797226880612,
   "3z5LLrHGJLA": 1797226880612,
   "40zxqPAytqo": 1797226880612,
   "4BNk4cmgql8": 1797291027836,
   "4I27LDxY254": 1797291027836,
-  "4IWdOAB2Gns": 1797668920138,
+  "4IWdOAB2Gns": 1797765174113,
   "4LaLEngzhbw": 1797291027836,
   "4QftAPJ0L6U": 1797291027836,
   "4e2uRqbPIn4": 1796830443257,
@@ -74,7 +133,7 @@
   "62kZOmbmJ-A": 1797534080547,
   "6CR-lN-5ccI": 1796830443257,
   "6IwwtTOa5mI": 1796830443257,
-  "6Sop6Ulu9mk": 1797668920138,
+  "6Sop6Ulu9mk": 1797765174113,
   "6VkSBCyhylU": 1797559112166,
   "6b4XP971P2w": 1797559112166,
   "6ck-sA0e6e0": 1797559112166,
@@ -84,14 +143,14 @@
   "7Auyb0b-VeE": 1797012771679,
   "7Dqn8MfYb2U": 1797668920138,
   "7FnLJGUuDpw": 1797291027836,
-  "7UAraRVFbC8": 1797668920138,
+  "7UAraRVFbC8": 1797765174113,
   "7WTfmEK2sMw": 1797606091410,
   "7WykRuaUpyM": 1797580819357,
   "7evvemntrR8": 1797580819357,
   "7jtciF6-E0U": 1797580819357,
   "7onCUtTqlDo": 1797580819357,
   "7uzVc-9Chug": 1797580819357,
-  "7xqhxZ3ruxI": 1797668920138,
+  "7xqhxZ3ruxI": 1797765174113,
   "7zUyrAEXXNg": 1797580819357,
   "8ESfW_cYBms": 1797580819357,
   "8Lw0aWIunLU": 1797580819357,
@@ -105,7 +164,7 @@
   "8y-dvJFKguU": 1796845972470,
   "90U1t71_B5w": 1797606091410,
   "922TaUSXWss": 1797606091410,
-  "92oAcrBFehg": 1797668920138,
+  "92oAcrBFehg": 1797765174113,
   "96PsesZcJ2M": 1797606091410,
   "9StTcYipRBU": 1797606091410,
   "9k5G9ljwVAw": 1797606091410,
@@ -115,12 +174,12 @@
   "ALrajLGhps8": 1797606091410,
   "AMabyEhGycg": 1797623163206,
   "A_ejhTKF2TY": 1797623163206,
-  "Ar_PiJhJfTs": 1797668920138,
+  "Ar_PiJhJfTs": 1797765174113,
   "B9DUzFieSb8": 1795538783986,
   "BUDwiNZzPY8": 1797623163206,
   "BlBk9BkkyDc": 1797636311422,
   "C-KXvutQzmI": 1797636311422,
-  "C-Op7Ath9rw": 1797668920138,
+  "C-Op7Ath9rw": 1797765174113,
   "C6ZDwRiOpfI": 1797636311422,
   "C99_Ksv9Hio": 1795295591944,
   "Cal-e8QGMlc": 1797636311422,
@@ -130,18 +189,18 @@
   "D_0YlL2Wyc8": 1795632337006,
   "DhkleVAf8Yk": 1797647352621,
   "E83L9P_qJuQ": 1797647352621,
-  "E8QP_hV2Kpw": 1797668920138,
+  "E8QP_hV2Kpw": 1797765174113,
   "EKneg4qSkt0": 1796845972470,
   "EZOvi66q4HE": 1797647352621,
   "Ec1QiEkZHY0": 1794569880300,
   "EjtTbjpKJ5g": 1797174151992,
   "Enj_MpYDdT8": 1797647352621,
-  "EryMuXsruvA": 1797668920138,
-  "EuISkN5EbVY": 1797668920138,
+  "EryMuXsruvA": 1797765174113,
+  "EuISkN5EbVY": 1797765174113,
   "FcL3EKya59U": 1797647352621,
   "G1te8jszNpY": 1797690721810,
   "G83wDMjIOIU": 1797690721810,
-  "G8iLOMDqj5g": 1797068548474,
+  "G8iLOMDqj5g": 1797765174113,
   "GL-QAJtY0hw": 1797690721810,
   "GNcp8JVY6x4": 1797690721810,
   "GUp7_oAb314": 1797690721810,
@@ -150,15 +209,15 @@
   "H0KJxqyKCGw": 1797706346426,
   "H11HD51MR8A": 1796385473746,
   "H1JAc_iU_o4": 1797706346426,
-  "HANiuSuxsG8": 1797668920138,
+  "HANiuSuxsG8": 1797765174113,
   "HFFxOHdDBcQ": 1796892290894,
   "HKxG7ecMxpg": 1797706346426,
   "HcdzMcqUNg8": 1796954647885,
   "HdQWbeP-g7Q": 1796954647885,
   "HfTVTgQCO_0": 1796954647885,
   "HmtP_F2pMF8": 1797706346426,
-  "I9zAodxZnB4": 1797668920138,
-  "ITjylFCEPJ8": 1797668920138,
+  "I9zAodxZnB4": 1797765174113,
+  "ITjylFCEPJ8": 1797765174113,
   "IaAyS_BQ0bg": 1796954647885,
   "Ibda-5tnCmU": 1797706346426,
   "IlH4OtQ-Q9M": 1797706346426,
@@ -197,15 +256,15 @@
   "LpvVZa9YY-A": 1797745255846,
   "Lu64u-2hCfY": 1797745255846,
   "LviSIzB87Fc": 1796805114331,
-  "LzOE5DVlLj8": 1796805114331,
-  "M3OBOFdQXY4": 1796805114331,
-  "M9JjnEgZT2U": 1796805114331,
-  "MMmm-QtJGIk": 1797668920138,
-  "MTNekSQN0fw": 1797668920138,
-  "MZyydy1wIaQ": 1796805114331,
-  "M_I30Cffc1I": 1796805114331,
-  "MfeObJQ5DMs": 1796805114331,
-  "MtNmwonqQ6U": 1797668920138,
+  "LzOE5DVlLj8": 1797765174113,
+  "M3OBOFdQXY4": 1797765174113,
+  "M9JjnEgZT2U": 1797765174113,
+  "MMmm-QtJGIk": 1797765174113,
+  "MTNekSQN0fw": 1797765174113,
+  "MZyydy1wIaQ": 1797765174113,
+  "M_I30Cffc1I": 1797765174113,
+  "MfeObJQ5DMs": 1797765174113,
+  "MtNmwonqQ6U": 1797765174113,
   "MtVFpVEaaZg": 1796812053166,
   "N-JmwGf9OoY": 1797174151992,
   "N07PEkezcjw": 1794416828787,
@@ -227,7 +286,7 @@
   "Ojvh5WBKNcM": 1797226880612,
   "OqmARnqqzhI": 1796818054561,
   "OryAPGWvZcM": 1796818054561,
-  "PA6nLR5KxJo": 1797668920138,
+  "PA6nLR5KxJo": 1797765174113,
   "PB1j2gjMP-s": 1796818054561,
   "PDnPKQpjPYY": 1796818054561,
   "PEGUPq1Hmso": 1796818054561,
@@ -249,11 +308,11 @@
   "QoyIY3cXDr4": 1795566967529,
   "Qr4XjKXPx68": 1796836483384,
   "QsA06JB0cjk": 1796836483384,
-  "QuA8g_VZnOc": 1797668920138,
+  "QuA8g_VZnOc": 1797765174113,
   "QwoPeOJN_uc": 1796836483384,
   "Qzuy36-IJ64": 1796836483384,
   "R3FuLnUDNwg": 1796836483384,
-  "RAHGwLnyHXA": 1797668920138,
+  "RAHGwLnyHXA": 1797765174113,
   "RK1lhYBsOyM": 1796836483384,
   "RP_GENwL1i8": 1796836483384,
   "RQ_4nwmIEhc": 1797226880612,
@@ -262,13 +321,13 @@
   "Rmo8ZQSsY8Q": 1796836483384,
   "Rofyb1BRV30": 1796836483384,
   "RrsS7YmkPwA": 1796836483384,
-  "SVB5uhR3_Wg": 1797668920138,
+  "SVB5uhR3_Wg": 1797765174113,
   "Sc6MQYG4inI": 1796841201742,
   "Sr9UcU3SeA0": 1796841201742,
   "SuRU930cyYA": 1796841201742,
-  "SypkL6nwyfA": 1797668920138,
-  "T1f6ndc-y_c": 1797668920138,
-  "T3_6OuKZqAE": 1797668920138,
+  "SypkL6nwyfA": 1797765174113,
+  "T1f6ndc-y_c": 1797765174113,
+  "T3_6OuKZqAE": 1797765174113,
   "T8N-WWxnJo0": 1797745255846,
   "TJhspVV9rOY": 1795952720769,
   "TW8FYbqRH_w": 1797636311422,
@@ -283,7 +342,7 @@
   "UoPlR_fsB6c": 1796892290894,
   "UvjLdbLWBzY": 1796892290894,
   "Uxm95s7HX6Y": 1794923803008,
-  "V2Ma4nLRKuw": 1797668920138,
+  "V2Ma4nLRKuw": 1797765174113,
   "VIvPTfQgyiA": 1796892290894,
   "VNShz7bjgJU": 1796892290894,
   "VNYbAgcHKIY": 1796892290894,
@@ -295,7 +354,7 @@
   "VuvD0PKYDDI": 1794700085091,
   "W4Rl8Mx99rY": 1796954647885,
   "W56uFmIbZvc": 1796954647885,
-  "W8jfT7-0wPc": 1797668920138,
+  "W8jfT7-0wPc": 1797765174113,
   "WAIrX61jfOw": 1796954647885,
   "WCuKPLT7__U": 1797668920138,
   "WIUqbYCM0UQ": 1796954647885,
@@ -321,7 +380,7 @@
   "Yo5a7ZYGb9E": 1795750410393,
   "YwQHF-UaCCU": 1796845972470,
   "ZBX8qTgCFMA": 1797125806514,
-  "ZHYzFU2YAN8": 1797668920138,
+  "ZHYzFU2YAN8": 1797765174113,
   "ZVO59I2ncDg": 1797174151992,
   "ZWTeq4X71gs": 1797354223446,
   "ZeYn2pSw7kk": 1797174151992,
@@ -331,7 +390,7 @@
   "_8XIxbGSQDc": 1797226880612,
   "_Qd5YoeLemk": 1797226880612,
   "_UXiixgqvCs": 1797226880612,
-  "_ifTrX10LZI": 1797668920138,
+  "_ifTrX10LZI": 1797765174113,
   "_s9UJFQJ_cI": 1797408243677,
   "aMEWdrzZd9g": 1797226880612,
   "abs2_65uzkU": 1797291027836,
@@ -341,7 +400,7 @@
   "awb7G7MpeXU": 1797408243677,
   "b-PNFO97Tas": 1794546654197,
   "b30cob7P19I": 1797408243677,
-  "b4EF65Ra5Uo": 1796805114331,
+  "b4EF65Ra5Uo": 1797765174113,
   "bIblo4NDp1I": 1797291027836,
   "bLww1ZC0MX8": 1797291027836,
   "bM0RU7gnuLM": 1797706346426,
@@ -352,7 +411,7 @@
   "bk_hMaWnjAE": 1794930587364,
   "bssutLmOifM": 1797354223446,
   "bsz_dscRiO0": 1797408243677,
-  "cH4IjTQTgAM": 1797668920138,
+  "cH4IjTQTgAM": 1797765174113,
   "cWAh4jQlAT0": 1797408243677,
   "c_15G9SulVw": 1797408243677,
   "cnYRjb-gb98": 1797408243677,
@@ -371,7 +430,7 @@
   "e55yrybWojE": 1797559112166,
   "eQ1xTCQN6oQ": 1797559112166,
   "eeNSWoMH-wo": 1797559112166,
-  "ehLu5_ccKzY": 1797668920138,
+  "ehLu5_ccKzY": 1797765174113,
   "euHeoY--6To": 1797559112166,
   "exhoXqPC0xQ": 1796841201742,
   "f820boI_X7E": 1797580819357,
@@ -381,11 +440,11 @@
   "fJ7HNBW9pEI": 1797580819357,
   "fi5DVy2wNmg": 1797580819357,
   "fjSpaWGtQ5o": 1797580819357,
-  "fm3HmMAnIYA": 1797668920138,
+  "fm3HmMAnIYA": 1797765174113,
   "fpk_Cn_21WU": 1797580819357,
   "g8QxVPIYuAc": 1797580819357,
   "g8lYG5WqA2w": 1797580819357,
-  "gCbXlqyshNo": 1797668920138,
+  "gCbXlqyshNo": 1797765174113,
   "gH9EPbZHLvM": 1794934535553,
   "gKXCRNTRz2E": 1797580819357,
   "gTUXDOvgE6M": 1797726881485,
@@ -398,7 +457,7 @@
   "hgtp7wNP4Bg": 1797547732683,
   "hx6u8fRCYmU": 1797580819357,
   "i5SFsBQrGMs": 1795077383201,
-  "iH_X4Vm77JU": 1797668920138,
+  "iH_X4Vm77JU": 1797765174113,
   "iIp8Sj-9IGQ": 1797580819357,
   "iN0bA-ZNTAM": 1797580819357,
   "iQjixtvwgUI": 1797606091410,
@@ -416,7 +475,7 @@
   "jtUfoJ1xPxQ": 1797623163206,
   "jxShjdcA9Jo": 1797636311422,
   "k9AFIb_oCHI": 1797636311422,
-  "kBz5p0Mfanc": 1797668920138,
+  "kBz5p0Mfanc": 1797765174113,
   "kCjB4tfRtjI": 1797636311422,
   "kE7VbO04Ecw": 1797636311422,
   "kJkiXhUCUcM": 1797636311422,
@@ -432,7 +491,7 @@
   "lkrJFDKEeTk": 1797647352621,
   "llDt1TYvTN0": 1797547732683,
   "lzgcmPe3xoE": 1797647352621,
-  "m4klglnQuqE": 1797668920138,
+  "m4klglnQuqE": 1797765174113,
   "m79iGZ18ME4": 1797012771679,
   "mSmm8mWTUjI": 1797647352621,
   "mYn4xkmoeOo": 1796818054561,
@@ -451,11 +510,11 @@
   "naHfW6HXYzQ": 1794479532988,
   "naylGgJRr9I": 1797690721810,
   "njF_K3JUM88": 1797690721810,
-  "nwDioQeZJDg": 1797668920138,
+  "nwDioQeZJDg": 1797765174113,
   "oBEPeA9JIK0": 1797690721810,
   "oLk67QI8vdQ": 1797690721810,
   "oLzI_84N8S8": 1794440146575,
-  "oMzPPU_D_n0": 1797668920138,
+  "oMzPPU_D_n0": 1797765174113,
   "oO1WoMxTQPw": 1797690721810,
   "oVEhJLQOIA4": 1797690721810,
   "o_9096QLK7g": 1794587777999,
@@ -473,31 +532,31 @@
   "pVBN4Al-29M": 1797745255846,
   "pgEn0AFyigM": 1795831290976,
   "pka3wHEZSto": 1797745255846,
-  "q2JPbXYonq4": 1797668920138,
-  "q4fSLHIfhR0": 1797668920138,
+  "q2JPbXYonq4": 1797765174113,
+  "q4fSLHIfhR0": 1797765174113,
   "qPBAGmvauZE": 1797745255846,
   "qc8hg5NEJh4": 1795729747561,
   "qcYKcmxCg5s": 1797745255846,
   "qdBOMjBHXOI": 1797559112166,
   "qxjHgs_LqhY": 1797606091410,
   "qyDwseHC3aE": 1797745255846,
-  "qzwfKVYLMqQ": 1797668920138,
+  "qzwfKVYLMqQ": 1797765174113,
   "r1qlb0pR2OU": 1797745255846,
-  "r88Nkk9dtzc": 1796805114331,
+  "r88Nkk9dtzc": 1797765174113,
   "rC0KcALi5AU": 1797354223446,
   "rcUtZAdbxcs": 1797623163206,
-  "rjjyqWNZpvU": 1796805114331,
-  "rr2COKy7Zxw": 1796805114331,
-  "rrdxAm7C3Hg": 1796805114331,
+  "rjjyqWNZpvU": 1797765174113,
+  "rr2COKy7Zxw": 1797765174113,
+  "rrdxAm7C3Hg": 1797765174113,
   "rtkgonp4Ul4": 1796818054561,
   "ru-daLTTNig": 1796818054561,
   "rxfmpZPYdG0": 1794559173116,
-  "s2s5URruQpU": 1796805114331,
+  "s2s5URruQpU": 1797765174113,
   "s62NZtAWg44": 1796818054561,
   "s9yGUymgC_g": 1796818054561,
   "sXKal7i8yWY": 1796818054561,
   "scAxj2iAcnM": 1796818054561,
-  "scuo5ER-_vo": 1797668920138,
+  "scuo5ER-_vo": 1797765174113,
   "seQ_nBa_gxE": 1796824533620,
   "skI6qXRakxk": 1794718175538,
   "skcmy_KP6PY": 1796824533620,
@@ -505,7 +564,7 @@
   "sqNQ7ft0550": 1795171320193,
   "t2ttxooJsGI": 1797447426514,
   "t8kU8kkRLgQ": 1796824533620,
-  "tEGexIZYPzI": 1797668920138,
+  "tEGexIZYPzI": 1797765174113,
   "tgSnRorgh0k": 1796830443257,
   "toiTe89oZXw": 1796836483384,
   "troXJCAh0X4": 1796836483384,
@@ -520,10 +579,10 @@
   "uaX7kg-EbU4": 1797636311422,
   "unp0MtdKSbY": 1796954647885,
   "uuOGWYglOhM": 1796954647885,
-  "uygY3v9CvMc": 1797668920138,
+  "uygY3v9CvMc": 1797765174113,
   "vcQ74eak5dY": 1796954647885,
   "vvxysutHLgQ": 1796954647885,
-  "vwekxk4EPIQ": 1796805114331,
+  "vwekxk4EPIQ": 1797765174113,
   "vy29W_kJVMI": 1796830443257,
   "w-O6MdiAo3w": 1796954647885,
   "w5G990T3QIg": 1797354223446,
@@ -546,8 +605,8 @@
   "ylnczcXbGLc": 1797354223446,
   "z1zNWybHJPM": 1797354223446,
   "z4tOxByRT0Y": 1795584741271,
-  "zBFZ3XQd0wU": 1797668920138,
-  "zRRfcssA1Xg": 1797668920138,
+  "zBFZ3XQd0wU": 1797765174113,
+  "zRRfcssA1Xg": 1797765174113,
   "zYjK-5e_rOU": 1794919059595,
   "zaU4SJpBMaM": 1795979779586,
   "zeEdCPx9JSg": 1797623163206,
@@ -569,7 +628,7 @@
   "kjDC913VUDg": 1797647352621,
   "c517dC4LFBk": 1797408243677,
   "AtzQ0SNClYU": 1797623163206,
-  "RkcI7ase0H0": 1797668920138,
+  "RkcI7ase0H0": 1797765174113,
   "OT9IatQj0Bw": 1796818054561,
   "4YXTQU8_rnE": 1797291027836,
   "cvAwEJUmVSU": 1797559112166,
@@ -651,7 +710,7 @@
   "KYt8f2Qu7io": 1797726881485,
   "ZRXjadceAN8": 1797125806514,
   "PdgWJi3f0Xg": 1796812053166,
-  "MBkzzDPHm4E": 1796805114331,
+  "MBkzzDPHm4E": 1797765174113,
   "Vsr_dRNE6-4": 1796824533620,
   "uhseiR4ENiU": 1797226880612,
   "eA2cokxK-L0": 1797408243677,
@@ -711,7 +770,7 @@
   "5ckvHbaiWRU": 1797606091410,
   "v4xKKTsUk4M": 1794700085091,
   "cUiprsf6J34": 1795685380801,
-  "Mfx8nkZBBKw": 1796805114331,
+  "Mfx8nkZBBKw": 1797765174113,
   "qTBgNx8EVAI": 1797580819357,
   "_RXYGhkeo2g": 1797226880612,
   "DIL1a0FW7nY": 1797636311422,
@@ -728,7 +787,7 @@
   "GBFGGoXVVX4": 1797690721810,
   "tIfQ036zgY0": 1796830443257,
   "BzXwyIHL1_4": 1796818054561,
-  "Ysjp8SY93tQ": 1796805114331,
+  "Ysjp8SY93tQ": 1797765174113,
   "GmrAGXWd97k": 1797690721810,
   "JEgjUz27TRE": 1797706346426,
   "XTYV-_fnhNQ": 1797068548474,
@@ -781,11 +840,11 @@
   "eD5cjWjVf5I": 1797717339306,
   "LSz1lCVk2Cs": 1795325325817,
   "g21PUOFZR_I": 1796818054561,
-  "qR4S0-qyrig": 1796805114331,
+  "qR4S0-qyrig": 1797765174113,
   "G7h7d9nEF0o": 1796824533620,
   "axG2d6x9u3Y": 1797706346426,
   "0y6NMzc78Sc": 1795729747561,
-  "n6TB8a8-GcI": 1796805114331,
+  "n6TB8a8-GcI": 1797765174113,
   "IEua5AcXAg8": 1794785196275,
   "aIxNaxJ3Eos": 1797668920138,
   "G60qN6Y_9Ks": 1797623163206,
@@ -816,7 +875,7 @@
   "l4bV0srOFPg": 1796892290894,
   "0mrLfPhB194": 1797534080547,
   "_dzWozgAQhU": 1797668920138,
-  "XDuncKAsjy8": 1796805114331,
+  "XDuncKAsjy8": 1797765174113,
   "vNJC8-ehOhw": 1797647352621,
   "DWsdqtxl9Mc": 1797623163206,
   "d033nnBCy3I": 1797717339306,
@@ -853,8 +912,8 @@
   "MTILiVkB1t8": 1796824533620,
   "9nVWXUBmZK0": 1795741423160,
   "hlz26Sylyag": 1795763693658,
-  "qLrTZok9oNo": 1796805114331,
-  "MmYgYDedgOI": 1796805114331,
+  "qLrTZok9oNo": 1797765174113,
+  "MmYgYDedgOI": 1797765174113,
   "hnBD_bwXfUw": 1797012771679,
   "1gFuSatMLwI": 1797647352621,
   "s-my9pjIgrU": 1797226880612,
@@ -885,7 +944,7 @@
   "-1Kwggy-axM": 1797745255846,
   "ODpwlyocPIQ": 1797745255846,
   "no0YPAIjTyU": 1797408243677,
-  "M6qb8_bzKjE": 1796805114331,
+  "M6qb8_bzKjE": 1797765174113,
   "lYrx35kQbUk": 1797068548474,
   "GvMJwMzSLkI": 1797717339306,
   "wObil8YI-Ac": 1797490556183,
@@ -896,7 +955,7 @@
   "beZ_8njB7kE": 1797012771679,
   "5N2e_4IRVFk": 1797668920138,
   "QS3_xDkc2wo": 1796812053166,
-  "0ORA5NuTtZ8": 1797668920138,
+  "0ORA5NuTtZ8": 1797765174113,
   "3vB8k11TKWc": 1797559112166,
   "5JhXsFRmBm0": 1797354223446,
   "L6ODi7Kcwbo": 1797534080547,
@@ -954,7 +1013,7 @@
   "drIWfy4zsck": 1795831290976,
   "-BW6fI4y9lw": 1797559112166,
   "WXbB8MRRMUs": 1796836483384,
-  "phaVnvjYPzk": 1796805114331,
+  "phaVnvjYPzk": 1797765174113,
   "NDIEmHn24s0": 1795053538694,
   "DFYKLJwd6qU": 1797623163206,
   "a7JRFFTrXIk": 1797668920138,
@@ -962,7 +1021,7 @@
   "HMyzlwzgMB4": 1797623163206,
   "jr19YLzc5uk": 1797623163206,
   "gDyHUBGVyvY": 1797606091410,
-  "9uoOBhk3Pmg": 1797668920138,
+  "9uoOBhk3Pmg": 1797765174113,
   "AhPshJlzHKo": 1797606091410,
   "JzIhPwvE9iE": 1797623163206,
   "3cDsrM1uRiY": 1797559112166,
@@ -974,7 +1033,7 @@
   "woeHBToDEP0": 1796830443257,
   "fl28jOZ6F-E": 1797580819357,
   "K5uaQXoYvxU": 1796127037750,
-  "aN1gWrZl4JI": 1796805114331,
+  "aN1gWrZl4JI": 1797765174113,
   "hhc5Xc-_lIs": 1795200772281,
   "MvpHEUezhsU": 1797534080547,
   "Hnzy-oERvn4": 1797706346426,
@@ -1012,7 +1071,7 @@
   "xdrXUjYEkCA": 1795088321140,
   "VFnlN0Odw5k": 1797745255846,
   "dHY_fdb3fds": 1796812053166,
-  "cSgqMNFecLU": 1797668920138,
+  "cSgqMNFecLU": 1797765174113,
   "kaBTSQn86xo": 1795005736791,
   "t0Y_bTnMubI": 1796824533620,
   "ioUGOo90rz0": 1797606091410,
@@ -1033,7 +1092,7 @@
   "PwQrF8YfVZg": 1796812053166,
   "HY3mOIoyOJ8": 1797706346426,
   "iPdjSspnrXA": 1797580819357,
-  "YZ86wtNu4nE": 1796805114331,
+  "YZ86wtNu4nE": 1797765174113,
   "ZnaIVoiEQuY": 1796812053166,
   "OwBG2FbAmig": 1797745255846,
   "OUdUqLuSQc4": 1795603274709,
@@ -1282,8 +1341,8 @@
   "DBZxFQMg-Lc": 1797447426514,
   "ONkp5kV-unM": 1797174151992,
   "enqHDrVSjR4": 1797408243677,
-  "kZGyKUu2KBc": 1797668920138,
-  "lr3UWuO_U34": 1797668920138,
+  "kZGyKUu2KBc": 1797765174113,
+  "lr3UWuO_U34": 1797765174113,
   "vY_KHGIDagw": 1797647352621,
   "sQMa5JXy5AE": 1797623163206,
   "KZuc9pdg79I": 1795517568321,
@@ -1494,7 +1553,7 @@
   "KgdUy4ijIoQ": 1796836483384,
   "GZbWPCPCqFE": 1796954647885,
   "IGe0L1FW6J4": 1796824533620,
-  "AMwILNK24ko": 1797668920138,
+  "AMwILNK24ko": 1797765174113,
   "Wlin_i29mlg": 1796841201742,
   "bMY2KTDZAUM": 1797068548474,
   "0BdJ3A7hjjQ": 1796836483384,
@@ -1591,7 +1650,7 @@
   "HO5RJn2yqZU": 1797516178734,
   "DtUCCpPb_Tg": 1797490556183,
   "g8x-m545tN4": 1796841201742,
-  "WtGFRnOLCV4": 1796805114331,
+  "WtGFRnOLCV4": 1797765174113,
   "NTu4lTZ1Wmo": 1797468632665,
   "HxQ5HaqF4cU": 1797468632665,
   "8KcpLeGJGTo": 1797468632665,
@@ -1609,14 +1668,14 @@
   "Gkocsg1cW0E": 1796785328091,
   "WGz6rZMKfBE": 1796812053166,
   "LVGEl2MYn3A": 1797745255846,
-  "MMxrPCqgUxk": 1796805114331,
+  "MMxrPCqgUxk": 1797765174113,
   "XRnX85xglM8": 1796812053166,
   "M-PsRhXxHSw": 1797726881485,
   "5_b8Iwc9jtI": 1797706346426,
   "Wb5ynlZbeW0": 1796812053166,
   "ES5TGpzfFOI": 1795949345493,
   "-kbc74vtKrc": 1797690721810,
-  "zDqhqOOKomc": 1796805114331,
+  "zDqhqOOKomc": 1797765174113,
   "utP0_ACVrfg": 1796645849681,
   "7jBLA4xIG5c": 1796830443257,
   "bmwxczAkNEM": 1796830443257,
@@ -1649,7 +1708,7 @@
   "5OnTmcnlchI": 1797726881485,
   "muMn8B4FvvI": 1796203801985,
   "b8EDYmXhHMA": 1796812053166,
-  "tWGRXWID0CI": 1796805114331,
+  "tWGRXWID0CI": 1797765174113,
   "AjqC50D3cJk": 1797717339306,
   "FWVHuhtAX8g": 1797717339306,
   "KTUYvh8wej0": 1797726881485,
@@ -1673,18 +1732,18 @@
   "OyBPdfWvMpI": 1796812053166,
   "5WKKULC53hk": 1797490556183,
   "t8SJuKOuZg8": 1796824533620,
-  "pkZ34Ckhmj0": 1796805114331,
+  "pkZ34Ckhmj0": 1797765174113,
   "1Pr1Mqow1jo": 1797490556183,
   "IWUkFZuBzyw": 1797534080547,
   "iACUWNLEcxU": 1797745255846,
-  "_1FByAvgHpE": 1796805114331,
+  "_1FByAvgHpE": 1797765174113,
   "PM334NXYsuo": 1796812053166,
   "-OShfBuTAIA": 1797717339306,
   "ML6D1Tn01pc": 1796403340876,
   "Yh1PHzr0t3U": 1796812053166,
-  "WdepWm2OAyQ": 1796805114331,
-  "bZhq05ZFUXw": 1796805114331,
-  "h7MVU7HwTa8": 1796805114331,
+  "WdepWm2OAyQ": 1797765174113,
+  "bZhq05ZFUXw": 1797765174113,
+  "h7MVU7HwTa8": 1797765174113,
   "iwzZBLpTlbY": 1796037161539,
   "bRHVP4LPYfg": 1797547732683,
   "gh7AWL-thhs": 1797547732683,
@@ -1707,7 +1766,7 @@
   "A7QBn4dAzP8": 1797745255846,
   "vzjMJICdC0E": 1797291027836,
   "54O8cTfL4Y8": 1797726881485,
-  "hFdt12bf4qQ": 1796805114331,
+  "hFdt12bf4qQ": 1797765174113,
   "ur7DvOKNQdg": 1797226880612,
   "HKh6zNqwo0A": 1796212204273,
   "4DCOigZ8t80": 1797726881485,
@@ -1725,7 +1784,7 @@
   "i6_PemThECg": 1796818054561,
   "OkAsPP9dbug": 1796812053166,
   "t0RzzIooGTs": 1797547732683,
-  "_ySCqlcds7w": 1797668920138,
+  "_ySCqlcds7w": 1797765174113,
   "ei7s5PaKv8E": 1797174151992,
   "Hw_B9Z6zmMY": 1797012771679,
   "8rxIs93svcc": 1797012771679,
@@ -1751,7 +1810,7 @@
   "53fVZvAtzeU": 1797623163206,
   "-WlyrrE3Csc": 1796954647885,
   "RoX8oXltINE": 1796403340876,
-  "hMuzVju_NRw": 1796805114331,
+  "hMuzVju_NRw": 1797765174113,
   "8vjTL1LfhCM": 1797012771679,
   "EJQS_yH2MKo": 1797745255846,
   "_HhVVNrg9fE": 1797623163206,
@@ -1759,12 +1818,12 @@
   "iiAtecAO7-U": 1797068548474,
   "7pF64mzcb-c": 1797012771679,
   "VUZ6aImTIs4": 1796812053166,
-  "wBwVNhoUP_Y": 1796805114331,
+  "wBwVNhoUP_Y": 1797765174113,
   "Fvx5Enz-8yA": 1797012771679,
   "81sob3DU48s": 1797012771679,
   "eXYrW6LEtoE": 1796818054561,
   "-gXXIfbMNBk": 1797717339306,
-  "qlWoETr5fSc": 1796805114331,
+  "qlWoETr5fSc": 1797765174113,
   "YU8bWY1wPqs": 1797125806514,
   "WHtoN-Z6kLE": 1797636311422,
   "gnZQLjyqzr4": 1797668920138,
@@ -1911,7 +1970,7 @@
   "C8eE_ldIGDg": 1797534080547,
   "3HefuFGjAU4": 1797534080547,
   "iiZVkq1_ZJE": 1797068548474,
-  "OF69JlpakTE": 1796805114331,
+  "OF69JlpakTE": 1797765174113,
   "jSSsJFaR7OU": 1797408243677,
   "P9ya4XcefxY": 1796892290894,
   "3bJN6u16jaw": 1797534080547,
@@ -2024,7 +2083,7 @@
   "Fl7AbXxT5A4": 1797291027836,
   "AuH7RT4ndqg": 1796785328091,
   "6BtnYM1kJPI": 1797745255846,
-  "s-TGRIWA8o4": 1796805114331,
+  "s-TGRIWA8o4": 1797765174113,
   "8ub-TDbOCjE": 1796735603010,
   "FRrr8RTCTyc": 1797516178734,
   "63gJ5-mECOk": 1796637101558,
@@ -2094,16 +2153,16 @@
   "_9pbRWeUgGs": 1797516178734,
   "7ePMm2vVvHw": 1797490556183,
   "FNpQsQus18k": 1796812053166,
-  "ZqtE3SH-wXA": 1796805114331,
+  "ZqtE3SH-wXA": 1797765174113,
   "9RU9baa_spI": 1796812053166,
   "XRM5FjzVDc8": 1797516178734,
   "0Emn3_F3o7A": 1797745255846,
   "gmENuCZBcyo": 1796812053166,
-  "v3xoQvvEa7o": 1796805114331,
+  "v3xoQvvEa7o": 1797765174113,
   "L5puEuugCow": 1796812053166,
   "naxeycurNLk": 1797408243677,
   "1_M85f-bE4g": 1797668920138,
-  "kZ8-WrYSbvE": 1796805114331,
+  "kZ8-WrYSbvE": 1797765174113,
   "pZ953c1laLU": 1796812053166,
   "xRYTjYQYYc4": 1796812053166,
   "HokydMixU6k": 1796812053166,
@@ -2160,13 +2219,13 @@
   "42YlPHPYalY": 1796812053166,
   "Q7kUQdrIH_g": 1796812053166,
   "cY0Hmz6fJSw": 1796892290894,
-  "gQkvPJaRTSI": 1796805114331,
+  "gQkvPJaRTSI": 1797765174113,
   "fvEt365ouiM": 1796892290894,
   "ipf1aiaDxWk": 1796812053166,
   "Vf53icC-rhM": 1796805114331,
   "N1888gDgS2k": 1796812053166,
   "QlnGbKmTr-E": 1796892290894,
-  "a3rJu6PPjdI": 1797668920138,
+  "a3rJu6PPjdI": 1797765174113,
   "I4KOrMSixM0": 1796892290894,
   "wpyZyoSy9uA": 1796892290894,
   "OINMi8K5s4w": 1796892290894,
@@ -2208,7 +2267,7 @@
   "97f5pYTzJlw": 1796892290894,
   "BRHaBjo1bTs": 1796892290894,
   "dhq6WlrBt3M": 1796892290894,
-  "dlcHqKzO_Lg": 1797668920138,
+  "dlcHqKzO_Lg": 1797765174113,
   "PDismZl_9bA": 1796892290894,
   "7fQaJEfm5wQ": 1796892290894,
   "E-Tm3wKHTPo": 1796892290894,
@@ -2313,7 +2372,7 @@
   "l3eSBib2jT0": 1797580819357,
   "jLOXhtm3nig": 1797580819357,
   "qwAUJB36AUo": 1797408243677,
-  "NCChVYlOP1w": 1797580819357,
+  "NCChVYlOP1w": 1797765174113,
   "b4CR5u54VHE": 1797408243677,
   "QJr4Q_55d6I": 1797408243677,
   "gWicbNJI_Us": 1797580819357,
@@ -2363,7 +2422,7 @@
   "5fRYTIwdR7Q": 1797408243677,
   "j9WH4aYm-7I": 1797408243677,
   "Rh2Cqe9SHyY": 1797408243677,
-  "VxkUKHoAsIc": 1797668920138,
+  "VxkUKHoAsIc": 1797765174113,
   "Ach4P1H4jXk": 1797408243677,
   "f9q6kcNLOr4": 1797408243677,
   "32L2YNfSfO0": 1797408243677,
@@ -2383,8 +2442,8 @@
   "OKO5n5FQRdU": 1797580819357,
   "j1QGjIpmGQs": 1797408243677,
   "D8BrPZFIFkc": 1797408243677,
-  "YC-pxj_kXu0": 1797668920138,
-  "HPJnkYkytWI": 1797668920138,
+  "YC-pxj_kXu0": 1797765174113,
+  "HPJnkYkytWI": 1797765174113,
   "6bMg7wU2s2w": 1797580819357,
   "jtw8IBpEu2U": 1797408243677,
   "hs4EEjO0MwE": 1797408243677,
@@ -2406,15 +2465,15 @@
   "zytiVbuAlYI": 1797668920138,
   "pynmOGUMV8Y": 1797580819357,
   "6Yz91UwaVsA": 1797580819357,
-  "fS3j0_OCJKk": 1797668920138,
-  "ko2WbOlIyCo": 1797668920138,
-  "i30dCyEjVu8": 1797668920138,
+  "fS3j0_OCJKk": 1797765174113,
+  "ko2WbOlIyCo": 1797765174113,
+  "i30dCyEjVu8": 1797765174113,
   "xlQqiVSIHRI": 1797668920138,
   "AAMvlT9EQ7Q": 1797668920138,
-  "xA-Q6FcywPc": 1797668920138,
+  "xA-Q6FcywPc": 1797765174113,
   "5GYWi9YwMTY": 1797668920138,
   "6nOz9g0cBf8": 1797668920138,
-  "X21beQtbR74": 1797668920138,
+  "X21beQtbR74": 1797765174113,
   "MNbtIYyxxgw": 1797668920138,
   "bXLtea4ZrAM": 1797668920138,
   "YKDKzHFxP7c": 1797668920138,
@@ -2422,9 +2481,9 @@
   "Mjs1hiGtHrE": 1797580819357,
   "LY8FX38PJpA": 1797668920138,
   "0881qWotUr8": 1797668920138,
-  "S-FRXM5MJPQ": 1797668920138,
-  "Aa8Wd9gmnD0": 1797580819357,
-  "DN1FoboNVXg": 1797668920138,
+  "S-FRXM5MJPQ": 1797765174113,
+  "Aa8Wd9gmnD0": 1797765174113,
+  "DN1FoboNVXg": 1797765174113,
   "7Epn5fLN_Gs": 1797668920138,
   "omuG-vQFX_I": 1797668920138,
   "EQvxPdjBui4": 1797580819357,
@@ -2475,55 +2534,113 @@
   "ihWkBiRLcMs": 1797580819357,
   "6oHTQ6UYJTA": 1797580819357,
   "X8HwChAOt6k": 1797580819357,
-  "aUNIO-s_oVs": 1797668920138,
-  "RcWPbkVUS9A": 1797668920138,
+  "aUNIO-s_oVs": 1797765174113,
+  "RcWPbkVUS9A": 1797765174113,
   "owMsie6XP0o": 1797668920138,
-  "mXtBy_WsBIY": 1797668920138,
-  "b-NqG_t93PE": 1797668920138,
-  "jnnT-cZTbWc": 1797668920138,
-  "fvOlQqYIkyo": 1797668920138,
+  "mXtBy_WsBIY": 1797765174113,
+  "b-NqG_t93PE": 1797765174113,
+  "jnnT-cZTbWc": 1797765174113,
+  "fvOlQqYIkyo": 1797765174113,
   "WPZgqs5C04g": 1797668920138,
-  "Vitrvg5aJhE": 1797668920138,
-  "hd3EXudh2OI": 1797668920138,
-  "R8UcLSTs4RQ": 1797668920138,
-  "aew66J6YzNo": 1797668920138,
-  "D70w63ifANs": 1797668920138,
+  "Vitrvg5aJhE": 1797765174113,
+  "hd3EXudh2OI": 1797765174113,
+  "R8UcLSTs4RQ": 1797765174113,
+  "aew66J6YzNo": 1797765174113,
+  "D70w63ifANs": 1797765174113,
   "tpom_-FYmX4": 1797668920138,
-  "2zmvdRlKtH4": 1797668920138,
-  "XmwhJui2TmY": 1797668920138,
-  "6OH1WaPZonE": 1797668920138,
+  "2zmvdRlKtH4": 1797765174113,
+  "XmwhJui2TmY": 1797765174113,
+  "6OH1WaPZonE": 1797765174113,
   "hIsT-pPXMZQ": 1797668920138,
-  "P72H50NlWZc": 1797668920138,
+  "P72H50NlWZc": 1797765174113,
   "_GeryTN-L5g": 1797668920138,
-  "9_Ae1jUL8c4": 1797668920138,
+  "9_Ae1jUL8c4": 1797765174113,
   "eSg2cF2lYes": 1797668920138,
-  "HkqEx58xsKw": 1797668920138,
+  "HkqEx58xsKw": 1797765174113,
   "jKkJAQ3OV1s": 1797668920138,
-  "sMLlLyqW_Nw": 1797668920138,
+  "sMLlLyqW_Nw": 1797765174113,
   "XJlcwR6cGT0": 1797668920138,
-  "81dIvZ3GGaU": 1797668920138,
+  "81dIvZ3GGaU": 1797765174113,
   "G0tUOtpOWDk": 1797668920138,
   "u2OGoj2mMSc": 1797668920138,
-  "f4WrVmpMeII": 1797668920138,
-  "kH_-m5NEx-w": 1797668920138,
+  "f4WrVmpMeII": 1797765174113,
+  "kH_-m5NEx-w": 1797765174113,
   "gtBFmqWQ6oU": 1797668920138,
   "eZ33izSg6Ks": 1797668920138,
   "e0ejmIAWUho": 1797668920138,
   "-anQbWAAb0U": 1797668920138,
-  "4H_iotSozBw": 1797668920138,
+  "4H_iotSozBw": 1797765174113,
   "azXDfLRDJyg": 1797668920138,
   "JweOMhPLDkc": 1797668920138,
-  "JZurQNzG3yo": 1797668920138,
-  "VkdY_lBIpXk": 1797668920138,
-  "QDXrQ-oBp_E": 1797668920138,
-  "tvWBmbCzkyk": 1797668920138,
+  "JZurQNzG3yo": 1797765174113,
+  "VkdY_lBIpXk": 1797765174113,
+  "QDXrQ-oBp_E": 1797765174113,
+  "tvWBmbCzkyk": 1797765174113,
   "dKOlV4OuyU8": 1797668920138,
   "lSoDd6bZcx4": 1797668920138,
   "LgHTPh6H7Lg": 1797668920138,
-  "dVVC7FH_1VA": 1797668920138,
+  "dVVC7FH_1VA": 1797765174113,
   "zaMEOrxf3RA": 1797668920138,
   "dUZyQKIsNaQ": 1797668920138,
-  "ngQl5PFZO9I": 1797668920138
+  "ngQl5PFZO9I": 1797668920138,
+  "2BBKk3soIUA": 1797765174113,
+  "aGOqUh1Idto": 1797765174113,
+  "vNnCrJMldyg": 1797765174113,
+  "-f9UPXqBSHQ": 1797765174113,
+  "SQ0HyLvapmQ": 1797765174113,
+  "LN_6IxphQNA": 1797765174113,
+  "YY6UzwHEPxU": 1797765174113,
+  "FHTrOB-GyoE": 1797765174113,
+  "8QsF-Rj8LLc": 1797765174113,
+  "xM_1OYfkO20": 1797765174113,
+  "Kt2lpccNItM": 1797765174113,
+  "5GIhNwCuqUU": 1797765174113,
+  "o6AfAkuzWzk": 1797765174113,
+  "4YHereqy8Fc": 1797765174113,
+  "1k_bES4y740": 1797765174113,
+  "uY_UEkr5VHg": 1797765174113,
+  "YCM7v1DgURU": 1797765174113,
+  "7Yh0wO4joM8": 1797765174113,
+  "iGaAz5zee0M": 1797765174113,
+  "-1f8jUcKWG4": 1797765174113,
+  "3BHGcwGZ38A": 1797765174113,
+  "kn7soW9t1Sk": 1797765174113,
+  "vikQh0urUsU": 1797765174113,
+  "rOHz0_KAFgc": 1797765174113,
+  "LDC5uJOqzK0": 1797765174113,
+  "hK3JuuPDs6o": 1797765174113,
+  "Yyw97Tdq99Q": 1797765174113,
+  "KF6almMbPfA": 1797765174113,
+  "AQm2it_AoZQ": 1797765174113,
+  "Xh0hmUnNlhw": 1797765174113,
+  "E8DA3ZdYqRE": 1797765174113,
+  "szpRwDXIiQg": 1797765174113,
+  "FnXym608v18": 1797765174113,
+  "5U4K-_HoCII": 1797765174113,
+  "9KOKrmvh1rs": 1797765174113,
+  "EQXZ6bSCCpE": 1797765174113,
+  "RLHFRJVs4JY": 1797765174113,
+  "a-PTYqEWCLc": 1797765174113,
+  "K9Rs-XD_BpI": 1797765174113,
+  "XO0pe709W9c": 1797765174113,
+  "mdbWtvZd4dI": 1797765174113,
+  "dKpV4fMjhJ8": 1797765174113,
+  "rAC8TN9a4jo": 1797765174113,
+  "9m4-KySJT2s": 1797765174113,
+  "i30XRw2R694": 1797765174113,
+  "gA34jl-GN7E": 1797765174113,
+  "KvAfLgUs6rE": 1797765174113,
+  "NBUJdewzsrU": 1797765174113,
+  "vOCTnoAMga4": 1797765174113,
+  "nbWeq3YeDrM": 1797765174113,
+  "NedGH193GI8": 1797765174113,
+  "fpeFhxMS9iY": 1797765174113,
+  "sg2_uoQj46k": 1797765174113,
+  "ftnmWYOg-Jg": 1797765174113,
+  "anIn_X_mV10": 1797765174113,
+  "pLbVyxU1oy0": 1797765174113,
+  "viCRPKhMyK0": 1797765174113,
+  "J2J90KzWqg8": 1797765174113
  },
  "featured": {
   "videoId": "RkcI7ase0H0",
@@ -2533,9 +2650,9 @@
   "publishedAt": 1794142628000,
   "thumbnailUrl": "https://i.ytimg.com/vi/RkcI7ase0H0/maxresdefault.jpg",
   "watchUrl": "https://www.youtube.com/watch?v=RkcI7ase0H0",
-  "viewCount": 12903546,
-  "likeCount": 183834,
-  "commentCount": 46662,
+  "viewCount": 12986869,
+  "likeCount": 184177,
+  "commentCount": 46811,
   "description": "INMU KINGから、削除の原因・問題になりうる性的要素を排除したものです。問題のある歌詞の音声部分全てに規制を入れています。本動画はYouTubeコミュニティガイドラインの「下品な表現に関するポリシー」に一切違反していません。\n\n※二次利用についてですが、非商用であれば何をしても構いません。また、動画の転載などについても自由なので、これに伴う権利侵害の申し立てをすることは一切ありません。\n\n#例のアレ #ai #野獣先輩 #INMUKING",
   "originalNiconicoUrl": "https://www.nicovideo.jp/watch/sm46647529"
  },
@@ -2557,8 +2674,8 @@
    "RkcI7ase0H0",
    "【MV】INMU KING（修正版）/ YAJU-MC",
    "やじゅまん2世",
-   12717924,
-   182756,
+   12986869,
+   184177,
    1794142628000,
    "https://i.ytimg.com/vi/RkcI7ase0H0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=RkcI7ase0H0"
@@ -2568,8 +2685,8 @@
    "ehLu5_ccKzY",
    "INMU KING/YAJU-MC #野獣 #野獣先輩 #inmuking #breakdance",
    "りおん",
-   10352102,
-   122293,
+   10422102,
+   122849,
    1790765157000,
    "https://i.ytimg.com/vi/ehLu5_ccKzY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=ehLu5_ccKzY"
@@ -2579,8 +2696,8 @@
    "3isER-BQakc",
    "INMU KING (Wakatte TV) #ai",
    "陰童",
-   9450855,
-   54113,
+   9479184,
+   54167,
    1788736060000,
    "https://i.ytimg.com/vi/3isER-BQakc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=3isER-BQakc"
@@ -2590,8 +2707,8 @@
    "dlcHqKzO_Lg",
    "ネットで大バズりしたINMUKING",
    "100万回聞きたいテレビでは報じない政治の話",
-   7754864,
-   115285,
+   7932428,
+   117302,
    1796739278000,
    "https://i.ytimg.com/vi/dlcHqKzO_Lg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=dlcHqKzO_Lg"
@@ -2601,8 +2718,8 @@
    "q2JPbXYonq4",
    "炎上したら踊らされる【INMU KINGの刑】TOP7",
    "バズいるか",
-   7748257,
-   166034,
+   7764125,
+   166115,
    1790142413000,
    "https://i.ytimg.com/vi/q2JPbXYonq4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=q2JPbXYonq4"
@@ -2612,8 +2729,8 @@
    "MMmm-QtJGIk",
    "INMU KINGゲームが失礼スギwwwwww #inmuking",
    "ほーみーず",
-   6157693,
-   65136,
+   6202443,
+   65444,
    1792230630000,
    "https://i.ytimg.com/vi/MMmm-QtJGIk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=MMmm-QtJGIk"
@@ -2623,8 +2740,8 @@
    "1vnTy_ll7Aw",
    "お前嘘臭ぇんだよスギ",
    "チバニャンの波動チャンネル",
-   5735415,
-   26975,
+   5738922,
+   26983,
    1787308289000,
    "https://i.ytimg.com/vi/1vnTy_ll7Aw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=1vnTy_ll7Aw",
@@ -2635,8 +2752,8 @@
    "I9zAodxZnB4",
    "転び方上手すぎwww #おもしろ #野獣先輩 #inmuking",
    "バズバズの実",
-   5717741,
-   51670,
+   5719419,
+   51682,
    1793702504000,
    "https://i.ytimg.com/vi/I9zAodxZnB4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=I9zAodxZnB4"
@@ -2646,8 +2763,8 @@
    "gCbXlqyshNo",
    "INMU KING (ダンスバトル) INMU KINGが流れた瞬間空気が一変した件",
    "114,514 Coin Official",
-   5394526,
-   47552,
+   5421140,
+   47645,
    1790173013000,
    "https://i.ytimg.com/vi/gCbXlqyshNo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=gCbXlqyshNo"
@@ -2657,8 +2774,8 @@
    "nwDioQeZJDg",
    "も、もうよろしいでしょうか、、INMU KING/YAJU-MC #野獣 #野獣先輩 #inmuking #breakdance",
    "りおん",
-   5338112,
-   66624,
+   5367410,
+   66854,
    1791705610000,
    "https://i.ytimg.com/vi/nwDioQeZJDg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=nwDioQeZJDg"
@@ -2679,8 +2796,8 @@
    "fm3HmMAnIYA",
    "INMU KING(猪俣周杜) #ai ",
    "猫なで声",
-   5220212,
-   34153,
+   5228005,
+   34172,
    1789829618000,
    "https://i.ytimg.com/vi/fm3HmMAnIYA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=fm3HmMAnIYA"
@@ -2690,8 +2807,8 @@
    "7xqhxZ3ruxI",
    "お前やりますねスギィ！運動会でINMU KINGを流せ！[あつまれどうぶつの森]",
    "すいっちょんGAME",
-   5158772,
-   36734,
+   5171389,
+   36772,
    1786669339000,
    "https://i.ytimg.com/vi/7xqhxZ3ruxI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=7xqhxZ3ruxI"
@@ -2701,11 +2818,22 @@
    "39cwXbYOKqQ",
    "【ニコニコ字幕付き】旧・INMU KING / YAJU-MC（投稿から2日後の様子）",
    "おいでませニコニコ⛩",
-   5087755,
+   5088474,
    36808,
    1786518769000,
    "https://i.ytimg.com/vi/39cwXbYOKqQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=39cwXbYOKqQ"
+  ],
+  [
+   "youtube",
+   "_ySCqlcds7w",
+   "【Part2】平成生まれなら大共感不可避wwwww #小学生 #あるある #平成 #懐かしい #INMUKING",
+   "棚から田中",
+   4525800,
+   32578,
+   1795683743000,
+   "https://i.ytimg.com/vi/_ySCqlcds7w/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=_ySCqlcds7w"
   ],
   [
    "youtube",
@@ -2723,30 +2851,19 @@
    "AMwILNK24ko",
    "小学生の流行り　２０２４年と２０２６年の違いｗｗｗ　[あつまれどうぶつの森] #inmuking",
    "すいっちょんGAME",
-   4485773,
-   36056,
+   4491149,
+   36087,
    1795330402000,
    "https://i.ytimg.com/vi/AMwILNK24ko/hqdefault.jpg",
    "https://www.youtube.com/watch?v=AMwILNK24ko"
   ],
   [
    "youtube",
-   "_ySCqlcds7w",
-   "【Part2】平成生まれなら大共感不可避wwwww #小学生 #あるある #平成 #懐かしい #INMUKING",
-   "棚から田中",
-   4476073,
-   32350,
-   1795683743000,
-   "https://i.ytimg.com/vi/_ySCqlcds7w/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=_ySCqlcds7w"
-  ],
-  [
-   "youtube",
    "9uoOBhk3Pmg",
    "台湾の討論番組でまさかのINMU KING",
    "僕はバズ",
-   4432022,
-   112294,
+   4465085,
+   112763,
    1794967985000,
    "https://i.ytimg.com/vi/9uoOBhk3Pmg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=9uoOBhk3Pmg"
@@ -2756,8 +2873,8 @@
    "SypkL6nwyfA",
    "INMU KING 新旧MV比較動画",
    "こうちゃん",
-   4431262,
-   17540,
+   4445123,
+   17585,
    1794150076000,
    "https://i.ytimg.com/vi/SypkL6nwyfA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=SypkL6nwyfA"
@@ -2778,8 +2895,8 @@
    "T3_6OuKZqAE",
    "台湾の新入生歓迎会でINMU KING",
    "僕はバズ",
-   4290211,
-   58536,
+   4313120,
+   58766,
    1793870642000,
    "https://i.ytimg.com/vi/T3_6OuKZqAE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=T3_6OuKZqAE"
@@ -2789,8 +2906,8 @@
    "iH_X4Vm77JU",
    "INMU KINGの刑になった人ランキング #ばずれ #面白い動画 #溝口勇児 #こめお #堀大輔 #松本人志 #松本等しい",
    "ayamaka(あやまか　アヤマカ)Channel",
-   4165371,
-   66997,
+   4165983,
+   66991,
    1789727559000,
    "https://i.ytimg.com/vi/iH_X4Vm77JU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=iH_X4Vm77JU"
@@ -2800,8 +2917,8 @@
    "V2Ma4nLRKuw",
    "🔥300万再生【INMUKINGの刑のなった人TOP8 】#ショート #面白い動画 #shorts #INMUKING",
    "おもしろランキング",
-   3877808,
-   93152,
+   3898580,
+   93350,
    1790931621000,
    "https://i.ytimg.com/vi/V2Ma4nLRKuw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=V2Ma4nLRKuw"
@@ -2811,8 +2928,8 @@
    "0ORA5NuTtZ8",
    "【MV】 INMU KING / YAJU-MC",
    "winter MAX",
-   3830973,
-   33251,
+   3868718,
+   33463,
    1792798056000,
    "https://i.ytimg.com/vi/0ORA5NuTtZ8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=0ORA5NuTtZ8"
@@ -2822,19 +2939,30 @@
    "tEGexIZYPzI",
    "プロ奏者が『INMU KING』を「神曲」と認めてしまう瞬間 #凛子",
    "凛子切り抜きショート",
-   3754032,
-   64978,
+   3783572,
+   65369,
    1793610019000,
    "https://i.ytimg.com/vi/tEGexIZYPzI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=tEGexIZYPzI"
   ],
   [
    "youtube",
+   "C-Op7Ath9rw",
+   "MONTAGEM INMU KING",
+   "DJ RIO FUNK",
+   3776751,
+   52308,
+   1790941023000,
+   "https://i.ytimg.com/vi/C-Op7Ath9rw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=C-Op7Ath9rw"
+  ],
+  [
+   "youtube",
    "MtNmwonqQ6U",
    "INMUKING8選#INMUKING#堀大輔 #バズれ",
    "ZOUチャンネル🐘",
-   3753933,
-   67595,
+   3756407,
+   67611,
    1791008068000,
    "https://i.ytimg.com/vi/MtNmwonqQ6U/hqdefault.jpg",
    "https://www.youtube.com/watch?v=MtNmwonqQ6U"
@@ -2844,30 +2972,19 @@
    "RAHGwLnyHXA",
    "【朗報】INMU KING、学校で大流行してしまう...！#tiktok #shorts",
    "見ちゃった研究所",
-   3738142,
-   54768,
+   3743722,
+   54813,
    1790818109000,
    "https://i.ytimg.com/vi/RAHGwLnyHXA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=RAHGwLnyHXA"
   ],
   [
    "youtube",
-   "C-Op7Ath9rw",
-   "MONTAGEM INMU KING",
-   "DJ RIO FUNK",
-   3713834,
-   51900,
-   1790941023000,
-   "https://i.ytimg.com/vi/C-Op7Ath9rw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=C-Op7Ath9rw"
-  ],
-  [
-   "youtube",
    "92oAcrBFehg",
    "INMU KING/YAJU-MC #野獣 #野獣先輩 #inmuking #breakdance",
    "りおん",
-   3688357,
-   60380,
+   3703201,
+   60478,
    1791108025000,
    "https://i.ytimg.com/vi/92oAcrBFehg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=92oAcrBFehg"
@@ -2877,8 +2994,8 @@
    "QuA8g_VZnOc",
    "🔥300万再生【炎上して踊らされたINMUKINGの刑TOP5】 #ショート #面白い動画 #ネットミーム #shorts#INMUKING",
    "おもしろランキング",
-   3621415,
-   48549,
+   3630742,
+   48603,
    1791104401000,
    "https://i.ytimg.com/vi/QuA8g_VZnOc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=QuA8g_VZnOc"
@@ -2888,8 +3005,8 @@
    "0Rwp5-VZWx0",
    "野獣先輩　DOME TOUR 2026  [NET LEGEND FOREVER] #野獣先輩 #inmuking",
    "Moji's Studio",
-   3347992,
-   56737,
+   3390927,
+   57574,
    1793099715000,
    "https://i.ytimg.com/vi/0Rwp5-VZWx0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=0Rwp5-VZWx0"
@@ -2899,8 +3016,8 @@
    "EuISkN5EbVY",
    "ついに5人集まった！ INMU KING/YAJU-MC #野獣 #野獣先輩 #inmuking #breakdance #shorts",
    "りおん",
-   3344085,
-   42272,
+   3354480,
+   42368,
    1792333817000,
    "https://i.ytimg.com/vi/EuISkN5EbVY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=EuISkN5EbVY"
@@ -2910,8 +3027,8 @@
    "zRRfcssA1Xg",
    "INMU KINGで有名な野獣先輩の正体がコチラ…",
    "メシアの告発(・●)",
-   3252028,
-   45034,
+   3255537,
+   45066,
    1792321819000,
    "https://i.ytimg.com/vi/zRRfcssA1Xg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=zRRfcssA1Xg"
@@ -2921,8 +3038,8 @@
    "PA6nLR5KxJo",
    "INMU KING/YAJU-MC#shorts",
    "maru",
-   3157609,
-   28320,
+   3215611,
+   28654,
    1791195862000,
    "https://i.ytimg.com/vi/PA6nLR5KxJo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=PA6nLR5KxJo"
@@ -2932,8 +3049,8 @@
    "oMzPPU_D_n0",
    "中国フェスでINMU KINGが流れた瞬間客席が異様な光景に",
    "114,514 Coin Official",
-   3152373,
-   22637,
+   3156671,
+   22654,
    1791103605000,
    "https://i.ytimg.com/vi/oMzPPU_D_n0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=oMzPPU_D_n0"
@@ -2943,8 +3060,8 @@
    "cSgqMNFecLU",
    "令和の小学生の流行りwww [あつまれどうぶつの森] #inmuking",
    "すいっちょんGAME",
-   3070892,
-   24537,
+   3073516,
+   24551,
    1794995187000,
    "https://i.ytimg.com/vi/cSgqMNFecLU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=cSgqMNFecLU"
@@ -2954,8 +3071,8 @@
    "SVB5uhR3_Wg",
    "INMU KING(ヤマトリノ) #ai ",
    "猫なで声",
-   3007456,
-   11913,
+   3011258,
+   11920,
    1789781923000,
    "https://i.ytimg.com/vi/SVB5uhR3_Wg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=SVB5uhR3_Wg"
@@ -2965,8 +3082,8 @@
    "_ifTrX10LZI",
    "[INMU KING] ちょうどいい音がすると思ったら母でした #ASMR #インムキング #YAJU #野獣先輩 #例のアレ #田所浩二 #dance #tiktok #踊ってみた",
    "きぐるみ母さん",
-   2967687,
-   25904,
+   2978035,
+   25967,
    1790413238000,
    "https://i.ytimg.com/vi/_ifTrX10LZI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=_ifTrX10LZI"
@@ -2987,8 +3104,8 @@
    "7UAraRVFbC8",
    "INMU KING（最終選別で選ばれなかったボツ版）",
    "やじゅまん",
-   2947162,
-   31783,
+   2950434,
+   31793,
    1790179209000,
    "https://i.ytimg.com/vi/7UAraRVFbC8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=7UAraRVFbC8"
@@ -3009,8 +3126,8 @@
    "qzwfKVYLMqQ",
    "INMU KINGミームで面白いAI生成ランキング #ばずれ #面白い動画 #こめお #溝口勇児 #wakattetv #福島大学",
    "ayamaka(あやまか　アヤマカ)Channel",
-   2696515,
-   36606,
+   2696785,
+   36605,
    1789210697000,
    "https://i.ytimg.com/vi/qzwfKVYLMqQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=qzwfKVYLMqQ"
@@ -3032,8 +3149,8 @@
    "scuo5ER-_vo",
    "各国のINMU KING 3選",
    "フレンチなブルドッグ",
-   2596387,
-   44981,
+   2599350,
+   45008,
    1791155525000,
    "https://i.ytimg.com/vi/scuo5ER-_vo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=scuo5ER-_vo"
@@ -3043,8 +3160,8 @@
    "6Sop6Ulu9mk",
    "INMU KING(ヴァンビ ) #ai",
    "猫なで声",
-   2594600,
-   33135,
+   2595169,
+   33128,
    1790835712000,
    "https://i.ytimg.com/vi/6Sop6Ulu9mk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=6Sop6Ulu9mk"
@@ -3066,8 +3183,8 @@
    "Ar_PiJhJfTs",
    "INMU KING (枢軸国）　#ai",
    "黒豆",
-   2575117,
-   22027,
+   2583947,
+   22063,
    1790364083000,
    "https://i.ytimg.com/vi/Ar_PiJhJfTs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Ar_PiJhJfTs"
@@ -3088,8 +3205,8 @@
    "kZGyKUu2KBc",
    "INMU KING / YAJU-MC【ボカロ風Ver.】",
    "Fake Beat Japan",
-   2548724,
-   53225,
+   2551464,
+   53243,
    1791021637000,
    "https://i.ytimg.com/vi/kZGyKUu2KBc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=kZGyKUu2KBc"
@@ -3099,8 +3216,8 @@
    "4IWdOAB2Gns",
    "INMU KING (キセキの世代2014) #ai",
    "yorukumo",
-   2544056,
-   12513,
+   2550593,
+   12522,
    1792164745000,
    "https://i.ytimg.com/vi/4IWdOAB2Gns/hqdefault.jpg",
    "https://www.youtube.com/watch?v=4IWdOAB2Gns"
@@ -3110,8 +3227,8 @@
    "ITjylFCEPJ8",
    "【MV】INMU KING / YAJU-MC　溝口勇児コラVer.",
    "かったん(｡•ㅅ•｡)ノ♡帝国",
-   2518847,
-   20409,
+   2523947,
+   20450,
    1787319737000,
    "https://i.ytimg.com/vi/ITjylFCEPJ8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=ITjylFCEPJ8"
@@ -3121,8 +3238,8 @@
    "lr3UWuO_U34",
    "進撃の巨人版のINMU KINGが原作理解度高スギw　#進撃の巨人#INMU　KING#ai",
    "バラターズ",
-   2496664,
-   36072,
+   2499162,
+   36094,
    1793952019000,
    "https://i.ytimg.com/vi/lr3UWuO_U34/hqdefault.jpg",
    "https://www.youtube.com/watch?v=lr3UWuO_U34"
@@ -3132,8 +3249,8 @@
    "W8jfT7-0wPc",
    "INMU KING/YAJU-MC #踊ってみた",
    "ベネトナシュ@けん玉踊り手",
-   2488538,
-   30074,
+   2490835,
+   30083,
    1787479328000,
    "https://i.ytimg.com/vi/W8jfT7-0wPc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=W8jfT7-0wPc"
@@ -3143,8 +3260,8 @@
    "G8iLOMDqj5g",
    "お前ジャスガ決めスギ！！！ #ジャスガ #音ハメ #眠る #inmuking",
    "どらどん🐉",
-   2389820,
-   32626,
+   2421369,
+   32903,
    1793488232000,
    "https://i.ytimg.com/vi/G8iLOMDqj5g/hqdefault.jpg",
    "https://www.youtube.com/watch?v=G8iLOMDqj5g"
@@ -3154,8 +3271,8 @@
    "E8QP_hV2Kpw",
    "【合唱コンクール】INMU KING / YAJU-MC【最優秀賞受賞】",
    "ぼらくり / Borakuri",
-   2387063,
-   26168,
+   2389276,
+   26186,
    1790093751000,
    "https://i.ytimg.com/vi/E8QP_hV2Kpw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=E8QP_hV2Kpw"
@@ -3165,8 +3282,8 @@
    "q4fSLHIfhR0",
    "【おまえやらかしますねスギィ】 #のむへい #コント#inmuking",
    "のむへい",
-   2256690,
-   37546,
+   2265016,
+   37617,
    1793095214000,
    "https://i.ytimg.com/vi/q4fSLHIfhR0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=q4fSLHIfhR0"
@@ -3187,11 +3304,22 @@
    "uygY3v9CvMc",
    "INMU KINGボカロver#にゅう#inmuking#田所浩二#お前やりますねすぎ",
    "にゅう部【公認】",
-   2234650,
-   15920,
+   2246311,
+   15984,
    1791842410000,
    "https://i.ytimg.com/vi/uygY3v9CvMc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=uygY3v9CvMc"
+  ],
+  [
+   "youtube",
+   "a3rJu6PPjdI",
+   "【INMU KING】「淫夢」「野獣先輩」ゲイビデオが元ネタのミームが流行？性的マイノリティを嘲笑？ハマる子どもに複雑な親｜アベプラ",
+   "ABEMA Prime #アベプラ【公式】",
+   2164656,
+   21090,
+   1796810428000,
+   "https://i.ytimg.com/vi/a3rJu6PPjdI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=a3rJu6PPjdI"
   ],
   [
    "youtube",
@@ -3209,8 +3337,8 @@
    "EryMuXsruvA",
    "INMU KINGの刑、やらかしたら踊らされるｗ",
    "地球(公式)",
-   2154688,
-   24218,
+   2157381,
+   24240,
    1790852650000,
    "https://i.ytimg.com/vi/EryMuXsruvA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=EryMuXsruvA"
@@ -3228,36 +3356,25 @@
   ],
   [
    "youtube",
-   "a3rJu6PPjdI",
-   "【INMU KING】「淫夢」「野獣先輩」ゲイビデオが元ネタのミームが流行？性的マイノリティを嘲笑？ハマる子どもに複雑な親｜アベプラ",
-   "ABEMA Prime #アベプラ【公式】",
-   2134354,
-   20866,
-   1796810428000,
-   "https://i.ytimg.com/vi/a3rJu6PPjdI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=a3rJu6PPjdI"
+   "cH4IjTQTgAM",
+   "INMU KING - やじゅまん 創作譜面【TaikoNijiiroDondaEx / TNDE】",
+   "こうちゃん",
+   2101919,
+   9439,
+   1786694409000,
+   "https://i.ytimg.com/vi/cH4IjTQTgAM/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=cH4IjTQTgAM"
   ],
   [
    "youtube",
    "zBFZ3XQd0wU",
    "INMU KINGを評論家が本気で聴いたらこうなった",
    "みのミュージック",
-   2091855,
-   26875,
+   2097034,
+   26922,
    1792148402000,
    "https://i.ytimg.com/vi/zBFZ3XQd0wU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=zBFZ3XQd0wU"
-  ],
-  [
-   "youtube",
-   "cH4IjTQTgAM",
-   "INMU KING - やじゅまん 創作譜面【TaikoNijiiroDondaEx / TNDE】",
-   "こうちゃん",
-   2055897,
-   9336,
-   1786694409000,
-   "https://i.ytimg.com/vi/cH4IjTQTgAM/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=cH4IjTQTgAM"
   ],
   [
    "youtube",
@@ -3272,11 +3389,22 @@
   ],
   [
    "youtube",
+   "YC-pxj_kXu0",
+   "INMUKINGゲームw w w#inmuking #memes #ぼっちの冒険#野獣先輩",
+   "ぼっちの冒険の裏側",
+   2035037,
+   16287,
+   1793494809000,
+   "https://i.ytimg.com/vi/YC-pxj_kXu0/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YC-pxj_kXu0"
+  ],
+  [
+   "youtube",
    "MTNekSQN0fw",
    "淫梦王 / INMU KING 中文版",
    "DALT",
-   2014872,
-   20438,
+   2019710,
+   20467,
    1787405437000,
    "https://i.ytimg.com/vi/MTNekSQN0fw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=MTNekSQN0fw"
@@ -3305,14 +3433,14 @@
   ],
   [
    "youtube",
-   "YC-pxj_kXu0",
-   "INMUKINGゲームw w w#inmuking #memes #ぼっちの冒険#野獣先輩",
-   "ぼっちの冒険の裏側",
-   1948199,
-   15841,
-   1793494809000,
-   "https://i.ytimg.com/vi/YC-pxj_kXu0/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=YC-pxj_kXu0"
+   "HPJnkYkytWI",
+   "【野獣先輩】INMU KINGを初めて見る男の反応#野獣先輩 #INMUKING",
+   "ユキ丸",
+   1972355,
+   24036,
+   1792159078000,
+   "https://i.ytimg.com/vi/HPJnkYkytWI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=HPJnkYkytWI"
   ],
   [
    "youtube",
@@ -3327,22 +3455,11 @@
   ],
   [
    "youtube",
-   "HPJnkYkytWI",
-   "【野獣先輩】INMU KINGを初めて見る男の反応#野獣先輩 #INMUKING",
-   "ユキ丸",
-   1902481,
-   23194,
-   1792159078000,
-   "https://i.ytimg.com/vi/HPJnkYkytWI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=HPJnkYkytWI"
-  ],
-  [
-   "youtube",
    "T1f6ndc-y_c",
    "INMU KING (Yokatta Konokyoride) #ai ",
    "karee",
-   1866060,
-   12346,
+   1871331,
+   12364,
    1789588475000,
    "https://i.ytimg.com/vi/T1f6ndc-y_c/hqdefault.jpg",
    "https://www.youtube.com/watch?v=T1f6ndc-y_c"
@@ -3385,8 +3502,8 @@
    "m4klglnQuqE",
    "INMU KINGゲーム２も失礼スギwwwww #inmuking",
    "ほーみーず",
-   1769269,
-   22182,
+   1777872,
+   22241,
    1792664634000,
    "https://i.ytimg.com/vi/m4klglnQuqE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=m4klglnQuqE"
@@ -3418,8 +3535,8 @@
    "-6wUi9zrTJc",
    "INMU KING (バキ童) #ai",
    "yorukumo",
-   1714807,
-   13494,
+   1717412,
+   13506,
    1790079060000,
    "https://i.ytimg.com/vi/-6wUi9zrTJc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=-6wUi9zrTJc"
@@ -3473,8 +3590,8 @@
    "kBz5p0Mfanc",
    "INMU KING / English ver (Fanmade)",
    "SDO_Y",
-   1584903,
-   18430,
+   1586068,
+   18433,
    1786700065000,
    "https://i.ytimg.com/vi/kBz5p0Mfanc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=kBz5p0Mfanc"
@@ -3503,6 +3620,17 @@
   ],
   [
    "youtube",
+   "ZHYzFU2YAN8",
+   "リズム天国でINMU KING",
+   "メロディア",
+   1532310,
+   16304,
+   1786947862000,
+   "https://i.ytimg.com/vi/ZHYzFU2YAN8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ZHYzFU2YAN8"
+  ],
+  [
+   "youtube",
    "T8N-WWxnJo0",
    "堀大輔とうとうAIでも遊ばれるWWWWWWW INMU KING #ばずれ #面白い動画 #堀大輔 #ai",
    "ayamaka(あやまか　アヤマカ)Channel",
@@ -3511,17 +3639,6 @@
    1789465710000,
    "https://i.ytimg.com/vi/T8N-WWxnJo0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=T8N-WWxnJo0"
-  ],
-  [
-   "youtube",
-   "ZHYzFU2YAN8",
-   "リズム天国でINMU KING",
-   "メロディア",
-   1530029,
-   16293,
-   1786947862000,
-   "https://i.ytimg.com/vi/ZHYzFU2YAN8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ZHYzFU2YAN8"
   ],
   [
    "youtube",
@@ -3661,7 +3778,7 @@
    "HANiuSuxsG8",
    "INMU KING / YAJU-MC (Original)",
    "omochi",
-   1319947,
+   1348712,
    0,
    1787536619000,
    "https://i.ytimg.com/vi/HANiuSuxsG8/hqdefault.jpg",
@@ -3731,7 +3848,8 @@
    6766,
    1796561084000,
    "https://i.ytimg.com/vi/MCzHANd-z_Q/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=MCzHANd-z_Q"
+   "https://www.youtube.com/watch?v=MCzHANd-z_Q",
+   "gone"
   ],
   [
    "youtube",
@@ -3757,6 +3875,17 @@
   ],
   [
    "youtube",
+   "vwekxk4EPIQ",
+   "【全部100万再生超え】INMUKING再生数ランキングTOP6　#淫夢　#inmuking 　#良かったこの距離で　#ヤマトリノ　#ヴァンビ #猪俣周杜　#わかってTV　#野獣先輩　#shorts",
+   "やか",
+   1197770,
+   22159,
+   1791612203000,
+   "https://i.ytimg.com/vi/vwekxk4EPIQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=vwekxk4EPIQ"
+  ],
+  [
+   "youtube",
    "zTYu_jK0naY",
    "地上波でインムキング踊る小学生現るwwwwwwww#inmuking #真夏の夜の淫夢 #野獣先輩 #野獣 #unオーエンは彼女なのか",
    "Y-nite(おさんぽTV)",
@@ -3766,17 +3895,6 @@
    "https://i.ytimg.com/vi/zTYu_jK0naY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=zTYu_jK0naY",
    "gone"
-  ],
-  [
-   "youtube",
-   "vwekxk4EPIQ",
-   "【全部100万再生超え】INMUKING再生数ランキングTOP6　#淫夢　#inmuking 　#良かったこの距離で　#ヤマトリノ　#ヴァンビ #猪俣周杜　#わかってTV　#野獣先輩　#shorts",
-   "ゲーム解説員",
-   1172178,
-   21916,
-   1791612203000,
-   "https://i.ytimg.com/vi/vwekxk4EPIQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=vwekxk4EPIQ"
   ],
   [
    "youtube",
@@ -3956,6 +4074,17 @@
   ],
   [
    "youtube",
+   "MZyydy1wIaQ",
+   "INMU KINGゲーム３が今回も失礼スギwwwww #inmuking",
+   "ほーみーず",
+   1046094,
+   13658,
+   1794038447000,
+   "https://i.ytimg.com/vi/MZyydy1wIaQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=MZyydy1wIaQ"
+  ],
+  [
+   "youtube",
    "e0h6cdyYUls",
    "もしINMU KINGの床が滑りすぎたら",
    "めめろろ",
@@ -3986,17 +4115,6 @@
    1794560036000,
    "https://i.ytimg.com/vi/Vsr_dRNE6-4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Vsr_dRNE6-4"
-  ],
-  [
-   "youtube",
-   "MZyydy1wIaQ",
-   "INMU KINGゲーム３が今回も失礼スギwwwww #inmuking",
-   "ほーみーず",
-   1006914,
-   13335,
-   1794038447000,
-   "https://i.ytimg.com/vi/MZyydy1wIaQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=MZyydy1wIaQ"
   ],
   [
    "youtube",
@@ -4801,6 +4919,17 @@
   ],
   [
    "youtube",
+   "VxkUKHoAsIc",
+   "【悲報】歴代再生数1位がINMU KING解説になりました",
+   "みのミュージック",
+   577275,
+   6871,
+   1797069611000,
+   "https://i.ytimg.com/vi/VxkUKHoAsIc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=VxkUKHoAsIc"
+  ],
+  [
+   "youtube",
    "-RtSSQvH1BI",
    "堀大輔が現実で踊るINMU KINGがガチで見てられない",
    "ゴシップ速報",
@@ -4809,17 +4938,6 @@
    1796452663000,
    "https://i.ytimg.com/vi/-RtSSQvH1BI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=-RtSSQvH1BI"
-  ],
-  [
-   "youtube",
-   "VxkUKHoAsIc",
-   "【悲報】歴代再生数1位がINMU KING解説になりました",
-   "みのミュージック",
-   572084,
-   6826,
-   1797069611000,
-   "https://i.ytimg.com/vi/VxkUKHoAsIc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=VxkUKHoAsIc"
   ],
   [
    "youtube",
@@ -5057,8 +5175,8 @@
    "rr2COKy7Zxw",
    "【Part3/4】INMU KINGが中国でも人気　淫夢の世界交流　田所浩二　野獣先輩　#淫夢　#野獣先輩　#INMUKING",
    "東西南北の将軍かね正恩",
-   472578,
-   6378,
+   476295,
+   6425,
    1791104986000,
    "https://i.ytimg.com/vi/rr2COKy7Zxw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=rr2COKy7Zxw"
@@ -5310,6 +5428,17 @@
   ],
   [
    "youtube",
+   "X21beQtbR74",
+   "【MV】KITSUMAN KING（INMU KING × ゆゆうた）",
+   "いつかやると思ってました",
+   390452,
+   7003,
+   1797528165000,
+   "https://i.ytimg.com/vi/X21beQtbR74/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=X21beQtbR74"
+  ],
+  [
+   "youtube",
    "oBEPeA9JIK0",
    "INMU KINGを知らない親ｗｗｗ [あつまれどうぶつの森] #inmuking #お前やりますねぇスギィ",
    "すいっちょんGAME",
@@ -5347,8 +5476,8 @@
    "r88Nkk9dtzc",
    "YAJU KING/INMU KING",
    "めめろろ",
-   360857,
-   6831,
+   374397,
+   7016,
    1787825972000,
    "https://i.ytimg.com/vi/r88Nkk9dtzc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=r88Nkk9dtzc"
@@ -5399,6 +5528,17 @@
   ],
   [
    "youtube",
+   "b4EF65Ra5Uo",
+   "【検証】INMU KINGを祖母と踊る #shorts",
+   "イエローブラザーズ",
+   343134,
+   4661,
+   1793281550000,
+   "https://i.ytimg.com/vi/b4EF65Ra5Uo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=b4EF65Ra5Uo"
+  ],
+  [
+   "youtube",
    "oLk67QI8vdQ",
    "INMU KING / YAJU-MC - Piano Cover【ピアノ】",
    "Notice Me Sempai",
@@ -5407,17 +5547,6 @@
    1786784238000,
    "https://i.ytimg.com/vi/oLk67QI8vdQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=oLk67QI8vdQ"
-  ],
-  [
-   "youtube",
-   "b4EF65Ra5Uo",
-   "【検証】INMU KINGを祖母と踊る #shorts",
-   "イエローブラザーズ",
-   340590,
-   4638,
-   1793281550000,
-   "https://i.ytimg.com/vi/b4EF65Ra5Uo/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=b4EF65Ra5Uo"
   ],
   [
    "youtube",
@@ -5606,17 +5735,6 @@
    1786630921000,
    "https://i.ytimg.com/vi/mg4CVy6bkx4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=mg4CVy6bkx4"
-  ],
-  [
-   "youtube",
-   "X21beQtbR74",
-   "【MV】KITSUMAN KING（INMU KING × ゆゆうた）",
-   "いつかやると思ってました",
-   288811,
-   5636,
-   1797528165000,
-   "https://i.ytimg.com/vi/X21beQtbR74/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=X21beQtbR74"
   ],
   [
    "youtube",
@@ -6671,6 +6789,17 @@
   ],
   [
    "youtube",
+   "XDuncKAsjy8",
+   "INMU KING修正版が出たので解説しなおします。。",
+   "りおん",
+   129376,
+   1970,
+   1794739521000,
+   "https://i.ytimg.com/vi/XDuncKAsjy8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=XDuncKAsjy8"
+  ],
+  [
+   "youtube",
    "o72VQOoKJpA",
    "【リズム天国】INMU KING/やじゅまん２世 #リズム天国 #リミックス  #heavenstudio",
    "neg",
@@ -6736,6 +6865,17 @@
    "https://www.youtube.com/watch?v=ZDXmwp2pg_Q"
   ],
   [
+   "youtube",
+   "DN1FoboNVXg",
+   "【MV】ソークラテース　APORIA KING【INMU KING】",
+   "でぃおにそす座",
+   123489,
+   2662,
+   1797436481000,
+   "https://i.ytimg.com/vi/DN1FoboNVXg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=DN1FoboNVXg"
+  ],
+  [
    "niconico",
    "sm46758899",
    "【不完全解説】INMU KINGの元ネタ・登場人物を解説【歌詞・映像】",
@@ -6767,17 +6907,6 @@
    1797329702000,
    "https://i.ytimg.com/vi/mxFhd1_xbtE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=mxFhd1_xbtE"
-  ],
-  [
-   "youtube",
-   "XDuncKAsjy8",
-   "INMU KING修正版が出たので解説しなおします。。",
-   "りおん",
-   118798,
-   1890,
-   1794739521000,
-   "https://i.ytimg.com/vi/XDuncKAsjy8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=XDuncKAsjy8"
   ],
   [
    "youtube",
@@ -7033,6 +7162,17 @@
    "https://www.youtube.com/watch?v=Cl-RP0nQd3g"
   ],
   [
+   "youtube",
+   "_1FByAvgHpE",
+   " 【検証】もしも、INMUKINGが全員訴えたら、投稿した人はどうなる？",
+   "しろAI",
+   98119,
+   1323,
+   1795863359000,
+   "https://i.ytimg.com/vi/_1FByAvgHpE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=_1FByAvgHpE"
+  ],
+  [
    "niconico",
    "sm46699140",
    "INMU KING/四国めたん",
@@ -7108,17 +7248,6 @@
    1794646834000,
    "https://i.ytimg.com/vi/BQtnJvsNBgM/hqdefault.jpg",
    "https://www.youtube.com/watch?v=BQtnJvsNBgM"
-  ],
-  [
-   "youtube",
-   "_1FByAvgHpE",
-   " 【検証】もしも、INMUKINGが全員訴えたら、投稿した人はどうなる？",
-   "しろAI",
-   90067,
-   1199,
-   1795863359000,
-   "https://i.ytimg.com/vi/_1FByAvgHpE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=_1FByAvgHpE"
   ],
   [
    "youtube",
@@ -7344,6 +7473,17 @@
   ],
   [
    "youtube",
+   "aUNIO-s_oVs",
+   "シゲも登場する「ゆゆうたver INMU KING」を見るDJシゲ【2026/12/19】",
+   "DJシゲのぽかぽか日記【DJシゲ 切り抜き】",
+   80897,
+   534,
+   1797667053000,
+   "https://i.ytimg.com/vi/aUNIO-s_oVs/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=aUNIO-s_oVs"
+  ],
+  [
+   "youtube",
    "R9Ob-ICQN70",
    "INMUKING踊る小学生、何回見てもおもろいwww#inmuking #野獣先輩 #ピアノ",
    "XxYellowXx#3318",
@@ -7364,17 +7504,6 @@
    1797116409000,
    "https://i.ytimg.com/vi/IK7b8_MM0WE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=IK7b8_MM0WE"
-  ],
-  [
-   "youtube",
-   "DN1FoboNVXg",
-   "【MV】ソークラテース　APORIA KING【INMU KING】",
-   "でぃおにそす座",
-   79905,
-   1972,
-   1797436481000,
-   "https://i.ytimg.com/vi/DN1FoboNVXg/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=DN1FoboNVXg"
   ],
   [
    "niconico",
@@ -7452,6 +7581,28 @@
    1797325478000,
    "https://i.ytimg.com/vi/R5oTBnTRHB4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=R5oTBnTRHB4"
+  ],
+  [
+   "youtube",
+   "Vitrvg5aJhE",
+   "【MV】INMU KING / YAJU-MC　加藤神楽「石原さとみより私の方が可愛い！」とか言い出しコラボ相手のエミリンをドン引きさせる実績解除Ver.　feat.ヒカル",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   76994,
+   250,
+   1797647731000,
+   "https://i.ytimg.com/vi/Vitrvg5aJhE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Vitrvg5aJhE"
+  ],
+  [
+   "youtube",
+   "MMxrPCqgUxk",
+   "Roman Emperor ～お前 帝政築きスギ～ カエサル inmu king #inmuking #カエサル #ai",
+   "一般通過ヘイロータイ",
+   76728,
+   807,
+   1795936018000,
+   "https://i.ytimg.com/vi/MMxrPCqgUxk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=MMxrPCqgUxk"
   ],
   [
    "youtube",
@@ -7738,7 +7889,8 @@
    699,
    1796528046000,
    "https://i.ytimg.com/vi/d-wtsjfdsB0/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=d-wtsjfdsB0"
+   "https://www.youtube.com/watch?v=d-wtsjfdsB0",
+   "gone"
   ],
   [
    "niconico",
@@ -7930,6 +8082,28 @@
   ],
   [
    "youtube",
+   "M6qb8_bzKjE",
+   "【MV】INMU KING / YAJU-MC　林尚弘あっすん好きすぎて無理筋擁護！風営法全否定の遵法意識の欠如丸出しツイートに疑問の子もVer.　feat.wakatte.tv",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   61234,
+   272,
+   1794835130000,
+   "https://i.ytimg.com/vi/M6qb8_bzKjE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=M6qb8_bzKjE"
+  ],
+  [
+   "youtube",
+   "phaVnvjYPzk",
+   "【MV】INMU KING / YAJU-MC　毒ウサギことB案Suicaの新キャラクター就任おめでとうすぎ！！Ver.　feat.A案",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   61144,
+   886,
+   1794988524000,
+   "https://i.ytimg.com/vi/phaVnvjYPzk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=phaVnvjYPzk"
+  ],
+  [
+   "youtube",
    "-V_2Xw_EEQc",
    "インムキング本家【INMU KING】本家 田所浩二 ",
    "ryuta2000",
@@ -8007,17 +8181,6 @@
   ],
   [
    "youtube",
-   "M6qb8_bzKjE",
-   "【MV】INMU KING / YAJU-MC　林尚弘あっすん好きすぎて無理筋擁護！風営法全否定の遵法意識の欠如丸出しツイートに疑問の子もVer.　feat.wakatte.tv",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   59063,
-   264,
-   1794835130000,
-   "https://i.ytimg.com/vi/M6qb8_bzKjE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=M6qb8_bzKjE"
-  ],
-  [
-   "youtube",
    "z0S-s2yNKAw",
    "#エヴァンゲリオン #INMUKING",
    "みほ（みみ）",
@@ -8052,6 +8215,17 @@
   ],
   [
    "youtube",
+   "a-PTYqEWCLc",
+   "猗窩座…男好き？スギィ！勘違いインムキング #inmuking #声真似 #歌ってみた",
+   "しゅな",
+   57963,
+   562,
+   1797698099000,
+   "https://i.ytimg.com/vi/a-PTYqEWCLc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=a-PTYqEWCLc"
+  ],
+  [
+   "youtube",
    "YgC4gobwF9c",
    "地上波でインムキングを踊る小学生2😂😭 #inmuking #地上波",
    "ミナトッチー",
@@ -8082,17 +8256,6 @@
    1795230030000,
    "https://i.ytimg.com/vi/jCSWaioYe6k/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jCSWaioYe6k"
-  ],
-  [
-   "youtube",
-   "phaVnvjYPzk",
-   "【MV】INMU KING / YAJU-MC　毒ウサギことB案Suicaの新キャラクター就任おめでとうすぎ！！Ver.　feat.A案",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   57176,
-   843,
-   1794988524000,
-   "https://i.ytimg.com/vi/phaVnvjYPzk/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=phaVnvjYPzk"
   ],
   [
    "youtube",
@@ -8319,6 +8482,17 @@
   ],
   [
    "youtube",
+   "VkdY_lBIpXk",
+   "【悲報】企業所属女性VTuberさんインムに媚びてしまう #インムキング #inmuking #うおむすめ",
+   "黄金マアジ",
+   52724,
+   1962,
+   1797581626000,
+   "https://i.ytimg.com/vi/VkdY_lBIpXk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=VkdY_lBIpXk"
+  ],
+  [
+   "youtube",
    "pjUq8guT7wc",
    "INMU KING x 嘘クセェんだよ / 溝口UG (Mashup) (A cappella Ver.) - AI Cover",
    "A cappella Lab",
@@ -8364,6 +8538,17 @@
   ],
   [
    "youtube",
+   "S-FRXM5MJPQ",
+   "[자작AI] HANSHIN KING (INMU KING × 우마무스메)",
+   "이테루타",
+   50707,
+   1121,
+   1797497722000,
+   "https://i.ytimg.com/vi/S-FRXM5MJPQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=S-FRXM5MJPQ"
+  ],
+  [
+   "youtube",
    "_GeryTN-L5g",
    "無惨…髪ワカメスギィ！ハゲるインムキング #inmuking #声真似 #歌ってみた",
    "しゅな",
@@ -8372,6 +8557,17 @@
    1797612158000,
    "https://i.ytimg.com/vi/_GeryTN-L5g/hqdefault.jpg",
    "https://www.youtube.com/watch?v=_GeryTN-L5g"
+  ],
+  [
+   "youtube",
+   "P72H50NlWZc",
+   "「KITSUMAN KING」を聴くゆゆうた #ゆゆうた＃INMUKING#shorts",
+   "ゆゆうたゴッド切り抜きチャンネル",
+   49758,
+   642,
+   1797613811000,
+   "https://i.ytimg.com/vi/P72H50NlWZc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=P72H50NlWZc"
   ],
   [
    "youtube",
@@ -8408,6 +8604,17 @@
   ],
   [
    "youtube",
+   "NCChVYlOP1w",
+   "【嵐の予感】INMU KINGが音楽界を揺るがす？禁断の人気投票が始まってしまう",
+   "クズモノLABOch",
+   47601,
+   602,
+   1797404416000,
+   "https://i.ytimg.com/vi/NCChVYlOP1w/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=NCChVYlOP1w"
+  ],
+  [
+   "youtube",
    "r8iFBuNO1Jo",
    "おばあちゃんにINMU KINGで歌詞ドッキリしたらｗｗｗｗ #歌詞ドッキリ＃LINE＃ピヨルカ＃野獣先輩",
    "ピヨルカ",
@@ -8416,6 +8623,17 @@
    1795842002000,
    "https://i.ytimg.com/vi/r8iFBuNO1Jo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=r8iFBuNO1Jo"
+  ],
+  [
+   "youtube",
+   "v3xoQvvEa7o",
+   "滝川クリステルINMUKING",
+   "みく໒꒱.",
+   47076,
+   380,
+   1796646249000,
+   "https://i.ytimg.com/vi/v3xoQvvEa7o/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=v3xoQvvEa7o"
   ],
   [
    "niconico",
@@ -8482,17 +8700,6 @@
    1796024379000,
    "https://i.ytimg.com/vi/5WKKULC53hk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=5WKKULC53hk"
-  ],
-  [
-   "youtube",
-   "VkdY_lBIpXk",
-   "【悲報】企業所属女性VTuberさんインムに媚びてしまう #インムキング #inmuking #うおむすめ",
-   "黄金マアジ",
-   45435,
-   1791,
-   1797581626000,
-   "https://i.ytimg.com/vi/VkdY_lBIpXk/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=VkdY_lBIpXk"
   ],
   [
    "youtube",
@@ -8584,17 +8791,6 @@
   ],
   [
    "youtube",
-   "NCChVYlOP1w",
-   "【嵐の予感】INMU KINGが音楽界を揺るがす？禁断の人気投票が始まってしまう",
-   "クズモノLABOch",
-   43183,
-   563,
-   1797404416000,
-   "https://i.ytimg.com/vi/NCChVYlOP1w/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=NCChVYlOP1w"
-  ],
-  [
-   "youtube",
    "zdGEcgLRGDg",
    "アベプラで大真面目に議論されたINMU KINGをとことん楽しむソムリエ達の反応集【ABEMA Prime】【野獣先輩】【淫夢】【親が困惑】",
    "ヤジウマ先輩ちゃんねる",
@@ -8641,6 +8837,17 @@
   ],
   [
    "youtube",
+   "bZhq05ZFUXw",
+   "やりますねスギィな瞬間5選￼#インムキング#INMUKING#淫夢キング",
+   "そらいろ",
+   40581,
+   297,
+   1796032384000,
+   "https://i.ytimg.com/vi/bZhq05ZFUXw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=bZhq05ZFUXw"
+  ],
+  [
+   "youtube",
    "67eW4IUQFvY",
    "INMU KING (遊戯王 Ver.)",
    "FAKE J-POP",
@@ -8682,6 +8889,17 @@
    1794279841000,
    "https://i.ytimg.com/vi/WIUqbYCM0UQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=WIUqbYCM0UQ"
+  ],
+  [
+   "youtube",
+   "OF69JlpakTE",
+   "【解説版】French Emperor  #inmuking",
+   "ゆくりか人文社会チャンネル",
+   39504,
+   792,
+   1796457628000,
+   "https://i.ytimg.com/vi/OF69JlpakTE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=OF69JlpakTE"
   ],
   [
    "niconico",
@@ -8759,6 +8977,17 @@
    1796042852000,
    "https://i.ytimg.com/vi/wdYow0Jii3o/hqdefault.jpg",
    "https://www.youtube.com/watch?v=wdYow0Jii3o"
+  ],
+  [
+   "youtube",
+   "tvWBmbCzkyk",
+   "🔴を押してスピードアップ💨 #speed #effects #effect #inmuking #新宿",
+   "リズム🦋チャンネル",
+   38478,
+   2250,
+   1797665434000,
+   "https://i.ytimg.com/vi/tvWBmbCzkyk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=tvWBmbCzkyk"
   ],
   [
    "youtube",
@@ -9201,17 +9430,6 @@
    "https://www.youtube.com/watch?v=ampVq81GNpo"
   ],
   [
-   "youtube",
-   "S-FRXM5MJPQ",
-   "[자작AI] HANSHIN KING (INMU KING × 우마무스메)",
-   "이테루타",
-   32560,
-   770,
-   1797497722000,
-   "https://i.ytimg.com/vi/S-FRXM5MJPQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=S-FRXM5MJPQ"
-  ],
-  [
    "niconico",
    "sm46713666",
    "INMU KING 踊ってみた",
@@ -9345,17 +9563,6 @@
   ],
   [
    "youtube",
-   "MMxrPCqgUxk",
-   "Roman Emperor ～お前 帝政築きスギ～ カエサル inmu king #inmuking #カエサル #ai",
-   "一般通過ヘイロータイ",
-   30714,
-   470,
-   1795936018000,
-   "https://i.ytimg.com/vi/MMxrPCqgUxk/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=MMxrPCqgUxk"
-  ],
-  [
-   "youtube",
    "aUtCSV6IXy8",
    "【MV】INMU KING / YAJU-MC　井原良太郎年末のRIZINが出場決定するも、闇バイトの指示役だった過去が掘り返され「犯罪者を試合に出すな」と炎上Ver.　feat.榊原信行",
    "かったん(｡•ㅅ•｡)ノ♡帝国",
@@ -9364,6 +9571,17 @@
    1797486199000,
    "https://i.ytimg.com/vi/aUtCSV6IXy8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=aUtCSV6IXy8"
+  ],
+  [
+   "youtube",
+   "kH_-m5NEx-w",
+   "INMU KING Keytar cover",
+   "みりんぴあの",
+   30499,
+   620,
+   1797592131000,
+   "https://i.ytimg.com/vi/kH_-m5NEx-w/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=kH_-m5NEx-w"
   ],
   [
    "youtube",
@@ -9731,17 +9949,6 @@
   ],
   [
    "youtube",
-   "OF69JlpakTE",
-   "【解説版】French Emperor  #inmuking",
-   "ゆくりか人文社会チャンネル",
-   25631,
-   631,
-   1796457628000,
-   "https://i.ytimg.com/vi/OF69JlpakTE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=OF69JlpakTE"
-  ],
-  [
-   "youtube",
    "zhlPfRIIE8U",
    "Inmu king お前やりますねすぎ〜！！野獣先輩と宇宙人がまさかの？",
    "バンカラジオを応援するch［公認］",
@@ -9761,6 +9968,17 @@
    1795780824000,
    "https://i.ytimg.com/vi/1R5SZ8OI0Og/hqdefault.jpg",
    "https://www.youtube.com/watch?v=1R5SZ8OI0Og"
+  ],
+  [
+   "youtube",
+   "MBkzzDPHm4E",
+   "INMU KING 👑 피아노 건반 12개로 쉽게 연주하기 🎹",
+   "해마뮤직 seahorse music",
+   25535,
+   154,
+   1794560425000,
+   "https://i.ytimg.com/vi/MBkzzDPHm4E/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=MBkzzDPHm4E"
   ],
   [
    "youtube",
@@ -9842,6 +10060,17 @@
   ],
   [
    "youtube",
+   "n6TB8a8-GcI",
+   "ナ。-何でもINMUKINGにする配信者について- #フォートナイト #fortnite #shorts",
+   "かるぴす🎮🧩",
+   24199,
+   409,
+   1794712154000,
+   "https://i.ytimg.com/vi/n6TB8a8-GcI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=n6TB8a8-GcI"
+  ],
+  [
+   "youtube",
    "noFji62VahA",
    "INMU KING（撮り鉄 ver.）【MV】",
    "鉄チャン新潟【TRAIN ch】",
@@ -9884,17 +10113,6 @@
    1796769355000,
    "https://i.ytimg.com/vi/a63DjoABbu0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=a63DjoABbu0"
-  ],
-  [
-   "youtube",
-   "MBkzzDPHm4E",
-   "INMU KING 👑 피아노 건반 12개로 쉽게 연주하기 🎹",
-   "해마뮤직 seahorse music",
-   24029,
-   148,
-   1794560425000,
-   "https://i.ytimg.com/vi/MBkzzDPHm4E/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=MBkzzDPHm4E"
   ],
   [
    "youtube",
@@ -9975,17 +10193,6 @@
   ],
   [
    "youtube",
-   "n6TB8a8-GcI",
-   "ナ。-何でもINMUKINGにする配信者について- #フォートナイト #fortnite #shorts",
-   "かるぴす🎮🧩",
-   23723,
-   406,
-   1794712154000,
-   "https://i.ytimg.com/vi/n6TB8a8-GcI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=n6TB8a8-GcI"
-  ],
-  [
-   "youtube",
    "9nVWXUBmZK0",
    "#エヴァンゲリオン #inmuking #野獣先輩",
    "みほ（みみ）",
@@ -10018,17 +10225,6 @@
    "https://i.ytimg.com/vi/jiAviYcyI7U/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jiAviYcyI7U",
    "gone"
-  ],
-  [
-   "youtube",
-   "bZhq05ZFUXw",
-   "やりますねスギィな瞬間5選￼#インムキング#INMUKING#淫夢キング",
-   "そらいろ",
-   23622,
-   218,
-   1796032384000,
-   "https://i.ytimg.com/vi/bZhq05ZFUXw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=bZhq05ZFUXw"
   ],
   [
    "youtube",
@@ -10152,6 +10348,17 @@
    1797577201000,
    "https://i.ytimg.com/vi/MJdR8nNsCdA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=MJdR8nNsCdA"
+  ],
+  [
+   "youtube",
+   "rAC8TN9a4jo",
+   "スーファミのINMU KING",
+   "FAKE J-POP",
+   22558,
+   388,
+   1797686204000,
+   "https://i.ytimg.com/vi/rAC8TN9a4jo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=rAC8TN9a4jo"
   ],
   [
    "youtube",
@@ -10443,17 +10650,6 @@
    1797228112000,
    "https://i.ytimg.com/vi/Ky2N5kafFXY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Ky2N5kafFXY"
-  ],
-  [
-   "youtube",
-   "P72H50NlWZc",
-   "「KITSUMAN KING」を聴くゆゆうた #ゆゆうた＃INMUKING#shorts",
-   "ゆゆうたゴッド切り抜きチャンネル",
-   20772,
-   256,
-   1797613811000,
-   "https://i.ytimg.com/vi/P72H50NlWZc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=P72H50NlWZc"
   ],
   [
    "niconico",
@@ -11057,6 +11253,17 @@
   ],
   [
    "youtube",
+   "i30dCyEjVu8",
+   "【MV】INMU KING / YAJU-MC　地雷チャン敵陣に乗り込み左翼やしばき隊と壮絶なバトルを繰り広げてしまうVer.　feat.鍋倉",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   16818,
+   127,
+   1797563460000,
+   "https://i.ytimg.com/vi/i30dCyEjVu8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=i30dCyEjVu8"
+  ],
+  [
+   "youtube",
    "-lnSjE7nVis",
    "【INMU KING】子どもたちに人気のミーム動画の元ネタが･･･出演者全員で徹底討論！ #inmuking #田村淳 #野獣先輩 #ミーム #動画 #人気 #子ども #まなみのニッポン政治部",
    "まなみのニッポン政治部",
@@ -11076,6 +11283,17 @@
    1787297034000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46699517/46699517.15076685",
    "https://www.nicovideo.jp/watch/sm46699517"
+  ],
+  [
+   "youtube",
+   "Aa8Wd9gmnD0",
+   "【Full MV】KAISETSU KING｜ミライのレイマリ【INMU KING替え歌】",
+   "AI未来予測【ゆっくり解説】",
+   16659,
+   494,
+   1797454683000,
+   "https://i.ytimg.com/vi/Aa8Wd9gmnD0/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Aa8Wd9gmnD0"
   ],
   [
    "youtube",
@@ -11356,6 +11574,17 @@
   ],
   [
    "youtube",
+   "hd3EXudh2OI",
+   "【MV】INMU KING / YAJU-MC　ドラゴン細井鼻整形の相談に来た丸の内レイナと突然イチャつきだしぷろたん困惑堀大輔は大嫉妬Ver.　feat.高須幹也",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   15125,
+   118,
+   1797646900000,
+   "https://i.ytimg.com/vi/hd3EXudh2OI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=hd3EXudh2OI"
+  ],
+  [
+   "youtube",
    "fcIRoywFpq0",
    "別班儀礼曲がINMU KINGだった世界線#vivant #ネタ #音楽 #おすすめ #ばずれ #人気になりたい#インムキング",
    "けん玉のたまりばʕ•̫͡•ʕ•̫͡•ʔ",
@@ -11555,6 +11784,17 @@
    "https://www.youtube.com/watch?v=BzXwyIHL1_4"
   ],
   [
+   "youtube",
+   "1k_bES4y740",
+   "野獣先輩が紅白に出るらしい#inmuking #野獣先輩 #紅白歌合戦 #おもしろ",
+   "ゆっくりナマズ【1万人目標】",
+   14119,
+   1902,
+   1797741712000,
+   "https://i.ytimg.com/vi/1k_bES4y740/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=1k_bES4y740"
+  ],
+  [
    "niconico",
    "sm47099868",
    "INMU KING（遊城十代）",
@@ -11751,17 +11991,6 @@
    1794743662000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47050093/47050093.24303266",
    "https://www.nicovideo.jp/watch/sm47050093"
-  ],
-  [
-   "youtube",
-   "v3xoQvvEa7o",
-   "滝川クリステルINMUKING",
-   "みく໒꒱.",
-   13232,
-   154,
-   1796646249000,
-   "https://i.ytimg.com/vi/v3xoQvvEa7o/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=v3xoQvvEa7o"
   ],
   [
    "youtube",
@@ -12010,6 +12239,17 @@
   ],
   [
    "youtube",
+   "gQkvPJaRTSI",
+   "地上波で小学生が披露したINMUKINGの映像がTVerで映像が消され差し替えられてしまったけど、これうまくいけば深夜番組行けるのではと考える猫ちゃん　#ねこ #教育",
+   "ふらむさん(flam san)",
+   12159,
+   127,
+   1796801428000,
+   "https://i.ytimg.com/vi/gQkvPJaRTSI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=gQkvPJaRTSI"
+  ],
+  [
+   "youtube",
    "EgEk1SAKE6w",
    "【MV】INMU KING(キオクシアver. feat.モメンタムチンパンジー)",
    "30歳 独身 オワコン女の日常",
@@ -12109,17 +12349,6 @@
    "https://www.youtube.com/watch?v=W4Rl8Mx99rY"
   ],
   [
-   "youtube",
-   "kH_-m5NEx-w",
-   "INMU KING Keytar cover",
-   "みりんぴあの",
-   11784,
-   296,
-   1797592131000,
-   "https://i.ytimg.com/vi/kH_-m5NEx-w/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=kH_-m5NEx-w"
-  ],
-  [
    "niconico",
    "sm46808572",
    "INMU KING English ver(Fanmade)",
@@ -12151,17 +12380,6 @@
    1795083170000,
    "https://i.ytimg.com/vi/WpEGBdN5xlw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=WpEGBdN5xlw"
-  ],
-  [
-   "youtube",
-   "Vitrvg5aJhE",
-   "【MV】INMU KING / YAJU-MC　加藤神楽「石原さとみより私の方が可愛い！」とか言い出しコラボ相手のエミリンをドン引きさせる実績解除Ver.　feat.ヒカル",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   11687,
-   82,
-   1797647731000,
-   "https://i.ytimg.com/vi/Vitrvg5aJhE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Vitrvg5aJhE"
   ],
   [
    "youtube",
@@ -12232,17 +12450,6 @@
   ],
   [
    "youtube",
-   "i30dCyEjVu8",
-   "【MV】INMU KING / YAJU-MC　地雷チャン敵陣に乗り込み左翼やしばき隊と壮絶なバトルを繰り広げてしまうVer.　feat.鍋倉",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   11488,
-   90,
-   1797563460000,
-   "https://i.ytimg.com/vi/i30dCyEjVu8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=i30dCyEjVu8"
-  ],
-  [
-   "youtube",
    "WAIrX61jfOw",
    "【INMU KING】お前忘れられスギ(RustyNickle40)",
    "やじろ",
@@ -12251,6 +12458,17 @@
    1794268120000,
    "https://i.ytimg.com/vi/WAIrX61jfOw/hqdefault.jpg",
    "https://www.youtube.com/watch?v=WAIrX61jfOw"
+  ],
+  [
+   "youtube",
+   "AQm2it_AoZQ",
+   "アンパンマンOP✕INMUKING 結構合ってるw #shorts",
+   "ラマ愛好家ch",
+   11434,
+   511,
+   1797733093000,
+   "https://i.ytimg.com/vi/AQm2it_AoZQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=AQm2it_AoZQ"
   ],
   [
    "youtube",
@@ -12342,6 +12560,17 @@
   ],
   [
    "youtube",
+   "EQXZ6bSCCpE",
+   "INMU KING × YAJU&U｜音楽を奪い合うバトル #Shorts",
+   "Melody Bounce",
+   11191,
+   297,
+   1797709558000,
+   "https://i.ytimg.com/vi/EQXZ6bSCCpE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=EQXZ6bSCCpE"
+  ],
+  [
+   "youtube",
    "afehmKheRbQ",
    "The Origin of INMU KING (1959) #shorts",
    "FAKE J-POP",
@@ -12417,6 +12646,17 @@
    1786833235000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46675088/46675088.33974776",
    "https://www.nicovideo.jp/watch/sm46675088"
+  ],
+  [
+   "youtube",
+   "YCM7v1DgURU",
+   "【MV】INMU KING / YAJU-MC　加藤神楽進撃のノアに今カノマウント「TGCや関コレに出たい」「私が一番可愛いって知らしめたい」の勘違い発言でも炎上Ver.　feat.ヨメック",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   10801,
+   192,
+   1797740395000,
+   "https://i.ytimg.com/vi/YCM7v1DgURU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YCM7v1DgURU"
   ],
   [
    "youtube",
@@ -12818,6 +13058,28 @@
   ],
   [
    "youtube",
+   "2zmvdRlKtH4",
+   "INMU KING×ナルトダンス #yaju  #野獣先輩 #inmuking #淫夢 #淫ﾐｭ #ナルトダンス",
+   "自由気ままにゆっくり実況",
+   9469,
+   130,
+   1797627608000,
+   "https://i.ytimg.com/vi/2zmvdRlKtH4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=2zmvdRlKtH4"
+  ],
+  [
+   "youtube",
+   "ko2WbOlIyCo",
+   "【MV】INMU KING / YAJU-MC　悠仁さまが「ラーメン二郎」で“コール”も食べきれずに残してしまい炎上Ver.　feat.佳子さま",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   9452,
+   86,
+   1797567838000,
+   "https://i.ytimg.com/vi/ko2WbOlIyCo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ko2WbOlIyCo"
+  ],
+  [
+   "youtube",
    "wZXidnqOQYE",
    "うなぁ、ギフトのお礼に「INMU KING」【2026/10/21】",
    "うなぁ切り抜き",
@@ -13002,6 +13264,17 @@
    1795176009000,
    "https://i.ytimg.com/vi/Kin8WDhB16s/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Kin8WDhB16s"
+  ],
+  [
+   "youtube",
+   "-1f8jUcKWG4",
+   "【MV】INMU KING / YAJU-MC　トモハッピー堀大輔の16万5千円のビデオメッセージの中身をTwitterで勝手に公開してブチギレられるVer.　feat.ぷろたん",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   8857,
+   117,
+   1797737066000,
+   "https://i.ytimg.com/vi/-1f8jUcKWG4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=-1f8jUcKWG4"
   ],
   [
    "youtube",
@@ -13204,6 +13477,28 @@
    "https://www.youtube.com/watch?v=8rxIs93svcc"
   ],
   [
+   "youtube",
+   "s2s5URruQpU",
+   "【イヤホン推奨】INMU KING 【ASMR】【立体音響】",
+   "猫なで声",
+   8466,
+   245,
+   1794305870000,
+   "https://i.ytimg.com/vi/s2s5URruQpU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=s2s5URruQpU"
+  ],
+  [
+   "youtube",
+   "rrdxAm7C3Hg",
+   "AI楽曲INMU KING ピー音で隠した修正版 17日ぶりに復活 #INMUKING #やじゅまん #AI楽曲 #YouTube削除 #ピー音",
+   "くらちゃん",
+   8443,
+   150,
+   1794227374000,
+   "https://i.ytimg.com/vi/rrdxAm7C3Hg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=rrdxAm7C3Hg"
+  ],
+  [
    "niconico",
    "ss46958559",
    "【MV】INMU_KING 雁木真理 集団いじめ告発され 逆ギレ追い開示 AI",
@@ -13312,17 +13607,6 @@
    1796292008000,
    "https://i.ytimg.com/vi/FHQNAdCsHsI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=FHQNAdCsHsI"
-  ],
-  [
-   "youtube",
-   "rrdxAm7C3Hg",
-   "AI楽曲INMU KING ピー音で隠した修正版 17日ぶりに復活 #INMUKING #やじゅまん #AI楽曲 #YouTube削除 #ピー音",
-   "くらちゃん",
-   8282,
-   147,
-   1794227374000,
-   "https://i.ytimg.com/vi/rrdxAm7C3Hg/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=rrdxAm7C3Hg"
   ],
   [
    "youtube",
@@ -13455,17 +13739,6 @@
    1787496769000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46715224/46715224.82196108",
    "https://www.nicovideo.jp/watch/sm46715224"
-  ],
-  [
-   "youtube",
-   "s2s5URruQpU",
-   "【イヤホン推奨】INMU KING 【ASMR】【立体音響】",
-   "猫なで声",
-   7844,
-   234,
-   1794305870000,
-   "https://i.ytimg.com/vi/s2s5URruQpU/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=s2s5URruQpU"
   ],
   [
    "niconico",
@@ -13885,7 +14158,8 @@
    81,
    1796622229000,
    "https://i.ytimg.com/vi/f3Ezn3pVG4A/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=f3Ezn3pVG4A"
+   "https://www.youtube.com/watch?v=f3Ezn3pVG4A",
+   "gone"
   ],
   [
    "youtube",
@@ -13941,6 +14215,17 @@
    1794202932000,
    "https://i.ytimg.com/vi/eeNSWoMH-wo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=eeNSWoMH-wo"
+  ],
+  [
+   "youtube",
+   "D70w63ifANs",
+   "\"INMU KING\"をかっこよくしてみたwwwww#おもしろ動画 #オペラ #流行り #INMUKING#ネタ",
+   "LIBERTY-リバティー🗽 6890",
+   6746,
+   67,
+   1797639991000,
+   "https://i.ytimg.com/vi/D70w63ifANs/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=D70w63ifANs"
   ],
   [
    "youtube",
@@ -14030,17 +14315,6 @@
    1794143680000,
    "https://i.ytimg.com/vi/fpk_Cn_21WU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=fpk_Cn_21WU"
-  ],
-  [
-   "youtube",
-   "hd3EXudh2OI",
-   "【MV】INMU KING / YAJU-MC　ドラゴン細井鼻整形の相談に来た丸の内レイナと突然イチャつきだしぷろたん困惑堀大輔は大嫉妬Ver.　feat.高須幹也",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   6553,
-   65,
-   1797646900000,
-   "https://i.ytimg.com/vi/hd3EXudh2OI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=hd3EXudh2OI"
   ],
   [
    "niconico",
@@ -14244,6 +14518,17 @@
   ],
   [
    "youtube",
+   "Ysjp8SY93tQ",
+   "INMUKING逆再生してみた#shorts #おすすめ #バズれ #おもしろ #funny #youtubeshorts #ショート #野獣先輩 #inmuking #逆再生 ",
+   "Verity bro",
+   6134,
+   116,
+   1794649443000,
+   "https://i.ytimg.com/vi/Ysjp8SY93tQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Ysjp8SY93tQ"
+  ],
+  [
+   "youtube",
    "FNH3A7eLgLI",
    "【AI】お前自己中スギ！横山緑ver.『INMU KING』の違和感が仕事してない件ｗｗｗ #shorts #横山緑 #暗黒放送 #キッカーズ #AIカバー #kick #配信者 #神回",
    "KICKERS",
@@ -14252,17 +14537,6 @@
    1795405447000,
    "https://i.ytimg.com/vi/FNH3A7eLgLI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=FNH3A7eLgLI"
-  ],
-  [
-   "youtube",
-   "Ysjp8SY93tQ",
-   "INMUKING逆再生してみた#shorts #おすすめ #バズれ #おもしろ #funny #youtubeshorts #ショート #野獣先輩 #inmuking #逆再生 ",
-   "Verity bro",
-   6110,
-   116,
-   1794649443000,
-   "https://i.ytimg.com/vi/Ysjp8SY93tQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Ysjp8SY93tQ"
   ],
   [
    "niconico",
@@ -14285,6 +14559,17 @@
    1796354765000,
    "https://i.ytimg.com/vi/nIqVXJHJvIQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=nIqVXJHJvIQ"
+  ],
+  [
+   "youtube",
+   "rjjyqWNZpvU",
+   "【マイクラ風】INMU KINGを音符ブロックで再現してみた！【AI】#Shorts",
+   "おんぷくん",
+   6046,
+   66,
+   1793866225000,
+   "https://i.ytimg.com/vi/rjjyqWNZpvU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=rjjyqWNZpvU"
   ],
   [
    "youtube",
@@ -14461,17 +14746,6 @@
    1794100111000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47021178/47021178.8713105",
    "https://www.nicovideo.jp/watch/sm47021178"
-  ],
-  [
-   "youtube",
-   "rjjyqWNZpvU",
-   "【マイクラ風】INMU KINGを音符ブロックで再現してみた！【AI】#Shorts",
-   "おんぷくん",
-   5795,
-   66,
-   1793866225000,
-   "https://i.ytimg.com/vi/rjjyqWNZpvU/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=rjjyqWNZpvU"
   ],
   [
    "youtube",
@@ -14662,17 +14936,6 @@
   ],
   [
    "youtube",
-   "ko2WbOlIyCo",
-   "【MV】INMU KING / YAJU-MC　悠仁さまが「ラーメン二郎」で“コール”も食べきれずに残してしまい炎上Ver.　feat.佳子さま",
-   "かったん(｡•ㅅ•｡)ノ♡帝国",
-   5450,
-   57,
-   1797567838000,
-   "https://i.ytimg.com/vi/ko2WbOlIyCo/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ko2WbOlIyCo"
-  ],
-  [
-   "youtube",
    "GoS-zNf71QI",
    "【MV】INMU KING / YAJU-MC　仲町JP「ビジネスはそう甘くない」編集ビジネスの倒産を報告「ダメでした。勉強だね」Ver.　feat.とうあ",
    "かったん(｡•ㅅ•｡)ノ♡帝国",
@@ -14725,6 +14988,17 @@
    1796897383000,
    "https://i.ytimg.com/vi/6EeBr8PQMG0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=6EeBr8PQMG0"
+  ],
+  [
+   "youtube",
+   "MfeObJQ5DMs",
+   "VIVANTでINMU KING",
+   "SHU2013",
+   5295,
+   57,
+   1794043405000,
+   "https://i.ytimg.com/vi/MfeObJQ5DMs/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=MfeObJQ5DMs"
   ],
   [
    "niconico",
@@ -14824,17 +15098,6 @@
    1787072376000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46687139/46687139.78913046",
    "https://www.nicovideo.jp/watch/sm46687139"
-  ],
-  [
-   "youtube",
-   "MfeObJQ5DMs",
-   "VIVANTでINMU KING",
-   "シュウチャンネル kito",
-   5156,
-   55,
-   1794043405000,
-   "https://i.ytimg.com/vi/MfeObJQ5DMs/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=MfeObJQ5DMs"
   ],
   [
    "youtube",
@@ -15014,6 +15277,17 @@
    1796292000000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47116635/47116635.57684855",
    "https://www.nicovideo.jp/watch/sm47116635"
+  ],
+  [
+   "youtube",
+   "mXtBy_WsBIY",
+   "イ〇ムキング系YouTuberになります(?) #inmuking #インムキング #堀大輔 #アンパンマン #田所浩二",
+   "ミャウルとドラ12ダイス負けた芋ぶろ🤓",
+   4883,
+   54,
+   1797657345000,
+   "https://i.ytimg.com/vi/mXtBy_WsBIY/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=mXtBy_WsBIY"
   ],
   [
    "youtube",
@@ -15279,7 +15553,8 @@
    45,
    1796713538000,
    "https://i.ytimg.com/vi/UHK7KbGoOQE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=UHK7KbGoOQE"
+   "https://www.youtube.com/watch?v=UHK7KbGoOQE",
+   "gone"
   ],
   [
    "youtube",
@@ -15515,17 +15790,6 @@
   ],
   [
    "youtube",
-   "2zmvdRlKtH4",
-   "INMU KING×ナルトダンス #yaju  #野獣先輩 #inmuking #淫夢 #淫ﾐｭ #ナルトダンス",
-   "自由気ままにゆっくり実況",
-   4132,
-   67,
-   1797627608000,
-   "https://i.ytimg.com/vi/2zmvdRlKtH4/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=2zmvdRlKtH4"
-  ],
-  [
-   "youtube",
    "6E2Uc8ksVr8",
    "【悲報】INMU KINGまさかのYouTube運営から削除www#面白い #ネタ #おすすめ #shorts",
    "ああ",
@@ -15590,17 +15854,6 @@
    1796976011000,
    "https://i.ytimg.com/vi/u5KBTHajIPA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=u5KBTHajIPA"
-  ],
-  [
-   "youtube",
-   "gQkvPJaRTSI",
-   "地上波で小学生が披露したINMUKINGの映像がTVerで映像が消され差し替えられてしまったけど、これうまくいけば深夜番組行けるのではと考える猫ちゃん　#ねこ #教育",
-   "ふらむさん(flam san)",
-   3970,
-   57,
-   1796801428000,
-   "https://i.ytimg.com/vi/gQkvPJaRTSI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=gQkvPJaRTSI"
   ],
   [
    "youtube",
@@ -15690,6 +15943,17 @@
    1795502436000,
    "https://i.ytimg.com/vi/6Qgal7S0XF4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=6Qgal7S0XF4"
+  ],
+  [
+   "youtube",
+   "sMLlLyqW_Nw",
+   "INMU KING(スーファミ Ver.)",
+   "FAKE J-POP",
+   3806,
+   166,
+   1797584439000,
+   "https://i.ytimg.com/vi/sMLlLyqW_Nw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=sMLlLyqW_Nw"
   ],
   [
    "niconico",
@@ -15836,17 +16100,6 @@
   ],
   [
    "youtube",
-   "tvWBmbCzkyk",
-   "🔴を押してスピードアップ💨 #speed #effects #effect #inmuking #新宿",
-   "リズム🦋チャンネル",
-   3619,
-   225,
-   1797665434000,
-   "https://i.ytimg.com/vi/tvWBmbCzkyk/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=tvWBmbCzkyk"
-  ],
-  [
-   "youtube",
    "J4miPmld_co",
    "INMU KING×明治維新",
    "自遊工房",
@@ -15855,6 +16108,17 @@
    1794476170000,
    "https://i.ytimg.com/vi/J4miPmld_co/hqdefault.jpg",
    "https://www.youtube.com/watch?v=J4miPmld_co"
+  ],
+  [
+   "youtube",
+   "M_I30Cffc1I",
+   "【AI】INMU KING クリスマスエディション　Xmas Edition ",
+   "淫夢ニキ",
+   3601,
+   42,
+   1794038042000,
+   "https://i.ytimg.com/vi/M_I30Cffc1I/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=M_I30Cffc1I"
   ],
   [
    "youtube",
@@ -15877,6 +16141,17 @@
    1795767037000,
    "https://i.ytimg.com/vi/eQWsPl0XxHg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=eQWsPl0XxHg"
+  ],
+  [
+   "youtube",
+   "HkqEx58xsKw",
+   "インムキングいつまで流行るの🤣#インムキング #inmuking #りゅうすけ",
+   "りゅうすけroblox 【年内750人目標】",
+   3550,
+   18,
+   1797598114000,
+   "https://i.ytimg.com/vi/HkqEx58xsKw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=HkqEx58xsKw"
   ],
   [
    "youtube",
@@ -16533,17 +16808,6 @@
   ],
   [
    "youtube",
-   "HkqEx58xsKw",
-   "インムキングいつまで流行るの🤣#インムキング #inmuking #りゅうすけ",
-   "りゅうすけroblox 【年内700人目標】",
-   2828,
-   13,
-   1797598114000,
-   "https://i.ytimg.com/vi/HkqEx58xsKw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=HkqEx58xsKw"
-  ],
-  [
-   "youtube",
    "UDoVKlhtBXU",
    "【MV】INMU KING / YAJU-MC　あっすん経営のバーから反社に金が流れてた報道が話題に、林と反社の関係も噂されマネロン確定か？Ver.　feat.林尚弘",
    "かったん(｡•ㅅ•｡)ノ♡帝国",
@@ -16906,6 +17170,17 @@
    1796438483000,
    "https://i.ytimg.com/vi/C8eE_ldIGDg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=C8eE_ldIGDg"
+  ],
+  [
+   "youtube",
+   "Kt2lpccNItM",
+   "🔴を押してスピードアップ💨 #speed #effects #effect #inmuking #新宿",
+   "リズム🦋チャンネル",
+   2457,
+   362,
+   1797751809000,
+   "https://i.ytimg.com/vi/Kt2lpccNItM/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Kt2lpccNItM"
   ],
   [
    "youtube",
@@ -17331,6 +17606,17 @@
   ],
   [
    "youtube",
+   "fS3j0_OCJKk",
+   "INMU KING คืออะไร? โคตรดังแต่คนไทยยังไม่รู้จัก #shorts #inmuking #เรื่องเล่า",
+   "หลังเขาbois",
+   2160,
+   45,
+   1797570012000,
+   "https://i.ytimg.com/vi/fS3j0_OCJKk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=fS3j0_OCJKk"
+  ],
+  [
+   "youtube",
    "wTiXAfnXYeI",
    "世界的ピアニストが弾く「INMU KING」ピアノソロコンサート #piano #concert",
    "みほ（みみ）",
@@ -17519,17 +17805,6 @@
   ],
   [
    "youtube",
-   "Aa8Wd9gmnD0",
-   "【Full MV】KAISETSU KING｜ミライのレイマリ【INMU KING替え歌】",
-   "AI未来予測【ゆっくり解説】",
-   2063,
-   38,
-   1797454683000,
-   "https://i.ytimg.com/vi/Aa8Wd9gmnD0/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Aa8Wd9gmnD0"
-  ],
-  [
-   "youtube",
    "bvFX7IIXpxc",
    "#エヴァンゲリオン with #inmuking #ai動画",
    "みほ（みみ）",
@@ -17672,6 +17947,17 @@
    "https://www.youtube.com/watch?v=16xc67a6WcM"
   ],
   [
+   "youtube",
+   "iGaAz5zee0M",
+   "INMU KINGをめっちゃカメレオンで再現してみたww #インムキング #田所浩二 #めっちゃカメレオン",
+   "うすみん",
+   1965,
+   46,
+   1797737141000,
+   "https://i.ytimg.com/vi/iGaAz5zee0M/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=iGaAz5zee0M"
+  ],
+  [
    "niconico",
    "sm46693708",
    "INMUKINGヘイロー",
@@ -17739,6 +18025,50 @@
   ],
   [
    "youtube",
+   "xA-Q6FcywPc",
+   "チャッピーにINMU KINGドッキリしてみた！削除覚悟",
+   "Asisuna",
+   1941,
+   19,
+   1797540593000,
+   "https://i.ytimg.com/vi/xA-Q6FcywPc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=xA-Q6FcywPc"
+  ],
+  [
+   "youtube",
+   "zDqhqOOKomc",
+   "2026年一番流行ったドパ曲は？#曲 #inmuking #やりますねぇ #ドーパミン",
+   "りゅうすけroblox 【年内750人目標】",
+   1935,
+   10,
+   1795919003000,
+   "https://i.ytimg.com/vi/zDqhqOOKomc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=zDqhqOOKomc"
+  ],
+  [
+   "youtube",
+   "s-TGRIWA8o4",
+   "INMU KING / PS1移植版 #shorts #inmuking #野獣先輩",
+   "惨華",
+   1933,
+   53,
+   1796630426000,
+   "https://i.ytimg.com/vi/s-TGRIWA8o4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=s-TGRIWA8o4"
+  ],
+  [
+   "youtube",
+   "XmwhJui2TmY",
+   "INMU KING×Moskau #yaju  #野獣先輩 #inmuking #淫夢 #淫ﾐｭ #Moskau #モスクワ #モスクワへ行こう #もすかう",
+   "自由気ままにゆっくり実況",
+   1923,
+   19,
+   1797627604000,
+   "https://i.ytimg.com/vi/XmwhJui2TmY/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=XmwhJui2TmY"
+  ],
+  [
+   "youtube",
    "mgfZP0UKI14",
    "【ネットミーム】地上波でINMU KINGが放送される【淫夢キッズ】#shorts #ネットミーム #野獣先輩 #inmuking #田所浩二 #放送事故  #ネットの宝物 #114514 #キッズ",
    "anime × meme",
@@ -17762,17 +18092,6 @@
   ],
   [
    "youtube",
-   "sMLlLyqW_Nw",
-   "INMU KING(スーファミ Ver.)",
-   "FAKE J-POP",
-   1915,
-   73,
-   1797584439000,
-   "https://i.ytimg.com/vi/sMLlLyqW_Nw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=sMLlLyqW_Nw"
-  ],
-  [
-   "youtube",
    "_HJXxpwJTf4",
    "【PSO2NGS】NAVIGATOR DOLL ～運営の傀儡となった男～【INMU KING替え歌】",
    "あきれたAIアークス@登録者1000超えでフルMV作成予定",
@@ -17781,17 +18100,6 @@
    1796032810000,
    "https://i.ytimg.com/vi/_HJXxpwJTf4/hqdefault.jpg",
    "https://www.youtube.com/watch?v=_HJXxpwJTf4"
-  ],
-  [
-   "youtube",
-   "fS3j0_OCJKk",
-   "INMU KING คืออะไร? โคตรดังแต่คนไทยยังไม่รู้จัก #shorts #inmuking #เรื่องเล่า",
-   "หลังเขาbois",
-   1912,
-   40,
-   1797570012000,
-   "https://i.ytimg.com/vi/fS3j0_OCJKk/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=fS3j0_OCJKk"
   ],
   [
    "youtube",
@@ -17815,6 +18123,17 @@
    "https://i.ytimg.com/vi/plDOQ4dc0sI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=plDOQ4dc0sI",
    "gone"
+  ],
+  [
+   "youtube",
+   "aN1gWrZl4JI",
+   "【MV】INMU KING / 豊川祥子",
+   "smrt",
+   1890,
+   35,
+   1793539808000,
+   "https://i.ytimg.com/vi/aN1gWrZl4JI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=aN1gWrZl4JI"
   ],
   [
    "youtube",
@@ -17881,6 +18200,17 @@
    1795701600000,
    "https://i.ytimg.com/vi/rtTcbsGnB3k/hqdefault.jpg",
    "https://www.youtube.com/watch?v=rtTcbsGnB3k"
+  ],
+  [
+   "youtube",
+   "ftnmWYOg-Jg",
+   "お前やりますねぇスギ#shorts #堀大輔 #インムキング #inmuking #野獣先輩 #地理クイズ",
+   "ジメト",
+   1849,
+   24,
+   1797735617000,
+   "https://i.ytimg.com/vi/ftnmWYOg-Jg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ftnmWYOg-Jg"
   ],
   [
    "youtube",
@@ -17969,6 +18299,17 @@
    1795168895000,
    "https://i.ytimg.com/vi/q35HwdUrSvk/hqdefault.jpg",
    "https://www.youtube.com/watch?v=q35HwdUrSvk"
+  ],
+  [
+   "youtube",
+   "f4WrVmpMeII",
+   "INMU KING サル？踊り",
+   "さめず",
+   1799,
+   21,
+   1797593945000,
+   "https://i.ytimg.com/vi/f4WrVmpMeII/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=f4WrVmpMeII"
   ],
   [
    "youtube",
@@ -18096,6 +18437,17 @@
   ],
   [
    "youtube",
+   "dKpV4fMjhJ8",
+   "スキビディ図鑑埋め✨#roblox #inmuking #インムキング #よいしょー #skibiditoilet #stealabrainrot #ブレインロットを盗む #サリー #マエスケ",
+   "Mr.スポンジウス",
+   1748,
+   5,
+   1797687635000,
+   "https://i.ytimg.com/vi/dKpV4fMjhJ8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=dKpV4fMjhJ8"
+  ],
+  [
+   "youtube",
    "8vY5d2eEKjo",
    "脳がバグるINMU KING #inmuking #ミセス #野獣 #野獣先輩 #Short",
    "野菜生活",
@@ -18140,14 +18492,14 @@
   ],
   [
    "youtube",
-   "aN1gWrZl4JI",
-   "【MV】INMU KING / 豊川祥子",
-   "smrt",
-   1731,
-   31,
-   1793539808000,
-   "https://i.ytimg.com/vi/aN1gWrZl4JI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=aN1gWrZl4JI"
+   "sg2_uoQj46k",
+   "これはネタです#Shorts#shorts #マイクラ#INMUKING",
+   "トラックの持ち主",
+   1732,
+   26,
+   1797735638000,
+   "https://i.ytimg.com/vi/sg2_uoQj46k/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=sg2_uoQj46k"
   ],
   [
    "youtube",
@@ -18214,17 +18566,6 @@
    1796039429000,
    "https://i.ytimg.com/vi/iGDgvr4Ct9E/hqdefault.jpg",
    "https://www.youtube.com/watch?v=iGDgvr4Ct9E"
-  ],
-  [
-   "youtube",
-   "xA-Q6FcywPc",
-   "チャッピーにINMU KINGドッキリしてみた！削除覚悟",
-   "Asisuna",
-   1703,
-   15,
-   1797540593000,
-   "https://i.ytimg.com/vi/xA-Q6FcywPc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=xA-Q6FcywPc"
   ],
   [
    "youtube",
@@ -18314,17 +18655,6 @@
    1796296527000,
    "https://i.ytimg.com/vi/8HUdV11lVTU/hqdefault.jpg",
    "https://www.youtube.com/watch?v=8HUdV11lVTU"
-  ],
-  [
-   "youtube",
-   "zDqhqOOKomc",
-   "2026年一番流行ったドパ曲は？#曲 #inmuking #やりますねぇ #ドーパミン",
-   "りゅうすけroblox 【年内700人目標】",
-   1672,
-   8,
-   1795919003000,
-   "https://i.ytimg.com/vi/zDqhqOOKomc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=zDqhqOOKomc"
   ],
   [
    "youtube",
@@ -18559,6 +18889,17 @@
   ],
   [
    "youtube",
+   "aew66J6YzNo",
+   "マスオinmukingを歌ってしまう...",
+   "ゆっくりねるneru地理好き",
+   1590,
+   10,
+   1797640275000,
+   "https://i.ytimg.com/vi/aew66J6YzNo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=aew66J6YzNo"
+  ],
+  [
+   "youtube",
    "eD5cjWjVf5I",
    "まじでやばいかもこのキャラレア？ #にゃんこ大戦争 #inmuking",
    "日本一のドパガキを目指す男",
@@ -18644,17 +18985,6 @@
    1794564011000,
    "https://i.ytimg.com/vi/SkwOohWsC7I/hqdefault.jpg",
    "https://www.youtube.com/watch?v=SkwOohWsC7I"
-  ],
-  [
-   "youtube",
-   "s-TGRIWA8o4",
-   "INMU KING / PS1移植版 #shorts #inmuking #野獣先輩",
-   "惨華",
-   1573,
-   44,
-   1796630426000,
-   "https://i.ytimg.com/vi/s-TGRIWA8o4/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=s-TGRIWA8o4"
   ],
   [
    "youtube",
@@ -19234,17 +19564,6 @@
   ],
   [
    "youtube",
-   "XmwhJui2TmY",
-   "INMU KING×Moskau #yaju  #野獣先輩 #inmuking #淫夢 #淫ﾐｭ #Moskau #モスクワ #モスクワへ行こう #もすかう",
-   "自由気ままにゆっくり実況",
-   1450,
-   12,
-   1797627604000,
-   "https://i.ytimg.com/vi/XmwhJui2TmY/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=XmwhJui2TmY"
-  ],
-  [
-   "youtube",
    "PBUY-t7wAoc",
    "YouTube KING #shorts 【INMU KING替え歌】Youtubeユーザー舐め過ぎ! #810 #野獣 #野獣先輩 #inmuking #インムキング",
    "なんとかなれーッ!-ハチワレch",
@@ -19378,6 +19697,17 @@
   ],
   [
    "youtube",
+   "pkZ34Ckhmj0",
+   "comment KING（コメント荒らし×INMUKING）",
+   "209系が好きな人",
+   1439,
+   8,
+   1795966449000,
+   "https://i.ytimg.com/vi/pkZ34Ckhmj0/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=pkZ34Ckhmj0"
+  ],
+  [
+   "youtube",
    "yUEL0N-2sV8",
    "【INMU KING】ギター弾き語りカバー【歌ってみた】",
    "Takumaru guitar",
@@ -19507,6 +19837,17 @@
    1796469472000,
    "https://i.ytimg.com/vi/nDpr9ZIPfl0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=nDpr9ZIPfl0"
+  ],
+  [
+   "youtube",
+   "QDXrQ-oBp_E",
+   "北朝鮮にまでinmu kingが🫠",
+   "編集強化中のbot",
+   1429,
+   11,
+   1797581496000,
+   "https://i.ytimg.com/vi/QDXrQ-oBp_E/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=QDXrQ-oBp_E"
   ],
   [
    "youtube",
@@ -19686,6 +20027,17 @@
   ],
   [
    "youtube",
+   "LzOE5DVlLj8",
+   "INMU KINGにウソをつかないで",
+   "nooper39",
+   1410,
+   38,
+   1794095829000,
+   "https://i.ytimg.com/vi/LzOE5DVlLj8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=LzOE5DVlLj8"
+  ],
+  [
+   "youtube",
    "S7JRuWPDPj8",
    "友達にINMU KINGの歌詞ドッキリした結果…",
    "唐揚ゑ",
@@ -19707,17 +20059,6 @@
    "https://i.ytimg.com/vi/tZFGfgv-Atg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=tZFGfgv-Atg",
    "gone"
-  ],
-  [
-   "youtube",
-   "pkZ34Ckhmj0",
-   "comment KING（コメント荒らし×INMUKING）",
-   "209系が好きな人",
-   1404,
-   8,
-   1795966449000,
-   "https://i.ytimg.com/vi/pkZ34Ckhmj0/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=pkZ34Ckhmj0"
   ],
   [
    "youtube",
@@ -19806,6 +20147,17 @@
    1794657830000,
    "https://i.ytimg.com/vi/jGVKe0CKdiY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jGVKe0CKdiY"
+  ],
+  [
+   "youtube",
+   "WdepWm2OAyQ",
+   "INMUKINGで草ww #ばずれ #inmuking  #野獣先輩",
+   "謎の動画を出す人間",
+   1390,
+   8,
+   1796032619000,
+   "https://i.ytimg.com/vi/WdepWm2OAyQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=WdepWm2OAyQ"
   ],
   [
    "youtube",
@@ -19953,6 +20305,17 @@
   ],
   [
    "youtube",
+   "qlWoETr5fSc",
+   "待つ奴。#shorts #short #shortvideo #supercell #brawlstars #brawl #gay #inmuking",
+   "夏晴-Šhiłýñ",
+   1378,
+   8,
+   1796031367000,
+   "https://i.ytimg.com/vi/qlWoETr5fSc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=qlWoETr5fSc"
+  ],
+  [
+   "youtube",
    "gDyHUBGVyvY",
    "【MVデモ版できた】👑YOSHI KING👑屋上ダンス【INMU KINGアレンジ／青春アニソンJロック／男の子デュエット】 [OG Hikaru] [TSHD]",
    "ねこかぶりハニーVNチャンネル【幼馴染ショートアニメ】",
@@ -19961,17 +20324,6 @@
    1794970815000,
    "https://i.ytimg.com/vi/gDyHUBGVyvY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=gDyHUBGVyvY"
-  ],
-  [
-   "youtube",
-   "WdepWm2OAyQ",
-   "INMUKINGで草ww #ばずれ #inmuking  #野獣先輩",
-   "謎の動画を出す人間",
-   1376,
-   8,
-   1796032619000,
-   "https://i.ytimg.com/vi/WdepWm2OAyQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=WdepWm2OAyQ"
   ],
   [
    "youtube",
@@ -20030,17 +20382,6 @@
   ],
   [
    "youtube",
-   "qlWoETr5fSc",
-   "待つ奴。#shorts #short #shortvideo #supercell #brawlstars #brawl #gay #inmuking",
-   "夏晴-Šhiłýñ",
-   1366,
-   8,
-   1796031367000,
-   "https://i.ytimg.com/vi/qlWoETr5fSc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=qlWoETr5fSc"
-  ],
-  [
-   "youtube",
    "xFc2GH3xvOg",
    "PERFECT INMU　#inmuking　＃パーフェクトヒューマン",
    "パナママン",
@@ -20075,17 +20416,6 @@
   ],
   [
    "youtube",
-   "f4WrVmpMeII",
-   "INMU KING サル？踊り",
-   "さめず",
-   1362,
-   17,
-   1797593945000,
-   "https://i.ytimg.com/vi/f4WrVmpMeII/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=f4WrVmpMeII"
-  ],
-  [
-   "youtube",
    "Trw9tagJy7U",
    "【ショート】IKZO KING【INMU KING】【IKZO】",
    "ぷりんラボ",
@@ -20094,17 +20424,6 @@
    1796549426000,
    "https://i.ytimg.com/vi/Trw9tagJy7U/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Trw9tagJy7U"
-  ],
-  [
-   "youtube",
-   "LzOE5DVlLj8",
-   "INMU KINGにウソをつかないで",
-   "nooper39",
-   1361,
-   38,
-   1794095829000,
-   "https://i.ytimg.com/vi/LzOE5DVlLj8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=LzOE5DVlLj8"
   ],
   [
    "youtube",
@@ -20149,6 +20468,17 @@
    1795705121000,
    "https://i.ytimg.com/vi/kIMmKjqN9sg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=kIMmKjqN9sg"
+  ],
+  [
+   "youtube",
+   "NedGH193GI8",
+   "【悲報】INMUKING、反戦運動に使用されてしまう… #おもしろ #政治 #話題",
+   "とある家庭の自宅警備員",
+   1356,
+   58,
+   1797750031000,
+   "https://i.ytimg.com/vi/NedGH193GI8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=NedGH193GI8"
   ],
   [
    "youtube",
@@ -20230,14 +20560,14 @@
   ],
   [
    "youtube",
-   "aew66J6YzNo",
-   "マスオinmukingを歌ってしまう...",
-   "ゆっくりねるneru地理好き",
-   1350,
-   8,
-   1797640275000,
-   "https://i.ytimg.com/vi/aew66J6YzNo/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=aew66J6YzNo"
+   "wBwVNhoUP_Y",
+   "INMUKING×めざせモスクワ(Moskau)",
+   "爬虫類YouTuber引退しました",
+   1349,
+   6,
+   1796177896000,
+   "https://i.ytimg.com/vi/wBwVNhoUP_Y/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=wBwVNhoUP_Y"
   ],
   [
    "youtube",
@@ -20473,14 +20803,14 @@
   ],
   [
    "youtube",
-   "mXtBy_WsBIY",
-   "イ〇ムキング系YouTuberになります(?) #inmuking #インムキング #堀大輔 #アンパンマン #田所浩二",
-   "ミャウルとドラ12ダイス負けた芋ぶろ🤓",
-   1330,
-   16,
-   1797657345000,
-   "https://i.ytimg.com/vi/mXtBy_WsBIY/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=mXtBy_WsBIY"
+   "M3OBOFdQXY4",
+   "ビビッターで神プレイをしてしまう #神 #神プレイ #inmuking #野獣先輩 #野獣 #フォンク #shorts #2026short #かっこいい #ビビッター #奇跡 #すごい",
+   "たらこ太郎",
+   1331,
+   0,
+   1794128859000,
+   "https://i.ytimg.com/vi/M3OBOFdQXY4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=M3OBOFdQXY4"
   ],
   [
    "youtube",
@@ -20514,17 +20844,6 @@
    1795305606000,
    "https://i.ytimg.com/vi/pDX8j1v62v0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=pDX8j1v62v0"
-  ],
-  [
-   "youtube",
-   "M3OBOFdQXY4",
-   "ビビッターで神プレイをしてしまう #神 #神プレイ #inmuking #野獣先輩 #野獣 #フォンク #shorts #2026short #かっこいい #ビビッター #奇跡 #すごい",
-   "たらこ太郎",
-   1328,
-   0,
-   1794128859000,
-   "https://i.ytimg.com/vi/M3OBOFdQXY4/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=M3OBOFdQXY4"
   ],
   [
    "youtube",
@@ -20593,17 +20912,6 @@
    1795004573000,
    "https://i.ytimg.com/vi/L0KzPjd3k_w/hqdefault.jpg",
    "https://www.youtube.com/watch?v=L0KzPjd3k_w"
-  ],
-  [
-   "youtube",
-   "wBwVNhoUP_Y",
-   "INMUKING×めざせモスクワ(Moskau)",
-   "爬虫類YouTuber引退しました",
-   1320,
-   6,
-   1796177896000,
-   "https://i.ytimg.com/vi/wBwVNhoUP_Y/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=wBwVNhoUP_Y"
   ],
   [
    "youtube",
@@ -20762,6 +21070,17 @@
   ],
   [
    "youtube",
+   "qLrTZok9oNo",
+   "🎶  INMUKING 🎸",
+   "u3danchou Guitar TAB",
+   1307,
+   5,
+   1794816002000,
+   "https://i.ytimg.com/vi/qLrTZok9oNo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=qLrTZok9oNo"
+  ],
+  [
+   "youtube",
    "t-OK_81iRAw",
    "【INMU KING】オリパ職人Ver 2#オンラインオリパ #dopa#オリパワン#ai",
    "【公認】オリパ職人切り抜きch",
@@ -20847,6 +21166,17 @@
    1797499183000,
    "https://i.ytimg.com/vi/4B_zqmfx4to/hqdefault.jpg",
    "https://www.youtube.com/watch?v=4B_zqmfx4to"
+  ],
+  [
+   "youtube",
+   "LN_6IxphQNA",
+   "INMU KINGの被害者 #inmuking #shorts #野獣先輩",
+   "社畜のショート動画【芸能人、YouTuber、アニメ色々】",
+   1296,
+   16,
+   1797758975000,
+   "https://i.ytimg.com/vi/LN_6IxphQNA/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=LN_6IxphQNA"
   ],
   [
    "youtube",
@@ -20957,17 +21287,6 @@
    1796036408000,
    "https://i.ytimg.com/vi/gh7AWL-thhs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=gh7AWL-thhs"
-  ],
-  [
-   "youtube",
-   "qLrTZok9oNo",
-   "🎶  INMUKING 🎸",
-   "u3danchou Guitar TAB",
-   1275,
-   5,
-   1794816002000,
-   "https://i.ytimg.com/vi/qLrTZok9oNo/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=qLrTZok9oNo"
   ],
   [
    "youtube",
@@ -21123,6 +21442,17 @@
    1795899625000,
    "https://i.ytimg.com/vi/W62zdc865oc/hqdefault.jpg",
    "https://www.youtube.com/watch?v=W62zdc865oc"
+  ],
+  [
+   "youtube",
+   "i30XRw2R694",
+   "INMU KING（キオクシア/半導体SOX/日経平均株価）サビまとめVer",
+   "ぱぴ株デイトレード",
+   1262,
+   47,
+   1797678069000,
+   "https://i.ytimg.com/vi/i30XRw2R694/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=i30XRw2R694"
   ],
   [
    "youtube",
@@ -21357,17 +21687,6 @@
    1795965567000,
    "https://i.ytimg.com/vi/1Pr1Mqow1jo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=1Pr1Mqow1jo"
-  ],
-  [
-   "youtube",
-   "M_I30Cffc1I",
-   "【AI】INMU KING クリスマスエディション　Xmas Edition ",
-   "淫夢ニキ",
-   1238,
-   21,
-   1794038042000,
-   "https://i.ytimg.com/vi/M_I30Cffc1I/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=M_I30Cffc1I"
   ],
   [
    "youtube",
@@ -21739,6 +22058,17 @@
   ],
   [
    "youtube",
+   "MmYgYDedgOI",
+   "なんかTikTokで投稿した奴 #野獣先輩 #野獣の日 #inmuking #神曲 #野獣 #野獣先輩ダンス",
+   "野球好き2代目",
+   1205,
+   9,
+   1794815744000,
+   "https://i.ytimg.com/vi/MmYgYDedgOI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=MmYgYDedgOI"
+  ],
+  [
+   "youtube",
    "Q6Si6Iy06Nw",
    "お前ヒカキンパクりすぎ#インムキング#inmuking",
    "まだ助かるマダガスカル",
@@ -21814,6 +22144,17 @@
    1795335483000,
    "https://i.ytimg.com/vi/VataKMhqatE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=VataKMhqatE"
+  ],
+  [
+   "youtube",
+   "szpRwDXIiQg",
+   "INMUKING修正版出たの嬉しい！",
+   "道端のチキンくん",
+   1199,
+   4,
+   1797729128000,
+   "https://i.ytimg.com/vi/szpRwDXIiQg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=szpRwDXIiQg"
   ],
   [
    "youtube",
@@ -22076,17 +22417,6 @@
   ],
   [
    "youtube",
-   "QDXrQ-oBp_E",
-   "北朝鮮にまでinmu kingが🫠",
-   "編集強化中のbot",
-   1179,
-   10,
-   1797581496000,
-   "https://i.ytimg.com/vi/QDXrQ-oBp_E/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=QDXrQ-oBp_E"
-  ],
-  [
-   "youtube",
    "IveaeiUXk2s",
    "INMU KING",
    "身勝手の極意悟空",
@@ -22139,6 +22469,17 @@
    1797250462000,
    "https://i.ytimg.com/vi/dEENP-Bpjus/hqdefault.jpg",
    "https://www.youtube.com/watch?v=dEENP-Bpjus"
+  ],
+  [
+   "youtube",
+   "81dIvZ3GGaU",
+   "毒ウサギ(Suica B案)の好きなこと　INMU KING #inmuking #野獣先輩 #jr東日本",
+   "社会不適合者カツ15【Non-conformist Katsuhiko】",
+   1172,
+   2,
+   1797597678000,
+   "https://i.ytimg.com/vi/81dIvZ3GGaU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=81dIvZ3GGaU"
   ],
   [
    "youtube",
@@ -22264,17 +22605,6 @@
   ],
   [
    "youtube",
-   "MmYgYDedgOI",
-   "なんかTikTokで投稿した奴 #野獣先輩 #野獣の日 #inmuking #神曲 #野獣 #野獣先輩ダンス",
-   "野球好き2代目",
-   1162,
-   8,
-   1794815744000,
-   "https://i.ytimg.com/vi/MmYgYDedgOI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=MmYgYDedgOI"
-  ],
-  [
-   "youtube",
    "ZeYn2pSw7kk",
    "学校でINMU KINGが流れた話（ガチ） #淫夢 #AI淫夢 #学校 #野獣先輩 #れいくん大ファン #事件",
    "れいくん大ファン　公認",
@@ -22289,7 +22619,7 @@
    "hFdt12bf4qQ",
    "自分自身で考えたINMU KING 林家たい平さんバージョン",
    "慶慶TV",
-   1160,
+   1161,
    2,
    1796087643000,
    "https://i.ytimg.com/vi/hFdt12bf4qQ/hqdefault.jpg",
@@ -22485,6 +22815,17 @@
   ],
   [
    "youtube",
+   "fpeFhxMS9iY",
+   "練習をしてないINMUKING",
+   "ねこぬーぶ",
+   1145,
+   3,
+   1797737829000,
+   "https://i.ytimg.com/vi/fpeFhxMS9iY/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=fpeFhxMS9iY"
+  ],
+  [
+   "youtube",
    "QDRBCx8flRU",
    "ついに、ロブロにINMU KINGのエモートがあったぞ！#ロブロックス",
    "V3f6",
@@ -22665,6 +23006,17 @@
    "gone"
   ],
   [
+   "youtube",
+   "3BHGcwGZ38A",
+   "INMU KING/YAJU-MC",
+   "天堂家族",
+   1129,
+   5,
+   1797735636000,
+   "https://i.ytimg.com/vi/3BHGcwGZ38A/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=3BHGcwGZ38A"
+  ],
+  [
    "niconico",
    "sm47017468",
    "永久保存版 INMU KING (枢軸国）",
@@ -22820,6 +23172,17 @@
   ],
   [
    "youtube",
+   "vikQh0urUsU",
+   "ドラえもんがINMU KINGを歌ってくれました　#shorts  #inmuking   #ドラえもん",
+   "Syo Kawasaki / 川崎",
+   1107,
+   5,
+   1797734481000,
+   "https://i.ytimg.com/vi/vikQh0urUsU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=vikQh0urUsU"
+  ],
+  [
+   "youtube",
    "I_Pw8vwmGp4",
    "下手と言われたのでINMU KING頑張るそうです。。。#ダンス#田所浩二#トレーニング",
    "ジャックのドン底TV 【自由研究】クロちゃんネル",
@@ -22884,17 +23247,6 @@
    "https://i.ytimg.com/vi/jXjtQZr9aeQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jXjtQZr9aeQ",
    "gone"
-  ],
-  [
-   "youtube",
-   "81dIvZ3GGaU",
-   "毒ウサギ(Suica B案)の好きなこと　INMU KING #inmuking #野獣先輩 #jr東日本",
-   "社会不適合者カツ15【Non-conformist Katsuhiko】",
-   1101,
-   2,
-   1797597678000,
-   "https://i.ytimg.com/vi/81dIvZ3GGaU/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=81dIvZ3GGaU"
   ],
   [
    "youtube",
@@ -23408,6 +23760,28 @@
   ],
   [
    "youtube",
+   "WtGFRnOLCV4",
+   "投稿遅れてすみません#inmuking #野獣先輩 #イーフト #ゴラッソ #サッカー #shorts #shortvideo #short",
+   "SHARIMOCHI(シャリもち)",
+   1031,
+   5,
+   1795918590000,
+   "https://i.ytimg.com/vi/WtGFRnOLCV4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=WtGFRnOLCV4"
+  ],
+  [
+   "youtube",
+   "fvOlQqYIkyo",
+   "inmuking踊ってみた。 #inmuking #shorts",
+   "ミックーズ【ノマクエTV】",
+   1031,
+   6,
+   1797649206000,
+   "https://i.ytimg.com/vi/fvOlQqYIkyo/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=fvOlQqYIkyo"
+  ],
+  [
+   "youtube",
    "P_pFrZXlH5Y",
    "シルエット⁉︎ INMU KING?踊ってみたw  #youtubeshorts #youtube #踊ってみた #実写 #毎日投稿 #野獣先輩 #野獣先輩ダンス #初動画 #初投稿 #やりますねぇ",
    "ねこさんr",
@@ -23454,6 +23828,17 @@
   ],
   [
    "youtube",
+   "ZqtE3SH-wXA",
+   "投稿 | 1 [INMU KING]",
+   "洋楽•Phonk紹介",
+   1023,
+   10,
+   1796621921000,
+   "https://i.ytimg.com/vi/ZqtE3SH-wXA/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=ZqtE3SH-wXA"
+  ],
+  [
+   "youtube",
    "tu32BOclDDQ",
    "inmu king skull edit",
    "edgar football",
@@ -23484,6 +23869,17 @@
    1793878091000,
    "https://i.ytimg.com/vi/InyFjMkVtlQ/hqdefault.jpg",
    "https://www.youtube.com/watch?v=InyFjMkVtlQ"
+  ],
+  [
+   "youtube",
+   "RcWPbkVUS9A",
+   "INMU KING (山下ダイキングパーク×紅白歌合戦)#shorts #ai #チャンネル登録お願いします #おすすめ #tiktok #おもしろ #バズれ #急上昇 #ダンス #紅白歌合戦",
+   "YAMASHITADAIKINGPARK-山下ダイキングパーク",
+   1013,
+   6,
+   1797665420000,
+   "https://i.ytimg.com/vi/RcWPbkVUS9A/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=RcWPbkVUS9A"
   ],
   [
    "youtube",
@@ -23575,6 +23971,17 @@
   ],
   [
    "youtube",
+   "Mfx8nkZBBKw",
+   "#歌ってみた #cool #cat #inmuking #funny #good #memes #edits #nobatidao #cute #youtube",
+   "lo1play",
+   1005,
+   7,
+   1794626205000,
+   "https://i.ytimg.com/vi/Mfx8nkZBBKw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Mfx8nkZBBKw"
+  ],
+  [
+   "youtube",
    "-anQbWAAb0U",
    "inmu king 志村三味線たけしタップ　#コメディー#anime#AI作詞 #AI音楽 #オリジナル曲 #リリックビデオ#ミュージックビデオ#short",
    "mix juce ミックスジュース",
@@ -23655,6 +24062,17 @@
   ],
   [
    "youtube",
+   "9KOKrmvh1rs",
+   "INMU KING、最近テレビでも問題に？11〜12月の最新動向 #shorts",
+   "ゆね先生の雑学部",
+   995,
+   4,
+   1797717607000,
+   "https://i.ytimg.com/vi/9KOKrmvh1rs/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=9KOKrmvh1rs"
+  ],
+  [
+   "youtube",
    "a6f7gztYO1g",
    "クッキーはinmu kingを歌えるかな？",
    "リゲルボール ",
@@ -23674,6 +24092,17 @@
    1797514188000,
    "https://i.ytimg.com/vi/Mjs1hiGtHrE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=Mjs1hiGtHrE"
+  ],
+  [
+   "youtube",
+   "qR4S0-qyrig",
+   "友達とバーベキュー❗️✨️楽しすぎ🤩🤩 #inmuking",
+   "モンクモード田所",
+   986,
+   12,
+   1794722367000,
+   "https://i.ytimg.com/vi/qR4S0-qyrig/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=qR4S0-qyrig"
   ],
   [
    "youtube",
@@ -23721,6 +24150,17 @@
   ],
   [
    "youtube",
+   "YZ86wtNu4nE",
+   "【MV】INMU KING/有名な淫夢メンバー全員歌唱(音MAD)#音mad #野獣先輩",
+   "ニートの部屋",
+   977,
+   13,
+   1795043848000,
+   "https://i.ytimg.com/vi/YZ86wtNu4nE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YZ86wtNu4nE"
+  ],
+  [
+   "youtube",
    "kV4e2TOcD0E",
    "INMU KINGを聴いた感想と指摘をしました",
    "オプリーズ放送",
@@ -23732,17 +24172,6 @@
   ],
   [
    "youtube",
-   "Mfx8nkZBBKw",
-   "#歌ってみた #cool #cat #inmuking #funny #good #memes #edits #nobatidao #cute #youtube",
-   "lo1play",
-   971,
-   6,
-   1794626205000,
-   "https://i.ytimg.com/vi/Mfx8nkZBBKw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Mfx8nkZBBKw"
-  ],
-  [
-   "youtube",
    "KK88i-VDcbo",
    "真夜中にこういうことありますよね スギィ#あるある #inmuking #shorts",
    "ナイスピエロの休日",
@@ -23751,17 +24180,6 @@
    1797430128000,
    "https://i.ytimg.com/vi/KK88i-VDcbo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=KK88i-VDcbo"
-  ],
-  [
-   "youtube",
-   "WtGFRnOLCV4",
-   "投稿遅れてすみません#inmuking #野獣先輩 #イーフト #ゴラッソ #サッカー #shorts #shortvideo #short",
-   "SHARIMOCHI(シャリもち)",
-   969,
-   4,
-   1795918590000,
-   "https://i.ytimg.com/vi/WtGFRnOLCV4/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=WtGFRnOLCV4"
   ],
   [
    "youtube",
@@ -23842,17 +24260,6 @@
   ],
   [
    "youtube",
-   "fvOlQqYIkyo",
-   "inmuking踊ってみた。 #inmuking #shorts",
-   "ミックーズ【ノマクエTV】",
-   944,
-   6,
-   1797649206000,
-   "https://i.ytimg.com/vi/fvOlQqYIkyo/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=fvOlQqYIkyo"
-  ],
-  [
-   "youtube",
    "yHuyv6P0_E8",
    "最後まで見て　#INMUKING #歌詞動画",
    "イレブン",
@@ -23920,17 +24327,6 @@
   ],
   [
    "youtube",
-   "D70w63ifANs",
-   "\"INMU KING\"をかっこよくしてみたwwwww#おもしろ動画 #オペラ #流行り #INMUKING#ネタ",
-   "LIBERTY-リバティー🗽 6890",
-   936,
-   14,
-   1797639991000,
-   "https://i.ytimg.com/vi/D70w63ifANs/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=D70w63ifANs"
-  ],
-  [
-   "youtube",
    "6oAr0mM3TR8",
    "登録シロ！(???) #shorts #inmuking",
    "かいそくとっきゅー",
@@ -23961,6 +24357,17 @@
    1795595717000,
    "https://i.ytimg.com/vi/0kKZkr9IAOY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=0kKZkr9IAOY"
+  ],
+  [
+   "youtube",
+   "KvAfLgUs6rE",
+   "お前やりすぎだろダテ！伊達政宗！ #INMUKING #インムキング #shorts #伊達政宗 #歴史替え歌 #戦国時代",
+   "歴史うた絵巻",
+   929,
+   7,
+   1797672614000,
+   "https://i.ytimg.com/vi/KvAfLgUs6rE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=KvAfLgUs6rE"
   ],
   [
    "youtube",
@@ -24397,17 +24804,6 @@
   ],
   [
    "youtube",
-   "ZqtE3SH-wXA",
-   "投稿 | 1 [INMU KING]",
-   "洋楽•Phonk紹介",
-   850,
-   10,
-   1796621921000,
-   "https://i.ytimg.com/vi/ZqtE3SH-wXA/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=ZqtE3SH-wXA"
-  ],
-  [
-   "youtube",
    "o6nG_cc8f38",
    "Soviet Dictator ～お前 疑いスギ～ スターリン INMU KING【黒歴史編】  #inmuking   #ai",
    "抜け忍",
@@ -24452,6 +24848,17 @@
   ],
   [
    "youtube",
+   "YY6UzwHEPxU",
+   "バズった曲笑#野獣先輩 # #人気になりたい #チャンネル登録お願いします #inmuking",
+   "チャンネル登録一万人目標",
+   840,
+   7,
+   1797758851000,
+   "https://i.ytimg.com/vi/YY6UzwHEPxU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=YY6UzwHEPxU"
+  ],
+  [
+   "youtube",
    "QsA06JB0cjk",
    "結婚式余興でINMUKING流した結果会場の空気が",
    "114,514 Coin Official",
@@ -24482,6 +24889,17 @@
    1796821221000,
    "https://i.ytimg.com/vi/8lh_RHiudjg/hqdefault.jpg",
    "https://www.youtube.com/watch?v=8lh_RHiudjg"
+  ],
+  [
+   "youtube",
+   "R8UcLSTs4RQ",
+   "たどころこうじあうら（？） #roblox #自作編集 #ロブロックス #brawlstars #inmuking #田所浩二",
+   "みるくりーむ",
+   830,
+   8,
+   1797642508000,
+   "https://i.ytimg.com/vi/R8UcLSTs4RQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=R8UcLSTs4RQ"
   ],
   [
    "youtube",
@@ -24516,6 +24934,28 @@
    "https://i.ytimg.com/vi/j-KxtJIQ2p0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=j-KxtJIQ2p0",
    "gone"
+  ],
+  [
+   "youtube",
+   "5GIhNwCuqUU",
+   "黒歴史 #INMU KING #しくふぁみ",
+   "あゆん",
+   821,
+   9,
+   1797750028000,
+   "https://i.ytimg.com/vi/5GIhNwCuqUU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=5GIhNwCuqUU"
+  ],
+  [
+   "youtube",
+   "xM_1OYfkO20",
+   "INMU KING 口笛 #shorts",
+   "100nink (年内登録者500人目標)",
+   820,
+   4,
+   1797752137000,
+   "https://i.ytimg.com/vi/xM_1OYfkO20/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=xM_1OYfkO20"
   ],
   [
    "youtube",
@@ -24642,17 +25082,6 @@
   ],
   [
    "youtube",
-   "R8UcLSTs4RQ",
-   "たどころこうじあうら（？） #roblox #自作編集 #ロブロックス #brawlstars #inmuking #田所浩二",
-   "みるくりーむ",
-   801,
-   7,
-   1797642508000,
-   "https://i.ytimg.com/vi/R8UcLSTs4RQ/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=R8UcLSTs4RQ"
-  ],
-  [
-   "youtube",
    "N6hQ-57hYs4",
    "「AIみたいなひろゆき」が唐突にINMU KINGを熱唱、中身はまさかの人間だったww",
    "バズ探訪",
@@ -24727,6 +25156,17 @@
    1797051914000,
    "https://i.ytimg.com/vi/oH3C2U85q-o/hqdefault.jpg",
    "https://www.youtube.com/watch?v=oH3C2U85q-o"
+  ],
+  [
+   "youtube",
+   "kZ8-WrYSbvE",
+   "【神MAD】原形崩壊！？原神×INMUKINGの3番がカオスすぎる【原神】",
+   "AngelLifeを堪能する紳士【未来の英雄】",
+   783,
+   2,
+   1796720426000,
+   "https://i.ytimg.com/vi/kZ8-WrYSbvE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=kZ8-WrYSbvE"
   ],
   [
    "niconico",
@@ -24906,6 +25346,28 @@
   ],
   [
    "youtube",
+   "7Yh0wO4joM8",
+   "【艦これ】INMU KING -金剛ver- KAISOU KING【NEUTRINO】【野獣先輩】#shorts",
+   "金剛ヤドカリ【艦娘実況】",
+   742,
+   12,
+   1797737998000,
+   "https://i.ytimg.com/vi/7Yh0wO4joM8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=7Yh0wO4joM8"
+  ],
+  [
+   "youtube",
+   "E8DA3ZdYqRE",
+   "INMU KING – Marble Music Cover | YAJU-MC",
+   "Marble Notes",
+   741,
+   4,
+   1797729428000,
+   "https://i.ytimg.com/vi/E8DA3ZdYqRE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=E8DA3ZdYqRE"
+  ],
+  [
+   "youtube",
    "Op7xgT9B_Fg",
    "Abemaで「INMU KING」の説明を３０分行われ、子供のいる親たちに補足をしてしまう猫ちゃん　#ねこ #教育",
    "ふらむさん(flam san)",
@@ -24939,6 +25401,17 @@
   ],
   [
    "youtube",
+   "o6AfAkuzWzk",
+   "ひろゆきがINMU KINGを歌いました　#shorts  #inmuking #ひろゆき",
+   "Syo Kawasaki / 川崎",
+   718,
+   4,
+   1797748684000,
+   "https://i.ytimg.com/vi/o6AfAkuzWzk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=o6AfAkuzWzk"
+  ],
+  [
+   "youtube",
    "EzUreItGtgI",
    "#エヴァンゲリオン #ai動画 #inmuking #experiment",
    "みほ（みみ）",
@@ -24947,6 +25420,17 @@
    1794979081000,
    "https://i.ytimg.com/vi/EzUreItGtgI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=EzUreItGtgI"
+  ],
+  [
+   "youtube",
+   "FHTrOB-GyoE",
+   "#roblox InmuKINGインムキングサビお前やりますね～すぎ #ロブロックス #すごい",
+   "funk-123",
+   716,
+   3,
+   1797757144000,
+   "https://i.ytimg.com/vi/FHTrOB-GyoE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=FHTrOB-GyoE"
   ],
   [
    "youtube",
@@ -25058,17 +25542,6 @@
    1797515726000,
    "https://i.ytimg.com/vi/YKDKzHFxP7c/hqdefault.jpg",
    "https://www.youtube.com/watch?v=YKDKzHFxP7c"
-  ],
-  [
-   "youtube",
-   "qR4S0-qyrig",
-   "友達とバーベキュー❗️✨️楽しすぎ🤩🤩 #inmuking",
-   "モンクモード田所",
-   695,
-   11,
-   1794722367000,
-   "https://i.ytimg.com/vi/qR4S0-qyrig/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=qR4S0-qyrig"
   ],
   [
    "youtube",
@@ -25371,17 +25844,6 @@
    1793703432000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47003787/47003787.91552228",
    "https://www.nicovideo.jp/watch/ss47003787"
-  ],
-  [
-   "youtube",
-   "kZ8-WrYSbvE",
-   "【神MAD】原形崩壊！？原神×INMUKINGの3番がカオスすぎる【原神】",
-   "AngelLifeを堪能する紳士【未来の英雄】",
-   622,
-   0,
-   1796720426000,
-   "https://i.ytimg.com/vi/kZ8-WrYSbvE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=kZ8-WrYSbvE"
   ],
   [
    "youtube",
@@ -25706,17 +26168,6 @@
   ],
   [
    "youtube",
-   "RcWPbkVUS9A",
-   "INMU KING (山下ダイキングパーク×紅白歌合戦)#shorts #ai #チャンネル登録お願いします #おすすめ #tiktok #おもしろ #バズれ #急上昇 #ダンス #紅白歌合戦",
-   "YAMASHITADAIKINGPARK-山下ダイキングパーク",
-   549,
-   3,
-   1797665420000,
-   "https://i.ytimg.com/vi/RcWPbkVUS9A/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=RcWPbkVUS9A"
-  ],
-  [
-   "youtube",
    "WGz6rZMKfBE",
    "野獣先輩謎の〇〇説４選　特に最後がヤバい　#野獣先輩 #野獣 #野獣の日 #ai #aivideo #野獣先輩新曲 #inmuking",
    "YAJU-THE-SONG",
@@ -25962,17 +26413,6 @@
   ],
   [
    "youtube",
-   "YZ86wtNu4nE",
-   "【MV】INMU KING/有名な淫夢メンバー全員歌唱(音MAD)#音mad #野獣先輩",
-   "ニートの部屋",
-   505,
-   10,
-   1795043848000,
-   "https://i.ytimg.com/vi/YZ86wtNu4nE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=YZ86wtNu4nE"
-  ],
-  [
-   "youtube",
    "CL1nKQ7YgPY",
    "これだけでわかった人やりますねスギィ！#野獣先輩 #inmuking",
    "なべのふた",
@@ -26014,6 +26454,17 @@
    1796884030000,
    "https://i.ytimg.com/vi/tWtdWmsFvW0/hqdefault.jpg",
    "https://www.youtube.com/watch?v=tWtdWmsFvW0"
+  ],
+  [
+   "youtube",
+   "tWGRXWID0CI",
+   "INMU KING（インムキング）をピアノで弾いてみよう！｜ピアノチュートリアル",
+   "天国にいった小笠原てまりHeaven Piano",
+   496,
+   4,
+   1795963511000,
+   "https://i.ytimg.com/vi/tWGRXWID0CI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=tWGRXWID0CI"
   ],
   [
    "youtube",
@@ -26171,6 +26622,17 @@
    1797584420000,
    "https://i.ytimg.com/vi/jKkJAQ3OV1s/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jKkJAQ3OV1s"
+  ],
+  [
+   "youtube",
+   "Xh0hmUnNlhw",
+   "【MV】Mrs. INMU KING｜ミセス風スギ",
+   "ナイトデザイナー",
+   466,
+   2,
+   1797731569000,
+   "https://i.ytimg.com/vi/Xh0hmUnNlhw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Xh0hmUnNlhw"
   ],
   [
    "youtube",
@@ -26615,6 +27077,17 @@
   ],
   [
    "youtube",
+   "4YHereqy8Fc",
+   "INMU KING",
+   "堅あげTV 🍵",
+   394,
+   2,
+   1797746997000,
+   "https://i.ytimg.com/vi/4YHereqy8Fc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=4YHereqy8Fc"
+  ],
+  [
+   "youtube",
    "dxvCaC-nWQE",
    "#anime #raya #edit #野獣先輩 #編集 #inmuking",
    "Kopuch",
@@ -26724,6 +27197,17 @@
    1795621761000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47089205/47089205.84348436",
    "https://www.nicovideo.jp/watch/sm47089205"
+  ],
+  [
+   "youtube",
+   "6OH1WaPZonE",
+   "INMU KING、のび太バージョン #自作編集 #歌詞動画 #ai",
+   "偽穴",
+   378,
+   1,
+   1797625354000,
+   "https://i.ytimg.com/vi/6OH1WaPZonE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=6OH1WaPZonE"
   ],
   [
    "youtube",
@@ -26859,17 +27343,6 @@
    "https://www.nicovideo.jp/watch/sm47052334"
   ],
   [
-   "youtube",
-   "tWGRXWID0CI",
-   "INMU KING（インムキング）をピアノで弾いてみよう！｜ピアノチュートリアル",
-   "天国にいった小笠原てまりHeaven Piano",
-   357,
-   2,
-   1795963511000,
-   "https://i.ytimg.com/vi/tWGRXWID0CI/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=tWGRXWID0CI"
-  ],
-  [
    "niconico",
    "ss46853652",
    "INMU_KINGを踊るくまだかわい.coeiroinm…",
@@ -26912,6 +27385,17 @@
    1794733238000,
    "https://i.ytimg.com/vi/d9zuELxkKf8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=d9zuELxkKf8"
+  ],
+  [
+   "youtube",
+   "SQ0HyLvapmQ",
+   "【MV】#INMU KING",
+   "オルトロス",
+   351,
+   6,
+   1797760306000,
+   "https://i.ytimg.com/vi/SQ0HyLvapmQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=SQ0HyLvapmQ"
   ],
   [
    "youtube",
@@ -27035,6 +27519,17 @@
    1795771818000,
    "https://i.ytimg.com/vi/uSGaU05_bLA/hqdefault.jpg",
    "https://www.youtube.com/watch?v=uSGaU05_bLA"
+  ],
+  [
+   "youtube",
+   "4H_iotSozBw",
+   "【自衛隊訓練事件】消えた誇り、届かぬ叫び｜INMU KING オリジナルロック",
+   "のぶゆきチャンネル",
+   334,
+   1,
+   1797586717000,
+   "https://i.ytimg.com/vi/4H_iotSozBw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=4H_iotSozBw"
   ],
   [
    "youtube",
@@ -27167,17 +27662,6 @@
    1795186860000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/46978390/46978390.74076342",
    "https://www.nicovideo.jp/watch/sm46978390"
-  ],
-  [
-   "youtube",
-   "4H_iotSozBw",
-   "【自衛隊訓練事件】消えた誇り、届かぬ叫び｜INMU KING オリジナルロック",
-   "のぶゆきチャンネル",
-   313,
-   1,
-   1797586717000,
-   "https://i.ytimg.com/vi/4H_iotSozBw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=4H_iotSozBw"
   ],
   [
    "youtube",
@@ -27914,17 +28398,6 @@
   ],
   [
    "youtube",
-   "aUNIO-s_oVs",
-   "シゲも登場する「ゆゆうたver INMU KING」を見るDJシゲ【2026/12/19】",
-   "DJシゲのぽかぽか日記【DJシゲ 切り抜き】",
-   245,
-   11,
-   1797667053000,
-   "https://i.ytimg.com/vi/aUNIO-s_oVs/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=aUNIO-s_oVs"
-  ],
-  [
-   "youtube",
    "ad1Sj_sP7kE",
    "INMU KING - Club Remix 【EDM】",
    "4OM4R Studio",
@@ -28270,6 +28743,17 @@
   ],
   [
    "youtube",
+   "8QsF-Rj8LLc",
+   "INMU KINGはオリコン何位まで行った？ #地理系 #バズれ",
+   "あーと地理系",
+   218,
+   11,
+   1797753607000,
+   "https://i.ytimg.com/vi/8QsF-Rj8LLc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=8QsF-Rj8LLc"
+  ],
+  [
+   "youtube",
    "sp7J3pEZJdc",
    "お前腹パンすんでスギ #inmuking",
    "もぷ",
@@ -28581,6 +29065,17 @@
   ],
   [
    "youtube",
+   "2BBKk3soIUA",
+   "INMU KING  #見てくれu #人気になりたい #shorts",
+   "くろすけ / kurosuke",
+   198,
+   3,
+   1797764485000,
+   "https://i.ytimg.com/vi/2BBKk3soIUA/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=2BBKk3soIUA"
+  ],
+  [
+   "youtube",
    "URYLUWG113Y",
    "ローソンエンジェル #こどもちゃれんじ #しまじろうと立ちション # #inmuking #メロい #俺の女だろいいよこいよ #メガネ男子 #フォトナ女子 #ヌヴィフリ #スカモナ",
    "好怜流",
@@ -28801,6 +29296,17 @@
    1795240134000,
    "https://i.ytimg.com/vi/jA9sKhZZVNo/hqdefault.jpg",
    "https://www.youtube.com/watch?v=jA9sKhZZVNo"
+  ],
+  [
+   "youtube",
+   "uY_UEkr5VHg",
+   "【MV】INMU KING / YAJU-MC　加藤神楽進撃のノアに今カノマウント「TGCや関コレに出たい」「私が一番可愛いって知らしめたい」の勘違い発言でも炎上Ver.　feat.ヨメック",
+   "かったん(｡•ㅅ•｡)ノ♡帝国",
+   185,
+   6,
+   1797740476000,
+   "https://i.ytimg.com/vi/uY_UEkr5VHg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=uY_UEkr5VHg"
   ],
   [
    "youtube",
@@ -29595,6 +30101,17 @@
    "https://www.youtube.com/watch?v=M19WYzgh3zU"
   ],
   [
+   "youtube",
+   "vNnCrJMldyg",
+   "泣けるINMU KING #inmuking #野獣先輩 #guitar",
+   "クオン太",
+   145,
+   1,
+   1797760809000,
+   "https://i.ytimg.com/vi/vNnCrJMldyg/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=vNnCrJMldyg"
+  ],
+  [
    "niconico",
    "sm47037653",
    "【マッシュアップ】INMU スタイル（INMU KING×江南スタイル）",
@@ -29873,6 +30390,17 @@
   ],
   [
    "youtube",
+   "hMuzVju_NRw",
+   "【POKE KING】インムキングINMU KING ",
+   "ヒラ長",
+   136,
+   2,
+   1796122361000,
+   "https://i.ytimg.com/vi/hMuzVju_NRw/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=hMuzVju_NRw"
+  ],
+  [
+   "youtube",
    "VFN1rsoTQ84",
    "INMU KING / YAJU-MC｜ソロギター",
    "kurosu",
@@ -29904,6 +30432,28 @@
    1794145297000,
    "https://i.ytimg.com/vi/96PsesZcJ2M/hqdefault.jpg",
    "https://www.youtube.com/watch?v=96PsesZcJ2M"
+  ],
+  [
+   "youtube",
+   "jnnT-cZTbWc",
+   "【INMU KING】 耳コピ＆アレンジカバー",
+   "sh!!na",
+   133,
+   0,
+   1797650114000,
+   "https://i.ytimg.com/vi/jnnT-cZTbWc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=jnnT-cZTbWc"
+  ],
+  [
+   "youtube",
+   "NBUJdewzsrU",
+   "お前やりますねぇスギ #マリオカート #inmuking",
+   "わたる",
+   132,
+   0,
+   1797764420000,
+   "https://i.ytimg.com/vi/NBUJdewzsrU/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=NBUJdewzsrU"
   ],
   [
    "youtube",
@@ -30353,6 +30903,17 @@
    "https://www.nicovideo.jp/watch/sm47109742"
   ],
   [
+   "youtube",
+   "J2J90KzWqg8",
+   "Madame de Pompadour お前 薔薇と封書を 書きスギー ポンパドゥール夫人 INMU KING #inmuking #ai",
+   "抜け忍",
+   117,
+   7,
+   1797670836000,
+   "https://i.ytimg.com/vi/J2J90KzWqg8/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=J2J90KzWqg8"
+  ],
+  [
    "niconico",
    "sm46986694",
    "オッサンのINMU KING動画  無課金無料AI生成",
@@ -30373,6 +30934,17 @@
    1794068029000,
    "https://i.ytimg.com/vi/o_hnrR8rohs/hqdefault.jpg",
    "https://www.youtube.com/watch?v=o_hnrR8rohs"
+  ],
+  [
+   "youtube",
+   "pLbVyxU1oy0",
+   "【MV】INMU KING 胡亥（秦・二世皇帝）【史記】#ai",
+   "黄昏さんと三毛猫 〜TASOGARE STUDIO〜",
+   116,
+   2,
+   1797678288000,
+   "https://i.ytimg.com/vi/pLbVyxU1oy0/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=pLbVyxU1oy0"
   ],
   [
    "niconico",
@@ -30541,6 +31113,17 @@
    "https://www.youtube.com/watch?v=wGt4j7ejK40"
   ],
   [
+   "youtube",
+   "RLHFRJVs4JY",
+   "【学マス】賀陽燐羽 × INMU KING｜アレンジMV",
+   "きまぐれヴェリス",
+   110,
+   3,
+   1797698421000,
+   "https://i.ytimg.com/vi/RLHFRJVs4JY/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=RLHFRJVs4JY"
+  ],
+  [
    "niconico",
    "sm47036075",
    "むらまこ　INMU KING",
@@ -30572,6 +31155,17 @@
    1795504461000,
    "https://i.ytimg.com/vi/3_iLsnv3B68/hqdefault.jpg",
    "https://www.youtube.com/watch?v=3_iLsnv3B68"
+  ],
+  [
+   "youtube",
+   "XO0pe709W9c",
+   "世界中を旅するINMU KING",
+   "さめず",
+   108,
+   3,
+   1797691266000,
+   "https://i.ytimg.com/vi/XO0pe709W9c/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=XO0pe709W9c"
   ],
   [
    "youtube",
@@ -31427,6 +32021,17 @@
    "https://www.youtube.com/watch?v=HBcUu9rhz9Y"
   ],
   [
+   "youtube",
+   "LDC5uJOqzK0",
+   "INMU KING（タバコ） - NO SmoKing",
+   "やじゅうクリニック",
+   82,
+   1,
+   1797703842000,
+   "https://i.ytimg.com/vi/LDC5uJOqzK0/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=LDC5uJOqzK0"
+  ],
+  [
    "niconico",
    "sm47060883",
    "Last Roman General ～お前 忠義の将スギ～ ベリサリウス INMU KING",
@@ -31436,17 +32041,6 @@
    1795075200000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47060883/47060883.3120981",
    "https://www.nicovideo.jp/watch/sm47060883"
-  ],
-  [
-   "youtube",
-   "hMuzVju_NRw",
-   "【POKE KING】インムキングINMU KING ",
-   "ヒラ長",
-   81,
-   2,
-   1796122361000,
-   "https://i.ytimg.com/vi/hMuzVju_NRw/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=hMuzVju_NRw"
   ],
   [
    "youtube",
@@ -31723,6 +32317,17 @@
    1797638982000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47182256/47182256.88999120",
    "https://www.nicovideo.jp/watch/sm47182256"
+  ],
+  [
+   "youtube",
+   "gA34jl-GN7E",
+   "組み合わせてみた #インムキング #inmuking",
+   "るきろぶろっくす",
+   74,
+   1,
+   1797682932000,
+   "https://i.ytimg.com/vi/gA34jl-GN7E/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=gA34jl-GN7E"
   ],
   [
    "youtube",
@@ -32466,6 +33071,17 @@
    "https://www.youtube.com/watch?v=4HuAiPj3IUw"
   ],
   [
+   "youtube",
+   "aGOqUh1Idto",
+   "【MV】#INMU KING#インムキング",
+   "オルトロス",
+   60,
+   1,
+   1797762541000,
+   "https://i.ytimg.com/vi/aGOqUh1Idto/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=aGOqUh1Idto"
+  ],
+  [
    "niconico",
    "sm46979208",
    "【うごメモ変換】INMU KING",
@@ -32578,6 +33194,17 @@
   ],
   [
    "youtube",
+   "hK3JuuPDs6o",
+   "INMU KING / Arabic version アラビア語版",
+   "タドルドコージ",
+   58,
+   6,
+   1797698900000,
+   "https://i.ytimg.com/vi/hK3JuuPDs6o/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=hK3JuuPDs6o"
+  ],
+  [
+   "youtube",
    "8ZtyxCDUGVc",
    "ついに誰もいなくなったINMU KING #Shorts #野獣先輩 #海外 #ドパガキ",
    "野菜生活",
@@ -32620,17 +33247,6 @@
    1794212516000,
    "https://i.ytimg.com/vi/kJkiXhUCUcM/hqdefault.jpg",
    "https://www.youtube.com/watch?v=kJkiXhUCUcM"
-  ],
-  [
-   "youtube",
-   "6OH1WaPZonE",
-   "INMU KING、のび太バージョン #自作編集 #歌詞動画 #ai",
-   "偽穴",
-   57,
-   0,
-   1797625354000,
-   "https://i.ytimg.com/vi/6OH1WaPZonE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=6OH1WaPZonE"
   ],
   [
    "niconico",
@@ -32777,6 +33393,17 @@
    "https://www.nicovideo.jp/watch/sm47058737"
   ],
   [
+   "youtube",
+   "9_Ae1jUL8c4",
+   "本人が踊るインムキング　堀大輔ver #shorts  #inmuking  #堀大輔 ",
+   "ドウェインジョンソンシュレック",
+   55,
+   0,
+   1797610629000,
+   "https://i.ytimg.com/vi/9_Ae1jUL8c4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=9_Ae1jUL8c4"
+  ],
+  [
    "niconico",
    "sm47003606",
    "INMU＿KING（90年代）",
@@ -32876,17 +33503,6 @@
    1794945606000,
    "https://i.ytimg.com/vi/3cDsrM1uRiY/hqdefault.jpg",
    "https://www.youtube.com/watch?v=3cDsrM1uRiY"
-  ],
-  [
-   "youtube",
-   "jnnT-cZTbWc",
-   "【INMU KING】 耳コピ＆アレンジカバー",
-   "sh!!na",
-   52,
-   0,
-   1797650114000,
-   "https://i.ytimg.com/vi/jnnT-cZTbWc/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=jnnT-cZTbWc"
   ],
   [
    "youtube",
@@ -33199,6 +33815,17 @@
   ],
   [
    "youtube",
+   "mdbWtvZd4dI",
+   "オカマがインムキング歌ってみた【INMU KING】",
+   "SupChannel【スップ】",
+   46,
+   1,
+   1797687635000,
+   "https://i.ytimg.com/vi/mdbWtvZd4dI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=mdbWtvZd4dI"
+  ],
+  [
+   "youtube",
    "BCuFD7k5sJI",
    "新しいINMU KING（やじゅまん2世さんの修正版）の踊り方#踊り #野獣先輩 #野獣先輩ダンス",
    "ぴぴヌバック",
@@ -33453,6 +34080,17 @@
    1797584400000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47179070/47179070.66738760",
    "https://www.nicovideo.jp/watch/sm47179070"
+  ],
+  [
+   "youtube",
+   "-f9UPXqBSHQ",
+   "【MV】 BEAT KING / VAY-MC vol.1 (short Version)(INMU KING ✕ ROCKニキVAY)",
+   "【GLAY公認】 ROCKニキVAY【T-BOLAN から歌い継いだ】VAY∞CHANNEL &VR",
+   42,
+   2,
+   1797760656000,
+   "https://i.ytimg.com/vi/-f9UPXqBSHQ/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=-f9UPXqBSHQ"
   ],
   [
    "youtube",
@@ -34020,6 +34658,17 @@
    "https://www.youtube.com/watch?v=rWCWXaxF6w8"
   ],
   [
+   "youtube",
+   "KF6almMbPfA",
+   "CULT KING（ショート） #エホバの証人 #inmuking # #関わってはいけない宗教 #宗教二世 #exjw #替え歌 #淫夢 # #jehovahswitnesses #戦神りしゅまる",
+   "カルト宗教エホバの証人 通称ものみの塔 元2世の部屋",
+   34,
+   2,
+   1797733468000,
+   "https://i.ytimg.com/vi/KF6almMbPfA/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=KF6almMbPfA"
+  ],
+  [
    "niconico",
    "sm47054706",
    "【遊戯王MAD】YUUGI KING (INMU KING)",
@@ -34084,17 +34733,6 @@
    1797073200000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47151170/47151170.75408780",
    "https://www.nicovideo.jp/watch/sm47151170"
-  ],
-  [
-   "youtube",
-   "9_Ae1jUL8c4",
-   "本人が踊るインムキング　堀大輔ver #shorts  #inmuking  #堀大輔 ",
-   "ドウェインジョンソンシュレック",
-   33,
-   0,
-   1797610629000,
-   "https://i.ytimg.com/vi/9_Ae1jUL8c4/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=9_Ae1jUL8c4"
   ],
   [
    "niconico",
@@ -34197,6 +34835,17 @@
   ],
   [
    "youtube",
+   "9m4-KySJT2s",
+   "なんかダンス合ってる笑笑#INMUKING #バズれ #バズりたい #music #かわいい",
+   "こんちゃっちやちゃんねる",
+   32,
+   2,
+   1797684775000,
+   "https://i.ytimg.com/vi/9m4-KySJT2s/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=9m4-KySJT2s"
+  ],
+  [
+   "youtube",
    "pze2E1znoSs",
    "INMU KING が流行っている国 #ショート #INMU KING",
    "はるみん",
@@ -34272,6 +34921,17 @@
    1796437057000,
    "https://i.ytimg.com/vi/hlqB6k9sIkE/hqdefault.jpg",
    "https://www.youtube.com/watch?v=hlqB6k9sIkE"
+  ],
+  [
+   "youtube",
+   "K9Rs-XD_BpI",
+   "CrimsonZockt Music Series: INMU KING (World Cup Spain Ver.)",
+   "TheFuturisticLabel (CrimsonZockt)",
+   31,
+   0,
+   1797696013000,
+   "https://i.ytimg.com/vi/K9Rs-XD_BpI/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=K9Rs-XD_BpI"
   ],
   [
    "youtube",
@@ -35066,6 +35726,17 @@
   ],
   [
    "youtube",
+   "vOCTnoAMga4",
+   "【MV】 BEAT KING / VAY-MC vol.1 (short Version)(INMU KING ✕ ROCKニキVAY)",
+   "【GLAY公認】 ROCKニキVAY【T-BOLAN から歌い継いだ】VAY∞CHANNEL &VR",
+   22,
+   17,
+   1797760810000,
+   "https://i.ytimg.com/vi/vOCTnoAMga4/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=vOCTnoAMga4"
+  ],
+  [
+   "youtube",
    "waCoAeMl26w",
    "ピアノでINMU KING弾いてしまう子供w #ピアノ #バズりたい #music",
    "トムジェリ魚くん",
@@ -35354,6 +36025,17 @@
    1796778605000,
    "https://nicovideo.cdn.nimg.jp/thumbnails/47139760/47139760.56574231",
    "https://www.nicovideo.jp/watch/sm47139760"
+  ],
+  [
+   "youtube",
+   "rOHz0_KAFgc",
+   "INMU KING / German version ドイツ語版",
+   "タドルドコージ",
+   19,
+   4,
+   1797707237000,
+   "https://i.ytimg.com/vi/rOHz0_KAFgc/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=rOHz0_KAFgc"
   ],
   [
    "niconico",
@@ -35724,6 +36406,17 @@
   ],
   [
    "youtube",
+   "5U4K-_HoCII",
+   "Can You Name This Tune? | INMU KING on Two Marbles #MarbleMusic",
+   "Marble Notes",
+   15,
+   1,
+   1797726357000,
+   "https://i.ytimg.com/vi/5U4K-_HoCII/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=5U4K-_HoCII"
+  ],
+  [
+   "youtube",
    "KUh0YHOKvPM",
    "【INMU KING】松本等しいはなぜ踊らされた？ #INMUKING #memebuzzAI",
    "meme buzz AI",
@@ -35962,6 +36655,17 @@
   ],
   [
    "youtube",
+   "Yyw97Tdq99Q",
+   "【カス動画】INMU KINGに乗っ取られるビビデバ",
+   "幼刀ムラサメ",
+   13,
+   1,
+   1797669404000,
+   "https://i.ytimg.com/vi/Yyw97Tdq99Q/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=Yyw97Tdq99Q"
+  ],
+  [
+   "youtube",
    "hJa5MHTkF_0",
    "スマホを横に向けて聞いてみてください #INMUKING",
    "けんまくの部屋",
@@ -36063,6 +36767,17 @@
   ],
   [
    "youtube",
+   "viCRPKhMyK0",
+   "100倍速INMUKING",
+   "田所浩二",
+   12,
+   2,
+   1797671097000,
+   "https://i.ytimg.com/vi/viCRPKhMyK0/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=viCRPKhMyK0"
+  ],
+  [
+   "youtube",
    "WRDiiWVTUxI",
    "地上波でこれは勇気ありすぎ#inmuking #野獣先輩",
    "ヴ　　ィ''       エ''",
@@ -36142,6 +36857,17 @@
    "https://www.youtube.com/watch?v=PsGGqyyiP_U"
   ],
   [
+   "youtube",
+   "nbWeq3YeDrM",
+   "Iron Chancellor ～お前 鉄と血で国をまとめスギ～ ビスマルク INMU KING   #inmuking   #ai",
+   "抜け忍",
+   11,
+   1,
+   1797757238000,
+   "https://i.ytimg.com/vi/nbWeq3YeDrM/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=nbWeq3YeDrM"
+  ],
+  [
    "niconico",
    "sm47012272",
    "【ギターTAB】YAJU-MC / INMU KING【難易度3/5】",
@@ -36218,7 +36944,8 @@
    0,
    1796772869000,
    "https://i.ytimg.com/vi/dbZ_um79xw8/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=dbZ_um79xw8"
+   "https://www.youtube.com/watch?v=dbZ_um79xw8",
+   "gone"
   ],
   [
    "niconico",
@@ -36378,6 +37105,17 @@
    "https://www.youtube.com/watch?v=0KBFDVy84Wk"
   ],
   [
+   "youtube",
+   "b-NqG_t93PE",
+   "INMU KING！",
+   "ピザポテ🍕 チャンネルの部屋",
+   9,
+   2,
+   1797656652000,
+   "https://i.ytimg.com/vi/b-NqG_t93PE/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=b-NqG_t93PE"
+  ],
+  [
    "niconico",
    "sm46978621",
    "「INMU KING」をおしゃれに演奏してみた！",
@@ -36502,6 +37240,17 @@
   ],
   [
    "youtube",
+   "kn7soW9t1Sk",
+   "YAJU&UvsINMUKING#YAJU#inmuking #野獣先輩",
+   "ヤジュ",
+   8,
+   2,
+   1797735677000,
+   "https://i.ytimg.com/vi/kn7soW9t1Sk/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=kn7soW9t1Sk"
+  ],
+  [
+   "youtube",
    "S5PT8oc5QJE",
    "#inmuking #野獣先輩 #田所浩二",
    "スーパー",
@@ -36578,7 +37327,8 @@
    1,
    1796742012000,
    "https://i.ytimg.com/vi/Vf53icC-rhM/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=Vf53icC-rhM"
+   "https://www.youtube.com/watch?v=Vf53icC-rhM",
+   "gone"
   ],
   [
    "youtube",
@@ -36690,17 +37440,6 @@
    1797409835000,
    "https://i.ytimg.com/vi/X8HwChAOt6k/hqdefault.jpg",
    "https://www.youtube.com/watch?v=X8HwChAOt6k"
-  ],
-  [
-   "youtube",
-   "b-NqG_t93PE",
-   "INMU KING！",
-   "ピザポテ🍕 チャンネルの部屋",
-   6,
-   1,
-   1797656652000,
-   "https://i.ytimg.com/vi/b-NqG_t93PE/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=b-NqG_t93PE"
   ],
   [
    "niconico",
@@ -36858,6 +37597,17 @@
    1797506748000,
    "https://i.ytimg.com/vi/gd78HPM4v2U/hqdefault.jpg",
    "https://www.youtube.com/watch?v=gd78HPM4v2U"
+  ],
+  [
+   "youtube",
+   "dVVC7FH_1VA",
+   "英国の年間最優秀楽曲賞に選ばれたら？｜BRIT Awards風｜「INMU KING」｜YAJU-MC",
+   "Buzz Five",
+   5,
+   0,
+   1797649202000,
+   "https://i.ytimg.com/vi/dVVC7FH_1VA/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=dVVC7FH_1VA"
   ],
   [
    "youtube",
@@ -37248,17 +37998,6 @@
   ],
   [
    "youtube",
-   "dVVC7FH_1VA",
-   "英国の年間最優秀楽曲賞に選ばれたら？｜BRIT Awards風｜「INMU KING」｜YAJU-MC",
-   "Buzz Five",
-   2,
-   0,
-   1797649202000,
-   "https://i.ytimg.com/vi/dVVC7FH_1VA/hqdefault.jpg",
-   "https://www.youtube.com/watch?v=dVVC7FH_1VA"
-  ],
-  [
-   "youtube",
    "xbugAhoL5fU",
    "INMU KINGを見たら、なぜ友だちにも送りたくなる？",
    "好奇心の実験ノート",
@@ -37386,6 +38125,17 @@
   ],
   [
    "youtube",
+   "FnXym608v18",
+   "しんごのINMU KING#しんご #切り抜き@shingo5907 ",
+   "まふぃ",
+   1,
+   0,
+   1797727670000,
+   "https://i.ytimg.com/vi/FnXym608v18/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=FnXym608v18"
+  ],
+  [
+   "youtube",
    "D4ldILKZYec",
    "INMU KING 👑 피아노 양손 쉽게 연주하기 🎹",
    "해마뮤직 seahorse music",
@@ -37471,7 +38221,7 @@
    "【PSO2】YAMATO KING ～大和に魅せられた男～【INMU KING替え歌】",
    "あきれたAIアークス@登録者1000超えでフルMV作成予定",
    0,
-   0,
+   2,
    1796031935000,
    "https://i.ytimg.com/vi/h7MVU7HwTa8/hqdefault.jpg",
    "https://www.youtube.com/watch?v=h7MVU7HwTa8"
@@ -37486,6 +38236,17 @@
    1797053998000,
    "https://i.ytimg.com/vi/fU9SFYu9iYI/hqdefault.jpg",
    "https://www.youtube.com/watch?v=fU9SFYu9iYI"
+  ],
+  [
+   "youtube",
+   "anIn_X_mV10",
+   "全米音楽賞でFavorite Songに選ばれたら？｜AMAs風｜「INMU KING」YAJU-MC",
+   "Buzz Five",
+   0,
+   0,
+   1797714028000,
+   "https://i.ytimg.com/vi/anIn_X_mV10/hqdefault.jpg",
+   "https://www.youtube.com/watch?v=anIn_X_mV10"
   ]
  ]
 }
